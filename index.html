@@ -125,7 +125,8 @@
       <p class="sub">All-in-one directory across Government &amp; PSUs (PM Internship, AICTE, ISRO, DRDO, RBI, MeitY, NITI Aayog), IIT/IISc/NIT Fellowships, IIM Research Assistantships, Global Student Programs (GSoC, LFX, C4GT, Flipkart GRiD), Private Tech &amp; Finance.</p>
     </div>
     <div style="display:flex;gap:10px;flex-wrap:wrap">
-      <a class="btn" href="assets/internships.ics" download>Download Deadline Calendar (.ics)</a>
+      <a class="btn" href="assets/feed.xml" target="_blank">RSS Alerts Feed</a>
+      <a class="btn" href="assets/internships.ics" download>Deadline Calendar (.ics)</a>
       <a class="btn btn-primary" href="https://github.com/hemant2ai/India-Internships-Hub/issues/new?template=submit_internship.yml" target="_blank">+ Submit Opportunity</a>
     </div>
   </header>
@@ -139,20 +140,51 @@
   </section>
 
   <nav class="tabs">
-    <button class="tab-btn active" data-tab="dir">1. All Internships Explorer</button>
-    <button class="tab-btn" data-tab="cal">2. 12-Month Application Calendar</button>
-    <button class="tab-btn" data-tab="tracker">3. My Tracker &amp; Docs Checklist</button>
-    <button class="tab-btn" data-tab="email">4. Cold Email &amp; SOP Generator</button>
-    <button class="tab-btn" data-tab="guide">5. Student Playbook &amp; Sources</button>
+    <button class="tab-btn active" data-tab="dir">1. All Internships &amp; Wizard</button>
+    <button class="tab-btn" data-tab="cal">2. 12-Month Calendar</button>
+    <button class="tab-btn" data-tab="tracker">3. My Tracker &amp; Docs</button>
+    <button class="tab-btn" data-tab="email">4. Cold Email &amp; SOP</button>
+    <button class="tab-btn" data-tab="prep">5. Selection Prep &amp; Faculty Portals</button>
+    <button class="tab-btn" data-tab="guide">6. Templates Vault &amp; Playbook</button>
   </nav>
 
-  <!-- TAB 1: MASTER DIRECTORY -->
+  <!-- TAB 1: MASTER DIRECTORY + ELIGIBILITY WIZARD -->
   <section id="tab-dir" class="panel active">
+    <div class="card" style="padding:14px 16px;border-color:rgba(255,153,51,.45)">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
+        <strong style="font-size:0.9rem;color:#fed7aa">Am I Eligible? Student Wizard:</strong>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;flex:1">
+          <select id="w-degree">
+            <option value="">Any Degree</option>
+            <option value="btech">B.Tech / B.E. / MCA</option>
+            <option value="bsc">B.Sc / M.Sc / Pure Science</option>
+            <option value="mba">MBA / BBA / Economics / Commerce</option>
+            <option value="law">LLB / Policy / Humanities</option>
+          </select>
+          <select id="w-year">
+            <option value="">Any Year</option>
+            <option value="1st">1st / 2nd Year UG</option>
+            <option value="3rd">3rd / Pre-Final Year</option>
+            <option value="final">Final Year / Graduate</option>
+          </select>
+          <select id="w-cgpa">
+            <option value="">Any CGPA</option>
+            <option value="high">Top Rank / 8.5+ CGPA (IIT SRFP Ready)</option>
+            <option value="mid">6.0 - 8.4 CGPA (Focus Hackathons / GSoC / Govt)</option>
+          </select>
+          <button class="btn" id="btn-wizard-reset" style="padding:6px 10px;font-size:0.78rem">Reset</button>
+        </div>
+      </div>
+      <div id="wizard-advice" class="small-sub" style="margin-top:6px;color:#bae6fd"></div>
+    </div>
+
     <div class="cat-chips" id="cat-chips">
       <button class="chip active" data-cat="">All Categories</button>
       <button class="chip" data-cat="Government & PSU">Government &amp; PSU</button>
       <button class="chip" data-cat="IIT / IISc / NIT Research">IIT / IISc / NIT</button>
       <button class="chip" data-cat="IIM & Management">IIM &amp; Management</button>
+      <button class="chip" data-cat="Law & Public Policy">Law &amp; Policy</button>
+      <button class="chip" data-cat="Design & Product">Design &amp; Product</button>
       <button class="chip" data-cat="Student Programs & Fellowships">Student Programs</button>
       <button class="chip" data-cat="Private Tech">Private Tech (Live)</button>
       <button class="chip" data-cat="Finance & Consulting">Finance &amp; Core</button>
@@ -266,18 +298,38 @@
     </div>
   </section>
 
-  <!-- TAB 5: PLAYBOOK & SOURCES -->
+  <!-- TAB 5: SELECTION PREP & FACULTY PORTALS -->
+  <section id="tab-prep" class="panel">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Selection Reality Check (CGPA Cutoffs &amp; Test Rounds)</h2>
+        <div id="prep-list"></div>
+      </div>
+      <div class="card">
+        <h2>Direct Professor Email Directory (IITs / IISc / IIITH / IIM)</h2>
+        <p class="small-sub" style="margin-bottom:10px">Many IIT &amp; IIM labs recruit external interns directly via professor outreach before official portals open.</p>
+        <div id="faculty-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 6: TEMPLATES VAULT & PLAYBOOK -->
   <section id="tab-guide" class="panel">
     <div class="card">
-      <h2>How This Hub Stays Updated Automatically &amp; How to Crack Top Programs</h2>
+      <h2>Downloadable Student Templates Vault (`NOC`, `Cold Email`, `SOP`, `GSoC Proposal`)</h2>
+      <div class="grid-2" id="templates-list" style="margin-top:10px"></div>
+    </div>
+
+    <div class="card">
+      <h2>How This Hub Auto-Syncs &amp; Club RSS / Webhook Alerts</h2>
       <div class="grid-2" style="margin-top:10px">
         <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:14px">
-          <h3 style="font-size:0.95rem;margin-bottom:6px">Auto-Sync Architecture</h3>
-          <p class="small-sub">• Scheduled GitHub Actions workflow runs every 6 hours.<br>• Combines curated Govt (MCA, AICTE, MeitY, RBI, ISRO, DRDO), IIT/IISc/NIT, IIM &amp; Student Programs with live India-eligible ATS boards (Razorpay, Groww, PhonePe, Postman, BrowserStack, Databricks, Stripe, etc.).<br>• Rebuilds JSON, README tables, and `.ics` calendar deadlines automatically.</p>
+          <h3 style="font-size:0.95rem;margin-bottom:6px">Auto-Sync Architecture + RSS Alerts</h3>
+          <p class="small-sub">• GitHub Actions runs every 6 hours syncing Govt, IIT/IISc/IIM, Fellowships &amp; live India-hiring ATS feeds.<br>• Subscribe your placement club Discord/Telegram to <code>assets/feed.xml</code> (RSS 2.0) or run <code>notify_webhooks.py</code>.<br>• Rebuilds JSON, README tables, and <code>assets/internships.ics</code> calendar reminders automatically.</p>
         </div>
         <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:14px">
-          <h3 style="font-size:0.95rem;margin-bottom:6px">Winning Strategy for Indian Students</h3>
-          <p class="small-sub">• **1st/2nd Year:** Target Postman Student Expert, GSoC starter orgs, Google STEP, Microsoft Explore &amp; AICTE.<br>• **3rd Year:** Apply Dec–Feb for IIT SRFP/SURGE/SPARK + IAS Fellowship + ISRO/DRDO (keep NOC &amp; SOP ready early!).<br>• **Off-Campus:** Use `Remote` + Live Private Tech filters + direct founder cold emails.</p>
+          <h3 style="font-size:0.95rem;margin-bottom:6px">Year-Wise Strategy for Indian Students</h3>
+          <p class="small-sub">• <strong>1st/2nd Year:</strong> Target Postman Student Expert, GSoC starter orgs, Google STEP, Microsoft Explore &amp; AICTE.<br>• <strong>3rd Year:</strong> Apply Dec–Feb for IIT SRFP/SURGE/SPARK + IAS Fellowship + ISRO/DRDO (keep NOC &amp; SOP ready early!).<br>• <strong>Off-Campus:</strong> Use <code>Remote</code> + Live Private Tech filters + direct founder cold emails.</p>
         </div>
       </div>
     </div>
@@ -309,6 +361,8 @@ function catBadge(cat) {
   if (cat.includes("IIM")) return "p-iim";
   if (cat.includes("Student")) return "p-prog";
   if (cat.includes("Finance")) return "p-fin";
+  if (cat.includes("Law")) return "p-govt";
+  if (cat.includes("Design")) return "p-iit";
   return "p-priv";
 }
 function statusBadge(st) {
@@ -326,6 +380,36 @@ function saveList(arr) {
   renderSaved();
 }
 
+function matchesWizard(o) {
+  const deg = document.getElementById("w-degree").value;
+  const yr = document.getElementById("w-year").value;
+  const cg = document.getElementById("w-cgpa").value;
+  const text = `${o.Category} ${o.Domain} ${o.Eligibility} ${o.Perks}`.toLowerCase();
+
+  if (deg === "btech" && !/(b\.tech|b\.e\.|eng|cs|ai|ml|software|ece|open|any|all|ug|students|fresh|mechanical|vlsi|hack|fintech)/.test(text)) return false;
+  if (deg === "bsc" && !/(b\.sc|m\.sc|science|physics|chem|bio|math|stat|data|all|ug|students|research)/.test(text)) return false;
+  if (deg === "mba" && !/(mba|bba|mgmt|management|econ|finance|commerce|strategy|consulting|marketing|product|any|all|ug|pg|grad)/.test(text)) return false;
+  if (deg === "law" && !/(law|llb|policy|legal|human|parliament|judic|regulat|any|all|grad|govt)/.test(text)) return false;
+
+  if (yr === "1st" && !/(1st|2nd|all|any|year-round|campus|open|beginner|ug|students|step|explore|postman)/.test(text)) return false;
+  if (yr === "final" && !/(final|grad|all|any|ug|pg|research|clerk|fellow)/.test(text)) return false;
+
+  if (cg === "mid" && /(top 10 rank|top 20%)/.test(text)) return false;
+  return true;
+}
+
+function updateWizardAdvice() {
+  const deg = document.getElementById("w-degree").value;
+  const yr = document.getElementById("w-year").value;
+  const cg = document.getElementById("w-cgpa").value;
+  const adv = [];
+  if (yr === "1st") adv.push("1st/2nd Yr Tip: Focus on Google STEP, Microsoft Explore, Postman Student Expert, AICTE & GSoC starter orgs.");
+  if (yr === "3rd") adv.push("Pre-Final Tip: Prioritize IIT SRFP/SURGE/SPARK (Feb-Mar), ISRO/DRDO, Flipkart GRiD & Big-Tech Summer Interns.");
+  if (cg === "mid") adv.push("Below 8.5 CGPA? Skip strict rank-cutoff fellowships & prioritize GSoC, C4GT, MLH, Hackathons & Startup Cold Emails (0 CGPA filter!).");
+  if (deg === "law") adv.push("Law/Policy Tip: Check PRS LAMP Fellowship, NHRC, Supreme Court, CCI & MEA Internships.");
+  document.getElementById("wizard-advice").textContent = adv.join(" • ");
+}
+
 function renderDirectory() {
   const q = document.getElementById("f-q").value.trim().toLowerCase();
   const mode = document.getElementById("f-mode").value;
@@ -334,6 +418,7 @@ function renderDirectory() {
   const mo = document.getElementById("f-month").value;
 
   const filtered = allOpps.filter(o => {
+    if (!matchesWizard(o)) return false;
     if (selectedCat && o.Category !== selectedCat) return false;
     if (mode && o.Mode !== mode) return false;
     if (paid === "paid" && !o.is_paid) return false;
@@ -478,6 +563,11 @@ document.querySelectorAll("#cat-chips .chip").forEach(c => {
 });
 
 ["f-q","f-mode","f-paid","f-status","f-month"].forEach(id => document.getElementById(id).oninput = renderDirectory);
+["w-degree","w-year","w-cgpa"].forEach(id => document.getElementById(id).oninput = () => { updateWizardAdvice(); renderDirectory(); });
+document.getElementById("btn-wizard-reset").onclick = () => {
+  ["w-degree","w-year","w-cgpa"].forEach(id => document.getElementById(id).value = "");
+  updateWizardAdvice(); renderDirectory();
+};
 ["e-type","e-me","e-target","e-org","e-proof"].forEach(id => document.getElementById(id).oninput = updateEmailGen);
 
 document.getElementById("btn-copy-email").onclick = () => {
@@ -495,6 +585,39 @@ document.getElementById("btn-export-saved").onclick = () => {
   a.click();
 };
 
+function renderExtras(d) {
+  document.getElementById("prep-list").innerHTML = (d.selection_prep || []).map(p => `
+    <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px">
+      <strong>${esc(p.program)}</strong>
+      <div class="small-sub"><strong>CGPA Reality:</strong> ${esc(p.cgpa_reality)}</div>
+      <div class="small-sub"><strong>Rounds:</strong> ${esc(p.selection_rounds)}</div>
+      <div class="small-sub" style="color:#86efac"><strong>Prep Focus:</strong> ${esc(p.prep_focus)}</div>
+    </div>`).join("");
+
+  document.getElementById("faculty-list").innerHTML = (d.faculty_portals || []).map(f => `
+    <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+        <strong>${esc(f.institute)}</strong>
+        <a class="btn" style="padding:4px 9px;font-size:0.75rem" href="${esc(f.directory_url)}" target="_blank">Faculty List</a>
+      </div>
+      <div class="small-sub">${esc(f.focus)} • <strong>Email Window:</strong> ${esc(f.best_email_window)}</div>
+      <div class="small-sub" style="color:#fde047">${esc(f.tip)}</div>
+    </div>`).join("");
+
+  document.getElementById("templates-list").innerHTML = (d.templates || []).map((t, i) => `
+    <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:14px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <strong>${esc(t.title)}</strong>
+        <button class="btn" style="padding:4px 10px;font-size:0.76rem" onclick="copyTemplate(${i})">Copy Template</button>
+      </div>
+      <pre style="white-space:pre-wrap;font-size:0.76rem;color:var(--muted);max-height:170px;overflow-y:auto;font-family:inherit">${esc(t.content)}</pre>
+    </div>`).join("");
+  window._tpls = d.templates || [];
+}
+window.copyTemplate = (i) => {
+  if (window._tpls && window._tpls[i]) navigator.clipboard.writeText(window._tpls[i].content);
+};
+
 fetch("data/india_internships.json")
   .then(r => r.json())
   .then(d => {
@@ -506,6 +629,7 @@ fetch("data/india_internships.json")
     document.getElementById("k-acad").textContent = (cats["IIT / IISc / NIT Research"] || 0) + (cats["IIM & Management"] || 0);
     renderDirectory();
     renderCalendar();
+    renderExtras(d);
   })
   .catch(() => {});
 

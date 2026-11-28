@@ -36,5 +36,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add India_Internships.csv data/india_internships.json assets/internships.ics README.md
-          git diff --cached --quiet || (git commit -m "chore: auto-sync India internships and live ATS feeds" && git push)
+          git add India_Internships.csv data/india_internships.json assets/internships.ics assets/feed.xml README.md
+          git diff --cached --quiet || (git commit -m "chore: auto-sync India internships, RSS feed, and live ATS feeds" && git push)

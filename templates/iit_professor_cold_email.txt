@@ -1,0 +1,17 @@
+Subject: Summer Research Internship Inquiry ([May–July 2026]) — [Your Domain, e.g., Edge Computer Vision]
+
+Dear Prof. [Last Name],
+
+I am [Your Name], a [3rd-Year B.Tech CSE] student at [College Name] (CGPA: [X.XX/10]). I am writing to inquire about a summer research internship opportunity in your group at [IIT / IISc / IIM Name].
+
+I recently read your lab's paper on "[Specific Paper Title / Lab Project]" and found the approach to [specific detail in 1 sentence] directly aligned with my own work. Over the past semester, I built:
+• [Project 1]: [Quantified impact, e.g., PyTorch model reducing latency by 34%, GitHub link]
+• [Project 2]: [Relevant dataset benchmark or open-source PR]
+
+I can commit full-time for 8–10 weeks during [May–July] (with college NOC ready, and open to self-funded or institute fellowship modes like SRFP/SURGE). My 1-page CV and transcripts are attached.
+
+Thank you for your time and consideration.
+
+Warm regards,
+[Your Name]
+[LinkedIn URL] | [GitHub URL] | [Phone]

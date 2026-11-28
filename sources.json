@@ -1,14 +1,9 @@
 {
   "greenhouse_boards": [
-    { "slug": "razorpay", "organization": "Razorpay", "category": "Private Tech", "domain": "Fintech" },
     { "slug": "groww", "organization": "Groww", "category": "Private Tech", "domain": "Fintech" },
     { "slug": "inmobi", "organization": "InMobi", "category": "Private Tech", "domain": "AdTech / Mobile" },
-    { "slug": "phonepe", "organization": "PhonePe", "category": "Private Tech", "domain": "Fintech" },
-    { "slug": "postman", "organization": "Postman", "category": "Private Tech", "domain": "API / DevTools" },
-    { "slug": "browserstack", "organization": "BrowserStack", "category": "Private Tech", "domain": "QA / Cloud" },
-    { "slug": "chargebee", "organization": "Chargebee", "category": "Private Tech", "domain": "SaaS / Billing" },
+    { "slug": "druva", "organization": "Druva", "category": "Private Tech", "domain": "Cloud / Data Protection" },
     { "slug": "rubrik", "organization": "Rubrik", "category": "Private Tech", "domain": "Cloud Security" },
-    { "slug": "cohesity", "organization": "Cohesity", "category": "Private Tech", "domain": "Data Security" },
     { "slug": "databricks", "organization": "Databricks", "category": "Private Tech", "domain": "Data & AI" },
     { "slug": "stripe", "organization": "Stripe", "category": "Private Tech", "domain": "Fintech" },
     { "slug": "cloudflare", "organization": "Cloudflare", "category": "Private Tech", "domain": "Cloud / Security" },
@@ -17,7 +12,10 @@
     { "slug": "canonical", "organization": "Canonical", "category": "Private Tech", "domain": "Remote / Linux" },
     { "slug": "coinbase", "organization": "Coinbase", "category": "Private Tech", "domain": "Fintech / Web3" },
     { "slug": "twilio", "organization": "Twilio", "category": "Private Tech", "domain": "Cloud Communications" },
-    { "slug": "elastic", "organization": "Elastic", "category": "Private Tech", "domain": "Search & AI" }
+    { "slug": "elastic", "organization": "Elastic", "category": "Private Tech", "domain": "Search & AI" },
+    { "slug": "mongodb", "organization": "MongoDB", "category": "Private Tech", "domain": "Databases / Cloud" },
+    { "slug": "datadog", "organization": "Datadog", "category": "Private Tech", "domain": "Cloud Monitoring" },
+    { "slug": "figma", "organization": "Figma", "category": "Private Tech", "domain": "Design / Software" }
   ],
   "lever_boards": [
     { "slug": "meesho", "organization": "Meesho", "category": "Private Tech", "domain": "E-Commerce" },
@@ -28,7 +26,9 @@
   "ashby_boards": [
     { "slug": "supabase", "organization": "Supabase", "category": "Private Tech", "domain": "Remote / Open Source" },
     { "slug": "perplexity", "organization": "Perplexity", "category": "Private Tech", "domain": "AI Search" },
-    { "slug": "replit", "organization": "Replit", "category": "Private Tech", "domain": "AI Developer Tools" }
+    { "slug": "replit", "organization": "Replit", "category": "Private Tech", "domain": "AI Developer Tools" },
+    { "slug": "notion", "organization": "Notion", "category": "Private Tech", "domain": "Productivity / Software" },
+    { "slug": "linear", "organization": "Linear", "category": "Private Tech", "domain": "Developer Tools" }
   ],
   "remotive": {
     "enabled": true,

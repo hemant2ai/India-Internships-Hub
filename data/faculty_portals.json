@@ -1,0 +1,51 @@
+[
+  {
+    "institute": "IIT Bombay",
+    "focus": "CSE, AI/ML, IDC Design, Robotics (e-Yantra)",
+    "best_email_window": "Nov 15 - Jan 20",
+    "directory_url": "https://www.cse.iitb.ac.in/#/people/faculty",
+    "tip": "Reference an exact KReSIT / CMInDS paper or IDC lab project when emailing."
+  },
+  {
+    "institute": "IIT Delhi",
+    "focus": "CSE, Yardi School of AI, Bharti Telecom, Mechanical",
+    "best_email_window": "Jan 15 - Mar 10 (alongside SRFP)",
+    "directory_url": "https://www.cse.iitd.ac.in/index.php/2011-12-29-23-14-30/faculty",
+    "tip": "Non-IIT applicants can apply both via SRFP portal and direct faculty outreach."
+  },
+  {
+    "institute": "IIT Madras",
+    "focus": "RBCDSAI (Data Science & AI), Systems, Aerospace, Management",
+    "best_email_window": "Jan 10 - Mar 05",
+    "directory_url": "https://www.cse.iitm.ac.in/listpeople.php?arg=MSQw",
+    "tip": "Check RBCDSAI & Robert Bosch Centre labs separately for AI/ML summer projects."
+  },
+  {
+    "institute": "IIT Kanpur",
+    "focus": "CSE, Cybersecurity (C3iHub), Design, Electrical",
+    "best_email_window": "Dec 15 - Feb 15 (SURGE window)",
+    "directory_url": "https://www.cse.iitk.ac.in/pages/Faculty.html",
+    "tip": "Contact faculty BEFORE SURGE closes for higher selection odds on external quota."
+  },
+  {
+    "institute": "IISc Bangalore",
+    "focus": "CSA (Computer Science), CDS (Computational Data Science), CeNSE",
+    "best_email_window": "Dec 01 - Feb 20",
+    "directory_url": "https://www.csa.iisc.ac.in/people/people-faculty",
+    "tip": "Email CDS & CSA faculty with strong GitHub/paper implementations attached."
+  },
+  {
+    "institute": "IIIT Hyderabad",
+    "focus": "CVIT (Computer Vision), LTRC (NLP / Indian Languages), Robotics",
+    "best_email_window": "Jan 15 - Mar 25",
+    "directory_url": "https://www.iiit.ac.in/people/faculty",
+    "tip": "One of the strongest labs in India for Computer Vision, Indic NLP & Robotics."
+  },
+  {
+    "institute": "IIM Ahmedabad & IIM Bangalore",
+    "focus": "Economics, Public Policy, Finance, NSRCEL Entrepreneurship, Strategy",
+    "best_email_window": "Year-Round & Jan - Mar",
+    "directory_url": "https://www.iima.ac.in/faculty-research",
+    "tip": "Include R/Python empirical data skills or Econometrics coursework for RA roles."
+  }
+]

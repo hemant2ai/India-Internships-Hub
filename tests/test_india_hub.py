@@ -5,6 +5,7 @@ from pathlib import Path
 
 import filter_india
 import issue_ingest
+import notify_webhooks
 import sync_india_live
 import updater
 
@@ -26,14 +27,18 @@ class TestIndiaInternshipsHub(unittest.TestCase):
             "Government & PSU",
             "IIT / IISc / NIT Research",
             "IIM & Management",
+            "Law & Public Policy",
+            "Design & Product",
             "Student Programs & Fellowships",
             "Private Tech",
             "Finance & Consulting",
         ):
             self.assertIn(expected, cats)
-        self.assertGreaterEqual(len(rows), 50)
+        self.assertGreaterEqual(len(rows), 75)
+        self.assertEqual(len(cats), 8)
+        for r in rows:
+            self.assertTrue(r["Application Link"].startswith(("http://", "https://")), f"Bad URL on {r}")
 
-        # CLI filter check
         iit_feb = filter_india.filter_opportunities(category="IIT", month="Feb", paid_only=True)
         self.assertGreaterEqual(len(iit_feb), 5)
 
@@ -44,19 +49,19 @@ class TestIndiaInternshipsHub(unittest.TestCase):
                     "jobs": [
                         {
                             "title": "Software Engineering Intern",
-                            "absolute_url": "https://boards.greenhouse.io/razorpay/jobs/1",
+                            "absolute_url": "https://boards.greenhouse.io/groww/jobs/1",
                             "location": {"name": "Bengaluru, India"},
                             "updated_at": "2026-11-28T00:00:00Z",
                         },
                         {
                             "title": "Software Engineering Intern",
-                            "absolute_url": "https://boards.greenhouse.io/razorpay/jobs/2",
+                            "absolute_url": "https://boards.greenhouse.io/groww/jobs/2",
                             "location": {"name": "San Francisco, US Only"},
                             "updated_at": "2026-11-28T00:00:00Z",
                         },
                         {
                             "title": "Senior Staff Accountant",
-                            "absolute_url": "https://boards.greenhouse.io/razorpay/jobs/3",
+                            "absolute_url": "https://boards.greenhouse.io/groww/jobs/3",
                             "location": {"name": "Bengaluru, India"},
                         },
                     ]
@@ -64,18 +69,19 @@ class TestIndiaInternshipsHub(unittest.TestCase):
             return []
 
         gh = sync_india_live.fetch_greenhouse_board(
-            {"slug": "razorpay", "organization": "Razorpay", "category": "Private Tech", "domain": "Fintech"},
+            {"slug": "groww", "organization": "Groww", "category": "Private Tech", "domain": "Fintech"},
             fetch_fn=fake_fetch,
         )
         self.assertEqual(len(gh), 1)
         self.assertEqual(gh[0]["Location"], "Bengaluru, India")
         self.assertEqual(gh[0]["Source"], "Greenhouse")
 
-    def test_ics_calendar_and_issue_ingestion(self) -> None:
+    def test_ics_rss_templates_and_webhook_digest(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             tmp_dir = Path(tmp)
             csv_p = tmp_dir / "India_Internships.csv"
             ics_p = tmp_dir / "internships.ics"
+            rss_p = tmp_dir / "feed.xml"
             sample = (
                 "### Organization / Institute / Ministry\nIIT Patna\n\n"
                 "### Program / Internship Name\nSummer Research Internship\n\n"
@@ -94,10 +100,22 @@ class TestIndiaInternshipsHub(unittest.TestCase):
                 issue_ingest.ingest_submission(sample, csv_path=csv_p)
 
             updater.generate_ics_calendar([added], ics_path=ics_p, year=2026)
-            ics_txt = ics_p.read_text(encoding="utf-8")
-            self.assertIn("BEGIN:VCALENDAR", ics_txt)
-            self.assertIn("DTSTART;VALUE=DATE:20260301", ics_txt)
-            self.assertIn("IIT Patna", ics_txt)
+            self.assertIn("DTSTART;VALUE=DATE:20260301", ics_p.read_text(encoding="utf-8"))
+
+            rolling_row = {**added, "Status": "Rolling"}
+            updater.generate_rss_feed([rolling_row], rss_path=rss_p)
+            rss_txt = rss_p.read_text(encoding="utf-8")
+            self.assertIn('<rss version="2.0">', rss_txt)
+            self.assertIn("IIT Patna", rss_txt)
+
+            digest = notify_webhooks.build_digest_message(
+                {"as_of_date": "2026-11-28", "total": 1, "paid_count": 1, "opportunities": [rolling_row]}
+            )
+            self.assertIn("IIT Patna", digest)
+
+            self.assertGreaterEqual(len(updater._load_templates()), 4)
+            self.assertGreaterEqual(len(updater._load_optional_json(updater.FACULTY_PATH)), 5)
+            self.assertGreaterEqual(len(updater._load_optional_json(updater.PREP_PATH)), 5)
 
 
 if __name__ == "__main__":

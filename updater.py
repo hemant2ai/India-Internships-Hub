@@ -6,17 +6,24 @@ import argparse
 import csv
 import json
 import re
+import urllib.error
+import urllib.request
 from collections import Counter
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
+from xml.sax.saxutils import escape as xml_escape
 
 from sync_india_live import sync_india_opportunities
 
 REPO_ROOT = Path(__file__).resolve().parent
 CSV_PATH = REPO_ROOT / "India_Internships.csv"
 JSON_PATH = REPO_ROOT / "data" / "india_internships.json"
+FACULTY_PATH = REPO_ROOT / "data" / "faculty_portals.json"
+PREP_PATH = REPO_ROOT / "data" / "selection_prep.json"
+TEMPLATES_DIR = REPO_ROOT / "templates"
 ICS_PATH = REPO_ROOT / "assets" / "internships.ics"
+RSS_PATH = REPO_ROOT / "assets" / "feed.xml"
 SOURCES_PATH = REPO_ROOT / "sources.json"
 README_PATH = REPO_ROOT / "README.md"
 
@@ -172,6 +179,90 @@ def generate_ics_calendar(
     return ics_path
 
 
+def generate_rss_feed(rows: list[dict[str, str]], rss_path: Path = RSS_PATH, *, max_items: int = 40) -> Path:
+    """Emit an RSS 2.0 XML feed of active, rolling, and live India internships for Discord/Telegram/Feedly."""
+    now_rfc = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    featured = [r for r in rows if r["Status"] in ("Open Now", "Rolling", "Closing Soon")][:max_items]
+    items_xml: list[str] = []
+    for r in featured:
+        title = xml_escape(f"[{r['Category']}] {r['Organization']} — {r['Program/Role']}")
+        link = xml_escape(r["Application Link"])
+        desc = xml_escape(f"Stipend: {r['Stipend']} | Window: {r['Open Window']} | Mode: {r['Mode']} | Eligibility: {r['Eligibility']}")
+        items_xml.append(
+            f"    <item>\n"
+            f"      <title>{title}</title>\n"
+            f"      <link>{link}</link>\n"
+            f"      <guid isPermaLink=\"false\">{xml_escape(r['Organization'] + '::' + r['Program/Role'])}</guid>\n"
+            f"      <description>{desc}</description>\n"
+            f"      <pubDate>{now_rfc}</pubDate>\n"
+            f"    </item>"
+        )
+
+    rss_doc = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n'
+        "  <channel>\n"
+        "    <title>India Internships &amp; Student Programs Hub</title>\n"
+        "    <link>https://hemant2ai.github.io/India-Internships-Hub/</link>\n"
+        "    <description>Auto-updated Indian Government, IIT/IISc/IIM, Student Fellowships &amp; Private Tech Internships.</description>\n"
+        f"    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
+        + "\n".join(items_xml)
+        + "\n  </channel>\n</rss>\n"
+    )
+    rss_path.parent.mkdir(parents=True, exist_ok=True)
+    rss_path.write_text(rss_doc, encoding="utf-8")
+    return rss_path
+
+
+def check_links(rows: list[dict[str, str]], *, timeout: int = 6) -> list[dict[str, Any]]:
+    """Audit unique application URLs and return list of unreachable/erroring links."""
+    seen: set[str] = set()
+    failures: list[dict[str, Any]] = []
+    for r in rows:
+        url = r.get("Application Link", "").strip()
+        if not url.startswith(("http://", "https://")) or url in seen:
+            continue
+        seen.add(url)
+        try:
+            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "India-Internships-LinkCheck/1.0"})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                if resp.status >= 400:
+                    failures.append({"url": url, "status": resp.status, "organization": r["Organization"]})
+        except urllib.error.HTTPError as exc:
+            if exc.code in (403, 405):  # Many govt/corporate sites block HEAD or bots cleanly with 403/405
+                continue
+            failures.append({"url": url, "status": exc.code, "organization": r["Organization"]})
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            failures.append({"url": url, "status": str(exc), "organization": r["Organization"]})
+    return failures
+
+
+def _load_optional_json(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, list) else []
+    except json.JSONDecodeError:
+        return []
+
+
+def _load_templates(t_dir: Path = TEMPLATES_DIR) -> list[dict[str, str]]:
+    if not t_dir.exists():
+        return []
+    items: list[dict[str, str]] = []
+    for p in sorted(t_dir.iterdir()):
+        if p.is_file() and p.suffix in (".txt", ".md"):
+            items.append(
+                {
+                    "filename": p.name,
+                    "title": p.stem.replace("_", " ").title(),
+                    "content": p.read_text(encoding="utf-8"),
+                }
+            )
+    return items
+
+
 def write_json_export(
     rows: list[dict[str, str]],
     json_path: Path = JSON_PATH,
@@ -204,6 +295,9 @@ def write_json_export(
         "status_counts": dict(status_counts),
         "category_counts": dict(cat_counts),
         "month_counts": month_counts,
+        "faculty_portals": _load_optional_json(FACULTY_PATH),
+        "selection_prep": _load_optional_json(PREP_PATH),
+        "templates": _load_templates(),
         "opportunities": enriched_rows,
     }
     json_path.parent.mkdir(parents=True, exist_ok=True)
@@ -236,12 +330,14 @@ def update_readme(rows: list[dict[str, str]], payload: dict[str, Any], readme_pa
     cat_lines = [
         "| Category | Programs Tracked | Highlights |",
         "|---|---:|---|",
-        f"| **Government & PSU** | {cats.get('Government & PSU', 0)} | PM Internship, AICTE/TULIP, MeitY, NITI Aayog, RBI, ISRO, DRDO, BARC, SEBI, MEA |",
-        f"| **IIT / IISc / NIT Research** | {cats.get('IIT / IISc / NIT Research', 0)} | IIT Delhi SRFP, IIT Madras SFP, IITK SURGE, IITR SPARK, IISc, IAS-INSA-NASI, TIFR |",
-        f"| **IIM & Management** | {cats.get('IIM & Management', 0)} | IIM Ahmedabad/Bangalore/Calcutta/Indore/Kozhikode RAs & NSRCEL, ISB Hyderabad |",
-        f"| **Student Programs & Fellowships** | {cats.get('Student Programs & Fellowships', 0)} | GSoC, LFX, Outreachy, MLH, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts |",
-        f"| **Private Tech** | {cats.get('Private Tech', 0)} | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Razorpay, Groww + Live ATS Feeds |",
-        f"| **Finance & Consulting** | {cats.get('Finance & Consulting', 0)} | Goldman Sachs, JPMorgan CFG, D.E. Shaw, BCG/Bain/McKinsey, Tata Steel / L&T |",
+        f"| **Government & PSU** | {cats.get('Government & PSU', 0)} | PM Internship, AICTE/TULIP, MeitY, NITI Aayog, RBI, ISRO, DRDO, BARC, SEBI, MEA, NIC |",
+        f"| **IIT / IISc / NIT Research** | {cats.get('IIT / IISc / NIT Research', 0)} | All Major IITs (SRFP/SFP/SURGE/SPARK/SURE/SRIP), IISc, IISERs, IIITs, IAS-INSA-NASI, TIFR, ISI/CMI |",
+        f"| **IIM & Management** | {cats.get('IIM & Management', 0)} | IIM A/B/C/K/L/I/Shillong/Ranchi/Trichy RAs & NSRCEL, XLRI, MDI, ISB Hyderabad |",
+        f"| **Law & Public Policy** | {cats.get('Law & Public Policy', 0)} | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |",
+        f"| **Design & Product** | {cats.get('Design & Product', 0)} | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |",
+        f"| **Student Programs & Fellowships** | {cats.get('Student Programs & Fellowships', 0)} | GSoC, LFX, Outreachy, MLH, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |",
+        f"| **Private Tech** | {cats.get('Private Tech', 0)} | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |",
+        f"| **Finance & Consulting** | {cats.get('Finance & Consulting', 0)} | Goldman Sachs, JPMorgan CFG, D.E. Shaw, Morgan Stanley, BCG/Bain/McKinsey, Tata Steel / L&T / ITC |",
     ]
     content = _replace_block(content, CAT_START, CAT_END, "\n".join(cat_lines))
 
@@ -289,6 +385,7 @@ def run_update(*, sync_network: bool = True, today: date | None = None) -> dict[
     write_csv(merged)
     payload = write_json_export(merged, today=ref_date)
     generate_ics_calendar(merged, year=ref_date.year)
+    generate_rss_feed(merged)
     update_readme(merged, payload)
     payload["sync_errors"] = sync_errors
     return payload
@@ -297,12 +394,16 @@ def run_update(*, sync_network: bool = True, today: date | None = None) -> dict[
 def main() -> None:
     parser = argparse.ArgumentParser(description="Update India Internships & Student Programs Hub.")
     parser.add_argument("--no-sync", action="store_true", help="Skip live ATS network fetch and rebuild from local CSV.")
+    parser.add_argument("--check-links", action="store_true", help="Verify all portal URLs return HTTP < 400.")
     args = parser.parse_args()
     res = run_update(sync_network=not args.no_sync)
     print(
         f"Synced {res['total']} opportunities ({res['paid_count']} paid) | "
         f"Categories: {res['category_counts']} | Live errors: {len(res['sync_errors'])}"
     )
+    if args.check_links:
+        bad = check_links(res["opportunities"])
+        print(f"Link check completed: {len(bad)} flagged link(s): {bad}")
 
 
 if __name__ == "__main__":

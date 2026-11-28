@@ -1,35 +1,148 @@
 {
-  "generated_at": "2026-11-28T17:09:10Z",
+  "generated_at": "2026-11-28T17:23:14Z",
   "as_of_date": "2026-11-28",
-  "total": 73,
-  "paid_count": 67,
+  "total": 102,
+  "paid_count": 95,
   "status_counts": {
-    "Rolling": 22,
-    "Seasonal Window": 41,
-    "Open Now": 10
+    "Rolling": 33,
+    "Seasonal Window": 54,
+    "Open Now": 15
   },
   "category_counts": {
-    "Government & PSU": 13,
-    "Student Programs & Fellowships": 10,
-    "IIT / IISc / NIT Research": 17,
-    "IIM & Management": 6,
-    "Private Tech": 22,
-    "Finance & Consulting": 5
+    "Government & PSU": 16,
+    "IIT / IISc / NIT Research": 24,
+    "IIM & Management": 8,
+    "Law & Public Policy": 5,
+    "Design & Product": 3,
+    "Student Programs & Fellowships": 12,
+    "Private Tech": 27,
+    "Finance & Consulting": 7
   },
   "month_counts": {
-    "1": 40,
-    "2": 53,
-    "3": 55,
-    "4": 44,
-    "5": 32,
-    "6": 31,
-    "7": 29,
-    "8": 39,
-    "9": 38,
-    "10": 40,
-    "11": 38,
-    "12": 33
+    "1": 50,
+    "2": 71,
+    "3": 77,
+    "4": 62,
+    "5": 44,
+    "6": 42,
+    "7": 38,
+    "8": 51,
+    "9": 51,
+    "10": 52,
+    "11": 51,
+    "12": 42
   },
+  "faculty_portals": [
+    {
+      "institute": "IIT Bombay",
+      "focus": "CSE, AI/ML, IDC Design, Robotics (e-Yantra)",
+      "best_email_window": "Nov 15 - Jan 20",
+      "directory_url": "https://www.cse.iitb.ac.in/#/people/faculty",
+      "tip": "Reference an exact KReSIT / CMInDS paper or IDC lab project when emailing."
+    },
+    {
+      "institute": "IIT Delhi",
+      "focus": "CSE, Yardi School of AI, Bharti Telecom, Mechanical",
+      "best_email_window": "Jan 15 - Mar 10 (alongside SRFP)",
+      "directory_url": "https://www.cse.iitd.ac.in/index.php/2011-12-29-23-14-30/faculty",
+      "tip": "Non-IIT applicants can apply both via SRFP portal and direct faculty outreach."
+    },
+    {
+      "institute": "IIT Madras",
+      "focus": "RBCDSAI (Data Science & AI), Systems, Aerospace, Management",
+      "best_email_window": "Jan 10 - Mar 05",
+      "directory_url": "https://www.cse.iitm.ac.in/listpeople.php?arg=MSQw",
+      "tip": "Check RBCDSAI & Robert Bosch Centre labs separately for AI/ML summer projects."
+    },
+    {
+      "institute": "IIT Kanpur",
+      "focus": "CSE, Cybersecurity (C3iHub), Design, Electrical",
+      "best_email_window": "Dec 15 - Feb 15 (SURGE window)",
+      "directory_url": "https://www.cse.iitk.ac.in/pages/Faculty.html",
+      "tip": "Contact faculty BEFORE SURGE closes for higher selection odds on external quota."
+    },
+    {
+      "institute": "IISc Bangalore",
+      "focus": "CSA (Computer Science), CDS (Computational Data Science), CeNSE",
+      "best_email_window": "Dec 01 - Feb 20",
+      "directory_url": "https://www.csa.iisc.ac.in/people/people-faculty",
+      "tip": "Email CDS & CSA faculty with strong GitHub/paper implementations attached."
+    },
+    {
+      "institute": "IIIT Hyderabad",
+      "focus": "CVIT (Computer Vision), LTRC (NLP / Indian Languages), Robotics",
+      "best_email_window": "Jan 15 - Mar 25",
+      "directory_url": "https://www.iiit.ac.in/people/faculty",
+      "tip": "One of the strongest labs in India for Computer Vision, Indic NLP & Robotics."
+    },
+    {
+      "institute": "IIM Ahmedabad & IIM Bangalore",
+      "focus": "Economics, Public Policy, Finance, NSRCEL Entrepreneurship, Strategy",
+      "best_email_window": "Year-Round & Jan - Mar",
+      "directory_url": "https://www.iima.ac.in/faculty-research",
+      "tip": "Include R/Python empirical data skills or Econometrics coursework for RA roles."
+    }
+  ],
+  "selection_prep": [
+    {
+      "program": "IIT Delhi SRFP / IITR SPARK / IITM SFP",
+      "cgpa_reality": "Top 10-15% rank or 8.5+ CGPA recommended (SRFP requires Top-10 dept rank proof)",
+      "selection_rounds": "SOP (400-500 words) + College Transcripts + College NOC + Recommendation",
+      "prep_focus": "Build 2 strong domain projects on GitHub & align SOP with specific host faculty papers."
+    },
+    {
+      "program": "Google Summer of Code (GSoC) / C4GT / LFX",
+      "cgpa_reality": "No CGPA cutoff — Tier-2/3 colleges have very high selection rates if PRs are strong",
+      "selection_rounds": "Merged Open-Source PRs + Architecture Proposal Doc + Maintainer Review",
+      "prep_focus": "Pick 1 org 6-8 weeks early, fix 'good first issue' bugs, and write a week-by-week timeline."
+    },
+    {
+      "program": "Flipkart GRiD / Uber HackTag / JPMorgan Code for Good",
+      "cgpa_reality": "Typically 6.5 - 7.0+ CGPA with zero active backlogs",
+      "selection_rounds": "Round 1 Online MCQ + DSA Coding -> Team Hackathon Prototype -> Technical Interviews",
+      "prep_focus": "Medium LeetCode (Graphs, DP, Trees), System Design basics & fast full-stack prototyping."
+    },
+    {
+      "program": "Amazon ML Summer School",
+      "cgpa_reality": "Open to pre-final/final year engineering across India regardless of tier",
+      "selection_rounds": "20-question ML Math/Stat MCQs (Linear Algebra, Probability) + 2 DSA Coding Questions",
+      "prep_focus": "Revise Matrix Calculus, Bayes Theorem, Gradient Descent + Arrays/Trees DSA."
+    },
+    {
+      "program": "Goldman Sachs / Google STEP / Microsoft Explore",
+      "cgpa_reality": "Generally 7.5+ CGPA (Resume shortlisting rewards CP ratings & internships)",
+      "selection_rounds": "Online Assessment (Aptitude + 2-3 DSA) -> 2-3 Live Coding & CS Fundamentals Rounds",
+      "prep_focus": "NeetCode 150, DBMS/OS/OOP fundamentals, clean code walkthroughs under time pressure."
+    },
+    {
+      "program": "ISRO / DRDO / MeitY / NITI Aayog / RBI",
+      "cgpa_reality": "Minimum 60% - 75% aggregate + Mandatory College Recommendation / NOC",
+      "selection_rounds": "Merit Shortlisting + SOP / Statement of Area + Lab/Ministry Review",
+      "prep_focus": "Apply early (Feb-Mar for summer) and prepare HOD-signed NOC before portal closes."
+    }
+  ],
+  "templates": [
+    {
+      "filename": "gsoc_c4gt_proposal_template.md",
+      "title": "Gsoc C4Gt Proposal Template",
+      "content": "# GSoC / C4GT / LFX Open-Source Internship Proposal Template\n\nOpen-source mentors pick contributors who already **landed 2–3 PRs before applying** and write a clear weekly engineering plan.\n\n---\n\n## 1. Personal Details & Pre-Proposal Contributions\n- **Name / GitHub Handle:** `@yourhandle`\n- **Target Organization & Project:** `[Org Name] — [Project Idea Title]`\n- **Merged / Open Pull Requests Already Submitted:**\n  1. `PR #123` — Fixed `[bug]` (Merged)\n  2. `PR #145` — Added unit tests for `[module]`\n\n## 2. Problem Statement & Technical Architecture (Why It Matters)\n- Summarize current limitation with file/module references (`src/...`).\n- Show a crisp architecture diagram or data-flow sequence of your proposed implementation.\n\n## 3. 12-Week Execution Timeline (Week-by-Week Deliverables)\n- **Community Bonding:** Align API schema, edge cases, and test fixtures with mentors.\n- **Weeks 1–3:** Core module + unit tests (`PR 1`).\n- **Weeks 4–6 (Midterm Evaluation):** Integration + CLI/UI wiring + CI green.\n- **Weeks 7–10:** Performance optimization + documentation + edge-case hardening.\n- **Weeks 11–12 (Final):** Final benchmark report + mentor demo + cleanup.\n\n## 4. Availability & Zero-Conflict Commitment\n- Confirm exact college exam/holiday dates and daily hours (`30–35 hrs/week`).\n"
+    },
+    {
+      "filename": "iit_professor_cold_email.txt",
+      "title": "Iit Professor Cold Email",
+      "content": "Subject: Summer Research Internship Inquiry ([May–July 2026]) — [Your Domain, e.g., Edge Computer Vision]\n\nDear Prof. [Last Name],\n\nI am [Your Name], a [3rd-Year B.Tech CSE] student at [College Name] (CGPA: [X.XX/10]). I am writing to inquire about a summer research internship opportunity in your group at [IIT / IISc / IIM Name].\n\nI recently read your lab's paper on \"[Specific Paper Title / Lab Project]\" and found the approach to [specific detail in 1 sentence] directly aligned with my own work. Over the past semester, I built:\n• [Project 1]: [Quantified impact, e.g., PyTorch model reducing latency by 34%, GitHub link]\n• [Project 2]: [Relevant dataset benchmark or open-source PR]\n\nI can commit full-time for 8–10 weeks during [May–July] (with college NOC ready, and open to self-funded or institute fellowship modes like SRFP/SURGE). My 1-page CV and transcripts are attached.\n\nThank you for your time and consideration.\n\nWarm regards,\n[Your Name]\n[LinkedIn URL] | [GitHub URL] | [Phone]\n"
+    },
+    {
+      "filename": "iit_sop_template.md",
+      "title": "Iit Sop Template",
+      "content": "# 500-Word Winning Research SOP Template (IIT SRFP / SURGE / SPARK / ISRO / DRDO)\n\nKeep your Statement of Purpose **specific, technical, and under 500 words**. Reviewers read dozens per hour—avoid generic life stories (\"Since childhood I loved machines...\").\n\n---\n\n## Paragraph 1 — Exact Research Hook (70–90 Words)\nState the exact problem domain you want to work on and why this specific institute/lab fits.\n> *\"I am applying for the [Program Name] to investigate [Specific Sub-Problem, e.g., low-power quantization for vision transformers on edge devices]. Prof. [Name]'s recent work at [IIT/Lab Name] on [Specific Lab Topic] addresses the exact bottleneck I encountered while deploying real-time models on constrained hardware.\"*\n\n## Paragraph 2 — Concrete Proof & Technical Execution (160–180 Words)\nDescribe **2 concrete projects or experiments** with metrics, datasets, and tools used.\n> *\"In my recent project [Project Title], I benchmarked [X vs Y] across [Dataset], achieving [Metric e.g. 28% speedup / 94.2% accuracy]. Where baseline methods failed due to [Reason], I implemented [Your Fix]. All code, ablation logs, and benchmarks are reproducible in my repository.\"*\n\n## Paragraph 3 — Proposed 8-Week Deliverables at Host Lab (120–140 Words)\nShow you know what can realistically be finished in 8 weeks:\n> *\"During the 8-week fellowship, I propose to: (Weeks 1–2) reproduce the lab's baseline pipeline and profile bottlenecks, (Weeks 3–6) implement and evaluate [Proposed Method], and (Weeks 7–8) document reproducible code and draft technical notes.\"*\n\n## Paragraph 4 — Academic Readiness & Logistics (40–60 Words)\nConfirm availability, NOC readiness, and foundational coursework (`Linear Algebra`, `OS`, `ML`, `Signals`, etc.).\n"
+    },
+    {
+      "filename": "noc_request_letter.txt",
+      "title": "Noc Request Letter",
+      "content": "NO OBJECTION CERTIFICATE (NOC) REQUEST LETTER — COLLEGE FORMAT\n------------------------------------------------------------------\n\nTo,\nThe Head of Department / Training & Placement Officer,\n[Department Name],\n[Your College / University Name],\n\nDate: [DD/MM/YYYY]\n\nSubject: Request for No Objection Certificate (NOC) for [Summer / Winter] Internship at [IIT Delhi / ISRO / DRDO / Company Name]\n\nRespected Sir/Madam,\n\nI am [Your Full Name], a student of [B.Tech / M.Tech / B.Sc / MBA], Roll No. [Roll Number], currently in my [6th / 4th] semester.\n\nI wish to apply for the [Program Name e.g., Summer Research Fellowship Programme / ISRO Student Internship] scheduled from [Start Date] to [End Date]. One of the mandatory requirements on the portal is a No Objection Certificate from my home institution confirming that the institute has no objection to my participating in this full-time offline/hybrid internship during the academic vacation window.\n\nI assure you that my academic attendance and coursework requirements will be met in accordance with university rules.\n\nKindly issue the signed NOC on the college letterhead at your earliest convenience.\n\nThanking you,\nYours sincerely,\n\n[Your Signature]\n[Your Full Name]\nRoll No: [Roll Number] | CGPA: [X.XX]\nEmail: [Your Email] | Phone: [Your Phone]\n"
+    }
+  ],
   "opportunities": [
     {
       "Organization": "Ministry of Corporate Affairs (Govt of India)",
@@ -320,14 +433,14 @@
       "Domain": "Startups / IPR / Trade / Industrial Policy",
       "Location": "New Delhi",
       "Mode": "Onsite",
-      "Eligibility": "UG / PG / Research (Engg",
-      "Open Window": "Mgmt",
-      "Deadline": "Law",
-      "Stipend": "Econ)",
-      "Perks": "Year-Round (Monthly)",
-      "Application Link": "Rolling",
+      "Eligibility": "UG / PG / Research (Engg / Mgmt / Law / Econ)",
+      "Open Window": "Year-Round (Monthly)",
+      "Deadline": "Rolling",
+      "Stipend": "INR 10000/month",
+      "Perks": "Startup India & Policy Insights",
+      "Application Link": "https://dpiit.gov.in",
       "Status": "Rolling",
-      "Source": "Startup India & Policy Insights",
+      "Source": "Curated",
       "open_months": [
         1,
         2,
@@ -342,7 +455,7 @@
         11,
         12
       ],
-      "is_paid": false
+      "is_paid": true
     },
     {
       "Organization": "National Informatics Centre (NIC)",
@@ -367,21 +480,75 @@
       "is_paid": true
     },
     {
-      "Organization": "C4GT (Code for GovTech)",
-      "Program/Role": "Code for GovTech Dedicated Mentoring Program",
-      "Category": "Student Programs & Fellowships",
-      "Domain": "Open-Source Digital Public Infrastructure (DPI)",
-      "Location": "Remote (India)",
-      "Mode": "Remote",
-      "Eligibility": "College Students & Fresh Graduates (Coding)",
-      "Open Window": "Apr - Jun",
+      "Organization": "CERT-In & CDAC",
+      "Program/Role": "Cyber Security & Supercomputing Student Training",
+      "Category": "Government & PSU",
+      "Domain": "Cybersecurity / HPC / Embedded Linux",
+      "Location": "New Delhi / Pune / Bengaluru",
+      "Mode": "Hybrid",
+      "Eligibility": "B.E./B.Tech/MCA/M.Tech Students",
+      "Open Window": "Mar - May",
       "Deadline": "Seasonal",
-      "Stipend": "INR 100000 Total Stipend (~2 months)",
-      "Perks": "Build Beckn / ONDC / DIKSHA / ABDM GovTech OS",
-      "Application Link": "https://www.codeforgovtech.in",
+      "Stipend": "Varies by Lab / Certificate",
+      "Perks": "National Cyber Incident & PARAM HPC Labs",
+      "Application Link": "https://www.cdac.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
+        3,
+        4,
+        5
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Ministry of Finance (DEA)",
+      "Program/Role": "Department of Economic Affairs Internship",
+      "Category": "Government & PSU",
+      "Domain": "Macroeconomics / Fiscal Policy / FinTech",
+      "Location": "New Delhi",
+      "Mode": "Onsite",
+      "Eligibility": "MA Economics / MBA Finance / Law / B.Tech Data",
+      "Open Window": "Year-Round",
+      "Deadline": "Rolling",
+      "Stipend": "INR 10000 - 20000/month",
+      "Perks": "Budget & Economic Survey Division Exposure",
+      "Application Link": "https://dea.gov.in",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Bureau of Indian Standards (BIS)",
+      "Program/Role": "BIS Standardization & Testing Internship",
+      "Category": "Government & PSU",
+      "Domain": "Quality Engg / Civil / Electrical / Mechanical",
+      "Location": "New Delhi & Regional Labs",
+      "Mode": "Onsite",
+      "Eligibility": "B.Tech/B.E. 3rd/4th Year Students",
+      "Open Window": "Mar - Jun",
+      "Deadline": "Seasonal",
+      "Stipend": "Certificate + Lab Stipend Varies",
+      "Perks": "National Standards Lab Hands-on Work",
+      "Application Link": "https://www.bis.gov.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        3,
         4,
         5,
         6
@@ -645,6 +812,70 @@
       "is_paid": true
     },
     {
+      "Organization": "IIT Patna & IIT Jodhpur",
+      "Program/Role": "Summer Research & AI Lab Internships",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "NLP / Speech AI / AR-VR / Robotics / Mechanical",
+      "Location": "Patna / Jodhpur",
+      "Mode": "Onsite",
+      "Eligibility": "UG/PG Students Across India",
+      "Open Window": "Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Hostel + Project Grant Varies",
+      "Perks": "Fast-Growing AI & Vision Groups",
+      "Application Link": "https://www.iitp.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT (ISM) Dhanbad & IIT Tirupati",
+      "Program/Role": "Summer Research Internship Scheme",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Mining / Petroleum / CSE / Electrical / Civil",
+      "Location": "Dhanbad / Tirupati",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year UG/PG Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Hostel / Lab Access (Stipend Varies)",
+      "Perks": "Core Earth Sciences & Tech Track",
+      "Application Link": "https://www.iitism.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Bhilai & IIT Palakkad",
+      "Program/Role": "Summer Undergraduate Research Fellowship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Data Science / Embedded / Mechanical / Physics",
+      "Location": "Bhilai / Palakkad",
+      "Mode": "Onsite",
+      "Eligibility": "2nd/3rd Year B.Tech & M.Sc Students",
+      "Open Window": "Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 5000/month (Typical)",
+      "Perks": "High Faculty-to-Intern Attention Ratio",
+      "Application Link": "https://iitpkd.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
       "Organization": "IISc Bangalore",
       "Program/Role": "IISc Summer Fellowship & CeNSE / CSA Internships",
       "Category": "IIT / IISc / NIT Research",
@@ -687,6 +918,48 @@
       "is_paid": true
     },
     {
+      "Organization": "IISER Pune & IISER Kolkata",
+      "Program/Role": "Summer Student Research Programme (SSRP)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Biology / Chemistry / Physics / Data Science / Earth",
+      "Location": "Pune / Kolkata",
+      "Mode": "Onsite",
+      "Eligibility": "B.Sc / M.Sc / Integrated MS / B.Tech Students",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 5000/month (Typical) + Hostel",
+      "Perks": "Premier Pure Science Research Institutes",
+      "Application Link": "https://www.iiserpune.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IISER Bhopal & IISER Mohali",
+      "Program/Role": "Summer Research Internship Program",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Chemical / Data Science / EECS / Biological Sciences",
+      "Location": "Bhopal / Mohali",
+      "Mode": "Onsite",
+      "Eligibility": "UG / PG Science & Engineering Students",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "Hostel + Project Stipend Varies",
+      "Perks": "Strong Interdisciplinary & DSE Track",
+      "Application Link": "https://www.iiserb.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
       "Organization": "IIIT Hyderabad",
       "Program/Role": "SRFP & R&D Summer Internship (CVIT/LTRC)",
       "Category": "IIT / IISc / NIT Research",
@@ -705,6 +978,49 @@
         2,
         3,
         4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIIT Delhi & IIIT Bangalore",
+      "Program/Role": "Summer Research Internship (SRIP)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Security / AI / HCI / VLSI / Computational Biology",
+      "Location": "New Delhi / Bengaluru",
+      "Mode": "Hybrid",
+      "Eligibility": "External B.Tech/M.Tech/M.Sc Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 5000 - 15000/month (Lab Varies)",
+      "Perks": "Great Access to Labs in Delhi NCR & Bengaluru",
+      "Application Link": "https://www.iiitd.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "ISI Kolkata & CMI Chennai",
+      "Program/Role": "Summer Internship in Stats / Math / CS",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Statistics / Machine Learning / Cryptography / Algorithms",
+      "Location": "Kolkata / Chennai",
+      "Mode": "Onsite",
+      "Eligibility": "B.Sc/M.Sc/B.Stat/B.Math/B.Tech Students",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "Travel + Hostel / Fellowship Varies",
+      "Perks": "Elite Quantitative & Theoretical CS Mentorship",
+      "Application Link": "https://www.isical.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3
       ],
       "is_paid": true
     },
@@ -760,11 +1076,11 @@
       "Mode": "Hybrid",
       "Eligibility": "UG/PG/MBA Graduates (Dept/Faculty Openings)",
       "Open Window": "Rolling / Spring",
-      "Deadline": "Seasonal",
+      "Deadline": "Rolling",
       "Stipend": "INR 25000 - 45000/month (RA Roles)",
       "Perks": "Work Directly with IIMA Faculty Before MBA/PhD",
       "Application Link": "https://www.iima.ac.in",
-      "Status": "Seasonal Window",
+      "Status": "Rolling",
       "Source": "Curated",
       "open_months": [
         1,
@@ -791,11 +1107,11 @@
       "Mode": "Hybrid",
       "Eligibility": "UG/PG/MBA Students Nationwide",
       "Open Window": "Jan - Apr & Rolling",
-      "Deadline": "Seasonal",
+      "Deadline": "Rolling",
       "Stipend": "INR 15000 - 40000/month",
       "Perks": "Startup Incubation & Policy Research Exposure",
       "Application Link": "https://www.iimb.ac.in",
-      "Status": "Seasonal Window",
+      "Status": "Rolling",
       "Source": "Curated",
       "open_months": [
         1,
@@ -822,11 +1138,11 @@
       "Mode": "Onsite",
       "Eligibility": "Graduates / Pre-MBA / Engineering Students",
       "Open Window": "Rolling / Spring",
-      "Deadline": "Seasonal",
+      "Deadline": "Rolling",
       "Stipend": "INR 20000 - 40000/month",
       "Perks": "Finance Lab & Faculty Research Projects",
       "Application Link": "https://www.iimcal.ac.in",
-      "Status": "Seasonal Window",
+      "Status": "Rolling",
       "Source": "Curated",
       "open_months": [
         1,
@@ -875,11 +1191,65 @@
       "Mode": "Hybrid",
       "Eligibility": "BBA / Engineering / MA Economics Students",
       "Open Window": "Rolling",
-      "Deadline": "Seasonal",
+      "Deadline": "Rolling",
       "Stipend": "INR 15000 - 30000/month",
       "Perks": "Published Paper Co-Authorship Opportunities",
       "Application Link": "https://www.iimidr.ac.in",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIM Shillong & IIM Ranchi / Trichy",
+      "Program/Role": "IIM Research Associate & Management Internships",
+      "Category": "IIM & Management",
+      "Domain": "Sustainability / Analytics / HR / Operations",
+      "Location": "Shillong / Ranchi / Trichy",
+      "Mode": "Hybrid",
+      "Eligibility": "UG/PG Graduates & Management Aspirants",
+      "Open Window": "Jan - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 15000 - 25000/month",
+      "Perks": "Pre-Doctoral Research & Policy Immersion",
+      "Application Link": "https://www.iimshillong.ac.in",
       "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "XLRI & MDI Gurgaon",
+      "Program/Role": "Research Assistantship & Policy Lab Internships",
+      "Category": "IIM & Management",
+      "Domain": "HR / Industrial Relations / Finance / Strategy",
+      "Location": "Jamshedpur / Gurugram",
+      "Mode": "Hybrid",
+      "Eligibility": "Graduates & Management Students",
+      "Open Window": "Rolling",
+      "Deadline": "Rolling",
+      "Stipend": "INR 15000 - 30000/month",
+      "Perks": "Top Business School Faculty Projects",
+      "Application Link": "https://xlri.ac.in",
+      "Status": "Rolling",
       "Source": "Curated",
       "open_months": [
         1,
@@ -917,6 +1287,201 @@
         2,
         3,
         12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Supreme Court of India",
+      "Program/Role": "Law Clerk-cum-Research Associate & Summer Intern",
+      "Category": "Law & Public Policy",
+      "Domain": "Constitutional / Corporate / Civil Law",
+      "Location": "New Delhi",
+      "Mode": "Onsite",
+      "Eligibility": "Final Year LLB / Integrated BA-LLB & Law Grads",
+      "Open Window": "Year-Round / Spring",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 20000 - 80000/month (Clerk Role)",
+      "Perks": "Highest Judicial Research Exposure in India",
+      "Application Link": "https://main.sci.gov.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Competition Commission of India (CCI)",
+      "Program/Role": "CCI Internship Programme",
+      "Category": "Law & Public Policy",
+      "Domain": "Antitrust / Economics / Competition Law / Regulatory",
+      "Location": "New Delhi",
+      "Mode": "Onsite",
+      "Eligibility": "UG/PG Students in Law / Economics / Finance",
+      "Open Window": "Monthly Terms",
+      "Deadline": "Rolling",
+      "Stipend": "Unpaid / Honorarium Varies",
+      "Perks": "Premier Regulatory Policy Internship",
+      "Application Link": "https://www.cci.gov.in",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": false
+    },
+    {
+      "Organization": "National Human Rights Commission (NHRC)",
+      "Program/Role": "NHRC Summer & Winter Internship Programme",
+      "Category": "Law & Public Policy",
+      "Domain": "Human Rights / Constitutional Law / Social Policy",
+      "Location": "New Delhi / Online",
+      "Mode": "Hybrid",
+      "Eligibility": "3rd Year+ LLB / MA / MSW / Humanities Students",
+      "Open Window": "Apr - Jun & Nov - Dec",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 2000/month + Certificate",
+      "Perks": "Work on Live Human Rights Cases & Prison Visits",
+      "Application Link": "https://nhrc.nic.in",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        4,
+        5,
+        6,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "PRS Legislative Research",
+      "Program/Role": "LAMP Fellowship (Legislative Assistant to MP)",
+      "Category": "Law & Public Policy",
+      "Domain": "Parliamentary Policy / Bills Analysis / Economics",
+      "Location": "New Delhi",
+      "Mode": "Onsite",
+      "Eligibility": "Indian Graduates Under Age 25 (Any Stream)",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 25000/month",
+      "Perks": "Work Directly With Members of Parliament",
+      "Application Link": "https://prsindia.org/lamp",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Law Commission of India",
+      "Program/Role": "Law Commission Internship Programme",
+      "Category": "Law & Public Policy",
+      "Domain": "Legal Research & Legislative Drafting",
+      "Location": "New Delhi",
+      "Mode": "Onsite",
+      "Eligibility": "Law Students (3-Yr & 5-Yr LLB Programs)",
+      "Open Window": "Summer (May-Jun) & Winter",
+      "Deadline": "Seasonal",
+      "Stipend": "Unpaid",
+      "Perks": "Contribute to National Legal Reform Reports",
+      "Application Link": "https://lawcommissionofindia.nic.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        5,
+        6
+      ],
+      "is_paid": false
+    },
+    {
+      "Organization": "IDC IIT Bombay",
+      "Program/Role": "IDC Summer Design Internship & Portfolio Track",
+      "Category": "Design & Product",
+      "Domain": "UI/UX / Industrial Design / Animation / Interaction",
+      "Location": "Mumbai",
+      "Mode": "Onsite",
+      "Eligibility": "B.Des / M.Des / Visual Design Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Stipend Varies by Studio/Project",
+      "Perks": "Premier Design School in India",
+      "Application Link": "https://www.idc.iitb.ac.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "NID Ahmedabad & IISc CPDM",
+      "Program/Role": "Design Research & Product Design Internships",
+      "Category": "Design & Product",
+      "Domain": "Product Design / Ergonomics / UX Research",
+      "Location": "Ahmedabad / Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "Design & Engineering Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies by Faculty Lab",
+      "Perks": "Work on Hardware & Consumer UX Prototyping",
+      "Application Link": "https://www.nid.edu",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Flipkart & Razorpay APM Programs",
+      "Program/Role": "Associate Product Manager (APM) Internships",
+      "Category": "Design & Product",
+      "Domain": "Product Strategy / Growth Analytics / Consumer Tech",
+      "Location": "Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final / Final Year Any Stream (Strong Product Sense)",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 75000 - 100000/month",
+      "Perks": "Top Product Management Launchpad in India",
+      "Application Link": "https://www.flipkartcareers.com",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
       ],
       "is_paid": true
     },
@@ -998,10 +1563,10 @@
       "Open Window": "Spring / Summer / Fall",
       "Deadline": "Rolling",
       "Stipend": "Up to USD 5000 Need-Based Stipend",
-      "Perks": "Sponsored by Meta",
-      "Application Link": "GitHub & Solana",
+      "Perks": "Sponsored by Meta GitHub & Solana",
+      "Application Link": "https://fellowship.mlh.io",
       "Status": "Rolling",
-      "Source": "Rolling",
+      "Source": "Curated",
       "open_months": [
         1,
         2,
@@ -1015,6 +1580,28 @@
         10,
         11,
         12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "C4GT (Code for GovTech)",
+      "Program/Role": "Code for GovTech Dedicated Mentoring Program",
+      "Category": "Student Programs & Fellowships",
+      "Domain": "Open-Source Digital Public Infrastructure (DPI)",
+      "Location": "Remote (India)",
+      "Mode": "Remote",
+      "Eligibility": "College Students & Fresh Graduates (Coding)",
+      "Open Window": "Apr - Jun",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 100000 Total Stipend (~2 months)",
+      "Perks": "Build Beckn / ONDC / DIKSHA / ABDM GovTech OS",
+      "Application Link": "https://www.codeforgovtech.in",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        4,
+        5,
+        6
       ],
       "is_paid": true
     },
@@ -1133,6 +1720,50 @@
         1,
         2,
         3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Uber India",
+      "Program/Role": "Uber HackTag & She++ Campus Program",
+      "Category": "Student Programs & Fellowships",
+      "Domain": "DSA / System Design / Backend Engineering",
+      "Location": "Bengaluru / Hyderabad",
+      "Mode": "Hybrid",
+      "Eligibility": "Engineering Students Nationwide",
+      "Open Window": "Jan - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 125000 - 150000/month (Interns)",
+      "Perks": "Direct Uber Summer Internship Pipeline",
+      "Application Link": "https://www.uber.com/in/en/careers/teams/university",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Myntra & Walmart India",
+      "Program/Role": "HackerRamp & Walmart Sparkplug Challenge",
+      "Category": "Student Programs & Fellowships",
+      "Domain": "Fashion AI / Distributed Tech / Supply Chain",
+      "Location": "Bengaluru / Chennai",
+      "Mode": "Hybrid",
+      "Eligibility": "All Engineering Campuses Across India",
+      "Open Window": "Jul - Sep",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 80000 - 120000/month Internships",
+      "Perks": "Hackathon Fast-Track to PPOs",
+      "Application Link": "https://unstop.com",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        7,
+        8,
+        9
       ],
       "is_paid": true
     },
@@ -1312,6 +1943,29 @@
       "is_paid": true
     },
     {
+      "Organization": "Sprinklr & Intuit India",
+      "Program/Role": "Product Engineering Summer Intern",
+      "Category": "Private Tech",
+      "Domain": "Full-Stack / SaaS / Distributed Analytics",
+      "Location": "Gurugram / Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year Engineering Students",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 100000 - 180000/month",
+      "Perks": "Very High Intern-to-Full-Time Conversion",
+      "Application Link": "https://www.intuit.com/careers/students",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
       "Organization": "Goldman Sachs India",
       "Program/Role": "Summer Analyst & Engineering Campus Hiring",
       "Category": "Finance & Consulting",
@@ -1380,6 +2034,29 @@
       "is_paid": true
     },
     {
+      "Organization": "Morgan Stanley & American Express India",
+      "Program/Role": "Technology & Risk Summer Analyst",
+      "Category": "Finance & Consulting",
+      "Domain": "FinTech / Machine Learning Risk / Java Cloud",
+      "Location": "Mumbai / Bengaluru / Gurugram",
+      "Mode": "Hybrid",
+      "Eligibility": "Pre-Final Year Engineering / Quant Students",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 80000 - 110000/month",
+      "Perks": "Global Finance Mentorship & PPO",
+      "Application Link": "https://www.morganstanley.com/people-opportunities/students-and-graduates",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
       "Organization": "Tata Steel / L&T / Reliance",
       "Program/Role": "Core Engineering Graduate & Summer Trainee",
       "Category": "Finance & Consulting",
@@ -1419,6 +2096,28 @@
       "Source": "Curated",
       "open_months": [
         8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "ITC Limited",
+      "Program/Role": "ITC Interrobang & KITES Summer Internship",
+      "Category": "Finance & Consulting",
+      "Domain": "Supply Chain / FMCG Operations / Brand / Tech",
+      "Location": "Kolkata / Bengaluru / Pan-India",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year Engineering & MBA Students",
+      "Open Window": "Sep - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 40000 - 150000/month",
+      "Perks": "Top Legacy FMCG Pre-Placement Track",
+      "Application Link": "https://www.itcportal.com/careers",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
         9,
         10,
         11
@@ -1872,6 +2571,130 @@
       "Stipend": "Paid (Company Standard)",
       "Perks": "Live ATS Opening (Posted 2026-07-01)",
       "Application Link": "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92",
+      "Status": "Rolling",
+      "Source": "Ashby",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Notion",
+      "Program/Role": "Software Engineer Intern (Summer 2027)",
+      "Category": "Private Tech",
+      "Domain": "Productivity / Software",
+      "Location": "San Francisco, California",
+      "Mode": "Hybrid",
+      "Eligibility": "UG / PG Students & Recent Graduates",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Stipend": "Paid (Company Standard)",
+      "Perks": "Live ATS Opening (Posted 2026-08-14)",
+      "Application Link": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
+      "Status": "Rolling",
+      "Source": "Ashby",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Notion",
+      "Program/Role": "Software Engineer Intern, Mobile (Winter 2027)",
+      "Category": "Private Tech",
+      "Domain": "Productivity / Software",
+      "Location": "San Francisco, California",
+      "Mode": "Hybrid",
+      "Eligibility": "UG / PG Students & Recent Graduates",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Stipend": "Paid (Company Standard)",
+      "Perks": "Live ATS Opening (Posted 2026-09-24)",
+      "Application Link": "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7",
+      "Status": "Rolling",
+      "Source": "Ashby",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Notion",
+      "Program/Role": "Software Engineering Intern, Frontend (Summer 2027)",
+      "Category": "Private Tech",
+      "Domain": "Productivity / Software",
+      "Location": "New York, New York",
+      "Mode": "Hybrid",
+      "Eligibility": "UG / PG Students & Recent Graduates",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Stipend": "Paid (Company Standard)",
+      "Perks": "Live ATS Opening (Posted 2026-11-06)",
+      "Application Link": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+      "Status": "Rolling",
+      "Source": "Ashby",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Notion",
+      "Program/Role": "Product Design Intern (Summer 2027)",
+      "Category": "Private Tech",
+      "Domain": "Productivity / Software",
+      "Location": "New York, New York",
+      "Mode": "Hybrid",
+      "Eligibility": "UG / PG Students & Recent Graduates",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Stipend": "Paid (Company Standard)",
+      "Perks": "Live ATS Opening (Posted 2026-11-10)",
+      "Application Link": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
       "Status": "Rolling",
       "Source": "Ashby",
       "open_months": [

@@ -1,0 +1,38 @@
+[
+  {
+    "program": "IIT Delhi SRFP / IITR SPARK / IITM SFP",
+    "cgpa_reality": "Top 10-15% rank or 8.5+ CGPA recommended (SRFP requires Top-10 dept rank proof)",
+    "selection_rounds": "SOP (400-500 words) + College Transcripts + College NOC + Recommendation",
+    "prep_focus": "Build 2 strong domain projects on GitHub & align SOP with specific host faculty papers."
+  },
+  {
+    "program": "Google Summer of Code (GSoC) / C4GT / LFX",
+    "cgpa_reality": "No CGPA cutoff — Tier-2/3 colleges have very high selection rates if PRs are strong",
+    "selection_rounds": "Merged Open-Source PRs + Architecture Proposal Doc + Maintainer Review",
+    "prep_focus": "Pick 1 org 6-8 weeks early, fix 'good first issue' bugs, and write a week-by-week timeline."
+  },
+  {
+    "program": "Flipkart GRiD / Uber HackTag / JPMorgan Code for Good",
+    "cgpa_reality": "Typically 6.5 - 7.0+ CGPA with zero active backlogs",
+    "selection_rounds": "Round 1 Online MCQ + DSA Coding -> Team Hackathon Prototype -> Technical Interviews",
+    "prep_focus": "Medium LeetCode (Graphs, DP, Trees), System Design basics & fast full-stack prototyping."
+  },
+  {
+    "program": "Amazon ML Summer School",
+    "cgpa_reality": "Open to pre-final/final year engineering across India regardless of tier",
+    "selection_rounds": "20-question ML Math/Stat MCQs (Linear Algebra, Probability) + 2 DSA Coding Questions",
+    "prep_focus": "Revise Matrix Calculus, Bayes Theorem, Gradient Descent + Arrays/Trees DSA."
+  },
+  {
+    "program": "Goldman Sachs / Google STEP / Microsoft Explore",
+    "cgpa_reality": "Generally 7.5+ CGPA (Resume shortlisting rewards CP ratings & internships)",
+    "selection_rounds": "Online Assessment (Aptitude + 2-3 DSA) -> 2-3 Live Coding & CS Fundamentals Rounds",
+    "prep_focus": "NeetCode 150, DBMS/OS/OOP fundamentals, clean code walkthroughs under time pressure."
+  },
+  {
+    "program": "ISRO / DRDO / MeitY / NITI Aayog / RBI",
+    "cgpa_reality": "Minimum 60% - 75% aggregate + Mandatory College Recommendation / NOC",
+    "selection_rounds": "Merit Shortlisting + SOP / Statement of Area + Lab/Ministry Review",
+    "prep_focus": "Apply early (Feb-Mar for summer) and prepare HOD-signed NOC before portal closes."
+  }
+]
