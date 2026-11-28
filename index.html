@@ -3,17 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>India Internships Hub — Govt, IIT/IIM, Student Programs &amp; Private Tech</title>
+<title>India Internships Hub — SaaS Dashboard, Eligibility Wizard &amp; Student Portal</title>
 <style>
   :root {
     --bg: #070b14;
-    --surface: #0f172a;
+    --sidebar: #0b1120;
+    --surface: #10182b;
     --surface-2: #17233b;
-    --border: #263554;
+    --border: #253455;
     --text: #f8fafc;
     --muted: #94a3b8;
     --saffron: #ff9933;
-    --india-green: #138808;
+    --green: #4ade80;
     --cyan: #38bdf8;
     --gold: #fbbf24;
     --pink: #f472b6;
@@ -21,78 +22,96 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-    background: radial-gradient(circle at top right, #1b173a 0%, var(--bg) 52%);
-    color: var(--text);
-    line-height: 1.5;
-    min-height: 100vh;
+    background: var(--bg); color: var(--text); line-height: 1.5; min-height: 100vh;
   }
-  .wrap { max-width: 1340px; margin: 0 auto; padding: 24px 18px 64px; }
-  header {
-    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;
-    border-bottom: 1px solid var(--border); padding-bottom: 18px; margin-bottom: 20px;
+  .shell { display: flex; min-height: 100vh; }
+
+  .sidebar {
+    width: 264px; flex-shrink: 0; background: var(--sidebar); border-right: 1px solid var(--border);
+    padding: 18px 13px; display: flex; flex-direction: column; gap: 16px; position: sticky; top: 0; height: 100vh; overflow-y: auto;
   }
+  .brand { padding: 4px 6px; }
   .badge-top {
-    display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase;
-    padding: 4px 10px; border-radius: 999px;
-    background: linear-gradient(90deg, rgba(255,153,51,.22), rgba(56,189,248,.2), rgba(19,136,8,.22));
-    border: 1px solid var(--cyan); color: #e0f2fe; margin-bottom: 8px;
+    display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .7px; text-transform: uppercase;
+    padding: 3px 8px; border-radius: 999px;
+    background: linear-gradient(90deg, rgba(255,153,51,.22), rgba(56,189,248,.2)); border: 1px solid var(--cyan); color: #e0f2fe;
   }
-  h1 {
-    font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 800;
+  .brand h1 {
+    font-size: 1.18rem; font-weight: 800; margin-top: 8px;
     background: linear-gradient(90deg, #ff9933, #ffffff, #38bdf8, #4ade80);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   }
-  .sub { color: var(--muted); font-size: 0.9rem; max-width: 780px; margin-top: 4px; }
+  .nav-group { font-size: 0.69rem; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); padding: 0 10px; margin-bottom: 5px; font-weight: 700; }
+  .nav-btn {
+    width: 100%; text-align: left; background: transparent; border: 1px solid transparent; color: var(--muted);
+    padding: 8px 10px; border-radius: 9px; font-size: 0.83rem; font-weight: 600; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;
+  }
+  .nav-btn:hover { background: rgba(255,255,255,.03); color: #fff; }
+  .nav-btn.active { background: rgba(56,189,248,.14); color: #fff; border-color: rgba(56,189,248,.4); }
+  .nav-cnt { font-size: 0.71rem; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--cyan); }
+
+  .main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .topbar {
+    position: sticky; top: 0; z-index: 20; background: rgba(7,11,20,.92); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border); padding: 12px 22px;
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+  }
+  .search-box { flex: 1 1 280px; max-width: 480px; }
+  .content { padding: 20px 22px 64px; max-width: 1320px; width: 100%; }
+
+  input, select, textarea {
+    width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px; font-size: 0.84rem; outline: none; font-family: inherit;
+  }
+  input:focus, select:focus, textarea:focus { border-color: var(--cyan); }
   .btn {
     border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
-    padding: 9px 14px; border-radius: 10px; font-size: 0.84rem; font-weight: 600; cursor: pointer;
+    padding: 8px 12px; border-radius: 9px; font-size: 0.81rem; font-weight: 600; cursor: pointer;
     text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
   }
   .btn:hover { border-color: var(--cyan); }
   .btn-primary { background: linear-gradient(90deg, #ea580c, #2563eb); border-color: transparent; color: #fff; }
 
-  .kpis {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-    gap: 12px; margin-bottom: 20px;
-  }
-  .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
-  .kpi-label { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
-  .kpi-val { font-size: 1.5rem; font-weight: 800; margin-top: 4px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 13px 15px; }
+  .kpi-label { font-size: 0.71rem; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
+  .kpi-val { font-size: 1.48rem; font-weight: 800; margin-top: 3px; }
 
-  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
-  .tab-btn {
-    padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border);
-    background: var(--surface); color: var(--muted); font-weight: 600; font-size: 0.84rem; cursor: pointer;
-  }
-  .tab-btn.active { background: rgba(56,189,248,.16); color: #fff; border-color: var(--cyan); }
   .panel { display: none; }
   .panel.active { display: block; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 16px; }
+  .card h2 { font-size: 1.04rem; margin-bottom: 10px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
 
-  .cat-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .bar-row { margin-bottom: 10px; }
+  .bar-meta { display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 4px; }
+  .bar-track { height: 9px; border-radius: 999px; background: var(--bg); overflow: hidden; border: 1px solid var(--border); }
+  .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--saffron), var(--cyan)); }
+
+  .spark-bars { display: flex; align-items: flex-end; gap: 6px; height: 135px; padding-top: 16px; }
+  .spark-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; cursor: pointer; }
+  .spark-fill { width: 100%; border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, var(--cyan), #1d4ed8); min-height: 6px; transition: .15s; }
+  .spark-col:hover .spark-fill { background: var(--saffron); }
+  .spark-lbl { font-size: 0.68rem; color: var(--muted); }
+
+  .cat-chips { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 12px; }
   .chip {
-    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
-    background: var(--surface); color: var(--muted); font-size: 0.78rem; font-weight: 600; cursor: pointer;
+    padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--muted); font-size: 0.77rem; font-weight: 600; cursor: pointer;
   }
   .chip.active { background: rgba(255,153,51,.2); color: #fed7aa; border-color: var(--saffron); }
-
-  .controls {
-    display: flex; flex-wrap: wrap; gap: 10px; background: var(--surface);
-    padding: 12px; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 14px;
-  }
-  input, select, textarea {
-    background: var(--bg); color: var(--text); border: 1px solid var(--border);
-    border-radius: 8px; padding: 8px 10px; font-size: 0.84rem; outline: none; font-family: inherit;
-  }
-  input:focus, select:focus, textarea:focus { border-color: var(--cyan); }
-  .grow { flex: 1 1 240px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 9px; background: var(--surface); padding: 11px; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 14px; }
+  .controls select { width: auto; }
 
   .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.83rem; min-width: 1050px; }
-  th, td { padding: 11px 12px; border-bottom: 1px solid rgba(38,53,84,.65); text-align: left; vertical-align: middle; }
-  th { font-size: 0.72rem; text-transform: uppercase; color: var(--muted); background: rgba(23,35,59,.6); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; min-width: 1020px; }
+  th, td { padding: 10px 11px; border-bottom: 1px solid rgba(37,52,85,.65); text-align: left; vertical-align: middle; }
+  th { font-size: 0.71rem; text-transform: uppercase; color: var(--muted); background: rgba(23,35,59,.6); }
   tr:hover td { background: rgba(255,255,255,.02); }
 
-  .pill { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 0.71rem; font-weight: 700; white-space: nowrap; }
+  .pill { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
   .p-govt { background: rgba(255,153,51,.18); color: #fdba74; border: 1px solid rgba(255,153,51,.4); }
   .p-iit { background: rgba(56,189,248,.16); color: #bae6fd; border: 1px solid rgba(56,189,248,.4); }
   .p-iim { background: rgba(168,85,247,.18); color: #e9d5ff; border: 1px solid rgba(168,85,247,.4); }
@@ -103,237 +122,244 @@
   .p-roll { background: rgba(56,189,248,.15); color: #7dd3fc; }
   .p-seas { background: rgba(251,191,36,.15); color: #fde047; }
 
-  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
-  .card h2 { font-size: 1.05rem; margin-bottom: 10px; }
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
-  .months-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(95px, 1fr)); gap: 8px; margin-bottom: 16px; }
-  .m-box {
-    background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; cursor: pointer;
-  }
+  .months-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; margin-bottom: 16px; }
+  .m-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; cursor: pointer; }
   .m-box.active { border-color: var(--saffron); background: rgba(255,153,51,.14); }
-  .m-box strong { display: block; font-size: 0.9rem; }
-  .m-box span { font-size: 0.75rem; color: var(--cyan); }
+  .m-box strong { display: block; font-size: 0.88rem; }
+  .m-box span { font-size: 0.74rem; color: var(--cyan); }
   .small-sub { display: block; font-size: 0.73rem; color: var(--muted); margin-top: 2px; }
+
+  .modal-bg { position: fixed; inset: 0; background: rgba(2,6,18,.8); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 60; }
+  .modal-bg.open { display: flex; }
+  .modal { background: var(--surface); border: 1px solid var(--cyan); border-radius: 16px; max-width: 640px; width: 100%; padding: 20px; }
+  .mob-toggle { display: none; }
+  @media (max-width: 860px) {
+    .sidebar { position: fixed; left: -275px; z-index: 40; transition: .2s; }
+    .sidebar.open { left: 0; }
+    .mob-toggle { display: inline-flex; }
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="badge-top">Auto-Updated 6-Hourly</span>
+      <h1>India Internships Hub</h1>
+      <span class="small-sub">Govt • IIT/IISc/IIM • Law • Tech</span>
+    </div>
+
     <div>
-      <span class="badge-top">Auto-Updated Every 6 Hours • Largest India Student Hub</span>
-      <h1>India Internships &amp; Student Programs Hub</h1>
-      <p class="sub">All-in-one directory across Government &amp; PSUs (PM Internship, AICTE, ISRO, DRDO, RBI, MeitY, NITI Aayog), IIT/IISc/NIT Fellowships, IIM Research Assistantships, Global Student Programs (GSoC, LFX, C4GT, Flipkart GRiD), Private Tech &amp; Finance.</p>
+      <div class="nav-group">Dashboard Views</div>
+      <button class="nav-btn active" data-tab="overview">Overview &amp; Analytics <span class="nav-cnt" id="sb-total">-</span></button>
+      <button class="nav-btn" data-tab="dir">All Programs &amp; Wizard</button>
+      <button class="nav-btn" data-tab="cal">12-Month Calendar</button>
+      <button class="nav-btn" data-tab="tracker">My Tracker &amp; Docs <span class="nav-cnt" id="sb-saved">0</span></button>
+      <button class="nav-btn" data-tab="email">Cold Email &amp; SOP</button>
+      <button class="nav-btn" data-tab="prep">Selection Prep &amp; Faculty</button>
+      <button class="nav-btn" data-tab="guide">Templates Vault &amp; RSS</button>
     </div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap">
-      <a class="btn" href="assets/feed.xml" target="_blank">RSS Alerts Feed</a>
-      <a class="btn" href="assets/internships.ics" download>Deadline Calendar (.ics)</a>
-      <a class="btn btn-primary" href="https://github.com/hemant2ai/India-Internships-Hub/issues/new?template=submit_internship.yml" target="_blank">+ Submit Opportunity</a>
+
+    <div>
+      <div class="nav-group">Quick Category Jump</div>
+      <button class="nav-btn sb-cat" data-cat="Government & PSU">Government &amp; PSU <span class="nav-cnt" id="sb-govt">-</span></button>
+      <button class="nav-btn sb-cat" data-cat="IIT / IISc / NIT Research">IIT / IISc / NIT <span class="nav-cnt" id="sb-iit">-</span></button>
+      <button class="nav-btn sb-cat" data-cat="IIM & Management">IIM &amp; Mgmt <span class="nav-cnt" id="sb-iim">-</span></button>
+      <button class="nav-btn sb-cat" data-cat="Student Programs & Fellowships">Student Programs <span class="nav-cnt" id="sb-prog">-</span></button>
+      <button class="nav-btn sb-cat" data-cat="Private Tech">Live Private Tech <span class="nav-cnt" id="sb-priv">-</span></button>
     </div>
-  </header>
 
-  <section class="kpis">
-    <div class="kpi"><div class="kpi-label">Total Opportunities</div><div class="kpi-val" id="k-total">-</div></div>
-    <div class="kpi"><div class="kpi-label">Paid / Funded</div><div class="kpi-val" style="color:#4ade80" id="k-paid">-</div></div>
-    <div class="kpi"><div class="kpi-label">Govt &amp; PSU Schemes</div><div class="kpi-val" style="color:var(--saffron)" id="k-govt">-</div></div>
-    <div class="kpi"><div class="kpi-label">IIT / IISc / IIM</div><div class="kpi-val" style="color:var(--cyan)" id="k-acad">-</div></div>
-    <div class="kpi"><div class="kpi-label">Tracked By Me</div><div class="kpi-val" style="color:var(--pink)" id="k-saved">0</div></div>
-  </section>
+    <div style="margin-top:auto;display:grid;gap:6px;padding-top:10px;border-top:1px solid var(--border)">
+      <a class="btn" style="justify-content:center" href="https://hemant2ai.github.io/" target="_blank">Master Portal</a>
+      <a class="btn" style="justify-content:center" href="https://github.com/hemant2ai/India-Internships-Hub" target="_blank">GitHub Repo</a>
+    </div>
+  </aside>
 
-  <nav class="tabs">
-    <button class="tab-btn active" data-tab="dir">1. All Internships &amp; Wizard</button>
-    <button class="tab-btn" data-tab="cal">2. 12-Month Calendar</button>
-    <button class="tab-btn" data-tab="tracker">3. My Tracker &amp; Docs</button>
-    <button class="tab-btn" data-tab="email">4. Cold Email &amp; SOP</button>
-    <button class="tab-btn" data-tab="prep">5. Selection Prep &amp; Faculty Portals</button>
-    <button class="tab-btn" data-tab="guide">6. Templates Vault &amp; Playbook</button>
-  </nav>
-
-  <!-- TAB 1: MASTER DIRECTORY + ELIGIBILITY WIZARD -->
-  <section id="tab-dir" class="panel active">
-    <div class="card" style="padding:14px 16px;border-color:rgba(255,153,51,.45)">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
-        <strong style="font-size:0.9rem;color:#fed7aa">Am I Eligible? Student Wizard:</strong>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;flex:1">
-          <select id="w-degree">
-            <option value="">Any Degree</option>
-            <option value="btech">B.Tech / B.E. / MCA</option>
-            <option value="bsc">B.Sc / M.Sc / Pure Science</option>
-            <option value="mba">MBA / BBA / Economics / Commerce</option>
-            <option value="law">LLB / Policy / Humanities</option>
-          </select>
-          <select id="w-year">
-            <option value="">Any Year</option>
-            <option value="1st">1st / 2nd Year UG</option>
-            <option value="3rd">3rd / Pre-Final Year</option>
-            <option value="final">Final Year / Graduate</option>
-          </select>
-          <select id="w-cgpa">
-            <option value="">Any CGPA</option>
-            <option value="high">Top Rank / 8.5+ CGPA (IIT SRFP Ready)</option>
-            <option value="mid">6.0 - 8.4 CGPA (Focus Hackathons / GSoC / Govt)</option>
-          </select>
-          <button class="btn" id="btn-wizard-reset" style="padding:6px 10px;font-size:0.78rem">Reset</button>
-        </div>
+  <main class="main">
+    <header class="topbar">
+      <button class="btn mob-toggle" id="btn-menu">Menu</button>
+      <div class="search-box">
+        <input id="top-search" placeholder="Quick search ISRO, IITD, GSoC, stipend, remote... (Press /)">
       </div>
-      <div id="wizard-advice" class="small-sub" style="margin-top:6px;color:#bae6fd"></div>
-    </div>
-
-    <div class="cat-chips" id="cat-chips">
-      <button class="chip active" data-cat="">All Categories</button>
-      <button class="chip" data-cat="Government & PSU">Government &amp; PSU</button>
-      <button class="chip" data-cat="IIT / IISc / NIT Research">IIT / IISc / NIT</button>
-      <button class="chip" data-cat="IIM & Management">IIM &amp; Management</button>
-      <button class="chip" data-cat="Law & Public Policy">Law &amp; Policy</button>
-      <button class="chip" data-cat="Design & Product">Design &amp; Product</button>
-      <button class="chip" data-cat="Student Programs & Fellowships">Student Programs</button>
-      <button class="chip" data-cat="Private Tech">Private Tech (Live)</button>
-      <button class="chip" data-cat="Finance & Consulting">Finance &amp; Core</button>
-    </div>
-
-    <div class="controls">
-      <input id="f-q" class="grow" placeholder="Search ISRO, IIT Delhi, IIM, GSoC, Bengaluru, Python, Law, Finance...">
-      <select id="f-mode">
-        <option value="">All Modes</option>
-        <option value="Remote">Remote</option>
-        <option value="Hybrid">Hybrid</option>
-        <option value="Onsite">Onsite</option>
-      </select>
-      <select id="f-paid">
-        <option value="">All Stipends</option>
-        <option value="paid">Paid / Stipend / Hostel</option>
-      </select>
-      <select id="f-status">
-        <option value="">All Statuses</option>
-        <option value="Open Now">Open Now</option>
-        <option value="Rolling">Rolling</option>
-        <option value="Seasonal Window">Seasonal Window</option>
-      </select>
-      <select id="f-month">
-        <option value="">Any Month</option>
-        <option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option>
-        <option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option>
-        <option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option>
-        <option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option>
-      </select>
-    </div>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Category</th>
-            <th>Organization &amp; Program</th>
-            <th>Location / Mode</th>
-            <th>Eligibility</th>
-            <th>Window &amp; Stipend</th>
-            <th>Status</th>
-            <th>Actions</th>
-          </tr>
-        </thead>
-        <tbody id="dir-tbody"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- TAB 2: 12-MONTH SEASONAL RADAR -->
-  <section id="tab-cal" class="panel">
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-        <div>
-          <h2>Never Miss IIT / Govt / Fellowship Windows Again</h2>
-          <p class="sub" style="font-size:0.82rem">Click any month below to see exact seasonal opportunities opening that month (excluding year-round rolling items so deadlines stand out clearly).</p>
-        </div>
-        <a class="btn btn-primary" href="assets/internships.ics" download>Add All Windows to Calendar (.ics)</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="assets/feed.xml" target="_blank">RSS Feed</a>
+        <a class="btn" href="assets/internships.ics" download>.ICS Calendar</a>
+        <a class="btn btn-primary" href="https://github.com/hemant2ai/India-Internships-Hub/issues/new?template=submit_internship.yml" target="_blank">+ Submit</a>
       </div>
-      <div class="months-grid" id="months-grid"></div>
-      <div id="month-results"></div>
-    </div>
-  </section>
+    </header>
 
-  <!-- TAB 3: PERSONAL TRACKER & PAPERWORK VAULT -->
-  <section id="tab-tracker" class="panel">
-    <div class="grid-2">
-      <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px">
-          <h2>My Saved Application Pipeline (Local Browser Storage)</h2>
-          <button class="btn" id="btn-export-saved">Export Saved CSV</button>
-        </div>
-        <div id="saved-list"></div>
-      </div>
+    <div class="content">
+      <section class="kpis">
+        <div class="kpi"><div class="kpi-label">Total Opportunities</div><div class="kpi-val" id="k-total">-</div></div>
+        <div class="kpi"><div class="kpi-label">Paid / Funded</div><div class="kpi-val" style="color:var(--green)" id="k-paid">-</div></div>
+        <div class="kpi"><div class="kpi-label">Open / Rolling Now</div><div class="kpi-val" style="color:var(--cyan)" id="k-open">-</div></div>
+        <div class="kpi"><div class="kpi-label">Prep Docs Readiness</div><div class="kpi-val" style="color:var(--gold)" id="k-readiness">0%</div></div>
+        <div class="kpi"><div class="kpi-label">Tracked Applications</div><div class="kpi-val" style="color:var(--pink)" id="k-saved">0</div></div>
+      </section>
 
-      <div class="card">
-        <h2>IIT / IIM / ISRO / Govt Document Checklist</h2>
-        <p class="small-sub" style="margin-bottom:10px">Check off each required document before Feb–Mar application windows open:</p>
-        <div id="doc-checklist"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TAB 4: COLD EMAIL & SOP GENERATOR -->
-  <section id="tab-email" class="panel">
-    <div class="grid-2">
-      <div class="card">
-        <h2>Outreach Details</h2>
-        <div style="display:grid;gap:10px">
-          <div><label>Template Type</label>
-            <select id="e-type" style="width:100%">
-              <option value="iit">IIT / IISc / NIT Professor Research Email</option>
-              <option value="iim">IIM Faculty Research Assistantship Email</option>
-              <option value="startup">Indian Startup Founder / CTO Cold Email</option>
-              <option value="sop">500-Word SOP Structure (SRFP / SURGE / ISRO)</option>
-            </select>
+      <!-- VIEW 0: OVERVIEW ANALYTICS DASHBOARD -->
+      <section id="tab-overview" class="panel active">
+        <div class="grid-2">
+          <div class="card">
+            <h2>Category Coverage Breakdown (Click Bar to Explore)</h2>
+            <div id="chart-cats"></div>
           </div>
-          <div><label>Your Name, Degree &amp; Year</label><input id="e-me" value="Aarav Sharma, 3rd Year B.Tech CSE" style="width:100%"></div>
-          <div><label>Target Professor / Founder Name</label><input id="e-target" value="Prof. Mehta" style="width:100%"></div>
-          <div><label>Institute / Company &amp; Research Area</label><input id="e-org" value="IIT Delhi — Applied Computer Vision &amp; Edge AI" style="width:100%"></div>
-          <div><label>1 Specific Paper / Project You Read or Built</label><input id="e-proof" value="Built a real-time lane detection model in PyTorch cutting inference latency by 34% (GitHub link)" style="width:100%"></div>
+          <div class="card">
+            <h2>12-Month Seasonal Opening Peaks (Jan–Dec)</h2>
+            <p class="small-sub">Shows seasonal programs (excludes year-round rolling roles). Click any month bar to open Calendar view.</p>
+            <div class="spark-bars" id="chart-months"></div>
+          </div>
         </div>
-      </div>
-
-      <div class="card">
-        <h2>Ready-to-Send Email / SOP Draft</h2>
-        <textarea id="e-out" rows="15" style="width:100%"></textarea>
-        <button class="btn btn-primary" style="margin-top:10px" id="btn-copy-email">Copy Draft</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- TAB 5: SELECTION PREP & FACULTY PORTALS -->
-  <section id="tab-prep" class="panel">
-    <div class="grid-2">
-      <div class="card">
-        <h2>Selection Reality Check (CGPA Cutoffs &amp; Test Rounds)</h2>
-        <div id="prep-list"></div>
-      </div>
-      <div class="card">
-        <h2>Direct Professor Email Directory (IITs / IISc / IIITH / IIM)</h2>
-        <p class="small-sub" style="margin-bottom:10px">Many IIT &amp; IIM labs recruit external interns directly via professor outreach before official portals open.</p>
-        <div id="faculty-list"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TAB 6: TEMPLATES VAULT & PLAYBOOK -->
-  <section id="tab-guide" class="panel">
-    <div class="card">
-      <h2>Downloadable Student Templates Vault (`NOC`, `Cold Email`, `SOP`, `GSoC Proposal`)</h2>
-      <div class="grid-2" id="templates-list" style="margin-top:10px"></div>
-    </div>
-
-    <div class="card">
-      <h2>How This Hub Auto-Syncs &amp; Club RSS / Webhook Alerts</h2>
-      <div class="grid-2" style="margin-top:10px">
-        <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:14px">
-          <h3 style="font-size:0.95rem;margin-bottom:6px">Auto-Sync Architecture + RSS Alerts</h3>
-          <p class="small-sub">• GitHub Actions runs every 6 hours syncing Govt, IIT/IISc/IIM, Fellowships &amp; live India-hiring ATS feeds.<br>• Subscribe your placement club Discord/Telegram to <code>assets/feed.xml</code> (RSS 2.0) or run <code>notify_webhooks.py</code>.<br>• Rebuilds JSON, README tables, and <code>assets/internships.ics</code> calendar reminders automatically.</p>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+            <h2>Spotlight: Open Now &amp; Flagship Paid Opportunities</h2>
+            <button class="btn" onclick="openTab('dir')">View All Programs -></button>
+          </div>
+          <div class="grid-3" id="spotlight-grid"></div>
         </div>
-        <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:14px">
-          <h3 style="font-size:0.95rem;margin-bottom:6px">Year-Wise Strategy for Indian Students</h3>
-          <p class="small-sub">• <strong>1st/2nd Year:</strong> Target Postman Student Expert, GSoC starter orgs, Google STEP, Microsoft Explore &amp; AICTE.<br>• <strong>3rd Year:</strong> Apply Dec–Feb for IIT SRFP/SURGE/SPARK + IAS Fellowship + ISRO/DRDO (keep NOC &amp; SOP ready early!).<br>• <strong>Off-Campus:</strong> Use <code>Remote</code> + Live Private Tech filters + direct founder cold emails.</p>
+      </section>
+
+      <!-- VIEW 1: ALL PROGRAMS + STUDENT ELIGIBILITY WIZARD -->
+      <section id="tab-dir" class="panel">
+        <div class="card" style="padding:13px 15px;border-color:rgba(255,153,51,.45)">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
+            <strong style="font-size:0.88rem;color:#fed7aa">Am I Eligible? Student Wizard:</strong>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;flex:1">
+              <select id="w-degree">
+                <option value="">Any Degree</option>
+                <option value="btech">B.Tech / B.E. / MCA</option>
+                <option value="bsc">B.Sc / M.Sc / Pure Science</option>
+                <option value="mba">MBA / BBA / Economics / Commerce</option>
+                <option value="law">LLB / Policy / Humanities</option>
+              </select>
+              <select id="w-year">
+                <option value="">Any Year</option>
+                <option value="1st">1st / 2nd Year UG</option>
+                <option value="3rd">3rd / Pre-Final Year</option>
+                <option value="final">Final Year / Graduate</option>
+              </select>
+              <select id="w-cgpa">
+                <option value="">Any CGPA</option>
+                <option value="high">Top Rank / 8.5+ CGPA (IIT SRFP Ready)</option>
+                <option value="mid">6.0 - 8.4 CGPA (Hackathons / GSoC / Govt)</option>
+              </select>
+              <button class="btn" id="btn-wizard-reset" style="padding:6px 10px;font-size:0.78rem">Reset</button>
+            </div>
+          </div>
+          <div id="wizard-advice" class="small-sub" style="margin-top:6px;color:#bae6fd"></div>
         </div>
-      </div>
+
+        <div class="cat-chips" id="cat-chips">
+          <button class="chip active" data-cat="">All Categories</button>
+          <button class="chip" data-cat="Government & PSU">Government &amp; PSU</button>
+          <button class="chip" data-cat="IIT / IISc / NIT Research">IIT / IISc / NIT</button>
+          <button class="chip" data-cat="IIM & Management">IIM &amp; Management</button>
+          <button class="chip" data-cat="Law & Public Policy">Law &amp; Policy</button>
+          <button class="chip" data-cat="Design & Product">Design &amp; Product</button>
+          <button class="chip" data-cat="Student Programs & Fellowships">Student Programs</button>
+          <button class="chip" data-cat="Private Tech">Private Tech (Live)</button>
+          <button class="chip" data-cat="Finance & Consulting">Finance &amp; Core</button>
+        </div>
+
+        <div class="controls">
+          <input id="f-q" style="flex:1 1 220px" placeholder="Filter by keyword, city, stipend, domain...">
+          <select id="f-mode"><option value="">All Modes</option><option value="Remote">Remote</option><option value="Hybrid">Hybrid</option><option value="Onsite">Onsite</option></select>
+          <select id="f-paid"><option value="">All Stipends</option><option value="paid">Paid / Stipend / Hostel</option></select>
+          <select id="f-status"><option value="">All Statuses</option><option value="Open Now">Open Now</option><option value="Rolling">Rolling</option><option value="Seasonal Window">Seasonal Window</option></select>
+          <select id="f-month">
+            <option value="">Any Month</option>
+            <option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option><option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option>
+            <option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option><option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Category</th><th>Organization &amp; Program</th><th>Location / Mode</th><th>Eligibility</th><th>Window &amp; Stipend</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody id="dir-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW 2: CALENDAR -->
+      <section id="tab-cal" class="panel">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
+            <div><h2>Seasonal Deadlines Calendar</h2><p class="small-sub">Click any month to view openings starting/active that month.</p></div>
+            <a class="btn btn-primary" href="assets/internships.ics" download>Add to Google/Apple Calendar (.ics)</a>
+          </div>
+          <div class="months-grid" id="months-grid"></div>
+          <div id="month-results"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: MY TRACKER & CHECKLIST -->
+      <section id="tab-tracker" class="panel">
+        <div class="grid-2">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+              <h2>My Application Pipeline</h2>
+              <button class="btn" id="btn-export-saved">Export CSV</button>
+            </div>
+            <div id="saved-list"></div>
+          </div>
+          <div class="card">
+            <h2>IIT / ISRO / Govt Documents Checklist</h2>
+            <div id="doc-checklist"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: COLD EMAIL & SOP -->
+      <section id="tab-email" class="panel">
+        <div class="grid-2">
+          <div class="card">
+            <h2>Outreach Generator</h2>
+            <div style="display:grid;gap:10px">
+              <div><label class="small-sub">Template</label><select id="e-type"><option value="iit">IIT / IISc / NIT Professor Cold Email</option><option value="iim">IIM Research Assistantship Email</option><option value="startup">Indian Startup Founder Cold Email</option><option value="sop">500-Word SOP Structure</option></select></div>
+              <div><label class="small-sub">Your Name &amp; Degree</label><input id="e-me" value="Aarav Sharma, 3rd Year B.Tech CSE"></div>
+              <div><label class="small-sub">Target Name</label><input id="e-target" value="Prof. Mehta"></div>
+              <div><label class="small-sub">Institute / Domain</label><input id="e-org" value="IIT Delhi — Applied Computer Vision &amp; Edge AI"></div>
+              <div><label class="small-sub">Quantified Project Proof</label><input id="e-proof" value="Built a real-time lane detection model in PyTorch cutting inference latency by 34%"></div>
+            </div>
+          </div>
+          <div class="card">
+            <h2>Ready-to-Send Draft</h2>
+            <textarea id="e-out" rows="15"></textarea>
+            <button class="btn btn-primary" style="margin-top:10px" id="btn-copy-email">Copy Draft</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 5: SELECTION PREP & FACULTY DIRECTORIES -->
+      <section id="tab-prep" class="panel">
+        <div class="grid-2">
+          <div class="card"><h2>Selection Cutoffs &amp; Test Rounds</h2><div id="prep-list"></div></div>
+          <div class="card"><h2>Direct Faculty Email Directories</h2><div id="faculty-list"></div></div>
+        </div>
+      </section>
+
+      <!-- VIEW 6: TEMPLATES VAULT & PLAYBOOK -->
+      <section id="tab-guide" class="panel">
+        <div class="card"><h2>Downloadable Templates Vault (`NOC`, `Cold Email`, `SOP`, `GSoC Proposal`)</h2><div class="grid-2" id="templates-list"></div></div>
+      </section>
     </div>
-  </section>
+  </main>
+</div>
+
+<!-- DETAIL MODAL -->
+<div class="modal-bg" id="detail-modal">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:start;gap:10px;margin-bottom:10px">
+      <div><span class="pill p-govt" id="dm-cat"></span><h2 id="dm-title" style="margin-top:6px"></h2></div>
+      <button class="btn" onclick="document.getElementById('detail-modal').classList.remove('open')">Close</button>
+    </div>
+    <div id="dm-body" class="small-sub" style="font-size:0.86rem;color:var(--text);display:grid;gap:8px;margin-bottom:14px"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn-primary" id="dm-link" href="#" target="_blank">Open Official Portal -></a>
+      <button class="btn" id="dm-track">+ Save to My Tracker</button>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -349,66 +375,120 @@ const DOC_ITEMS = [
   "GitHub Portfolio pinned with top 4 documented repositories",
 ];
 
+let hubData = { opportunities: [], category_counts: {}, month_counts: {}, selection_prep: [], faculty_portals: [], templates: [] };
 let allOpps = [];
 let selectedCat = "";
 let selectedCalMonth = new Date().getMonth() + 1;
 
 const esc = s => String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
-
 function catBadge(cat) {
-  if (cat.includes("Government")) return "p-govt";
-  if (cat.includes("IIT")) return "p-iit";
+  if (cat.includes("Government") || cat.includes("Law")) return "p-govt";
+  if (cat.includes("IIT") || cat.includes("Design")) return "p-iit";
   if (cat.includes("IIM")) return "p-iim";
   if (cat.includes("Student")) return "p-prog";
   if (cat.includes("Finance")) return "p-fin";
-  if (cat.includes("Law")) return "p-govt";
-  if (cat.includes("Design")) return "p-iit";
   return "p-priv";
 }
-function statusBadge(st) {
-  if (st === "Open Now") return "p-open";
-  if (st === "Rolling") return "p-roll";
-  return "p-seas";
-}
+function statusBadge(st) { return st === "Open Now" ? "p-open" : (st === "Rolling" ? "p-roll" : "p-seas"); }
 
-function getSaved() {
-  try { return JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"); } catch { return []; }
-}
+window.openTab = (tabName) => {
+  document.querySelectorAll(".nav-btn[data-tab]").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === `tab-${tabName}`));
+  document.getElementById("sidebar").classList.remove("open");
+};
+
+function getSaved() { try { return JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"); } catch { return []; } }
 function saveList(arr) {
   localStorage.setItem(SAVED_KEY, JSON.stringify(arr));
   document.getElementById("k-saved").textContent = arr.length;
+  document.getElementById("sb-saved").textContent = arr.length;
   renderSaved();
 }
+window.trackOpp = (org, role, url) => {
+  const saved = getSaved();
+  if (!saved.some(x => x.org === org && x.role === role)) { saved.push({ org, role, url, stage: "Wishlist" }); saveList(saved); }
+};
+window.updateStage = (i, stage) => { const s = getSaved(); if (s[i]) { s[i].stage = stage; saveList(s); } };
+window.removeSaved = (i) => { const s = getSaved(); s.splice(i, 1); saveList(s); };
+
+function renderSaved() {
+  const saved = getSaved();
+  document.getElementById("k-saved").textContent = saved.length;
+  document.getElementById("sb-saved").textContent = saved.length;
+  document.getElementById("saved-list").innerHTML = saved.length
+    ? saved.map((s, i) => `
+      <div style="padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+        <div><strong>${esc(s.org)}</strong><span class="small-sub">${esc(s.role)}</span></div>
+        <div style="display:flex;gap:6px;align-items:center">
+          <select onchange="updateStage(${i}, this.value)" style="width:auto;padding:4px 8px;font-size:0.78rem">
+            ${["Wishlist","SOP/NOC Prep","Applied","Interviewing","Offer"].map(st => `<option ${s.stage===st?"selected":""}>${st}</option>`).join("")}
+          </select>
+          <a class="btn" style="padding:4px 8px;font-size:0.75rem" href="${esc(s.url)}" target="_blank">Portal</a>
+          <button class="btn" style="padding:4px 8px;font-size:0.75rem" onclick="removeSaved(${i})">x</button>
+        </div>
+      </div>`).join("")
+    : `<p class="small-sub">Click <strong>+ Track</strong> on any program to track your applications here.</p>`;
+}
+
+function renderChecklist() {
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(DOCS_KEY) || "{}"); } catch {}
+  const doneCount = DOC_ITEMS.filter((_, idx) => Boolean(state[idx])).length;
+  document.getElementById("k-readiness").textContent = `${Math.round((doneCount / DOC_ITEMS.length) * 100)}%`;
+  document.getElementById("doc-checklist").innerHTML = DOC_ITEMS.map((item, idx) => `
+    <label style="display:flex;gap:8px;align-items:center;padding:8px;background:var(--bg);border:1px solid var(--border);border-radius:8px;margin-bottom:6px;cursor:pointer;font-size:0.83rem">
+      <input type="checkbox" ${state[idx] ? "checked" : ""} onchange="toggleDoc(${idx}, this.checked)" style="width:auto">
+      <span>${esc(item)}</span>
+    </label>`).join("");
+}
+window.toggleDoc = (idx, checked) => {
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(DOCS_KEY) || "{}"); } catch {}
+  state[idx] = checked;
+  localStorage.setItem(DOCS_KEY, JSON.stringify(state));
+  renderChecklist();
+};
 
 function matchesWizard(o) {
   const deg = document.getElementById("w-degree").value;
   const yr = document.getElementById("w-year").value;
   const cg = document.getElementById("w-cgpa").value;
   const text = `${o.Category} ${o.Domain} ${o.Eligibility} ${o.Perks}`.toLowerCase();
-
   if (deg === "btech" && !/(b\.tech|b\.e\.|eng|cs|ai|ml|software|ece|open|any|all|ug|students|fresh|mechanical|vlsi|hack|fintech)/.test(text)) return false;
   if (deg === "bsc" && !/(b\.sc|m\.sc|science|physics|chem|bio|math|stat|data|all|ug|students|research)/.test(text)) return false;
   if (deg === "mba" && !/(mba|bba|mgmt|management|econ|finance|commerce|strategy|consulting|marketing|product|any|all|ug|pg|grad)/.test(text)) return false;
   if (deg === "law" && !/(law|llb|policy|legal|human|parliament|judic|regulat|any|all|grad|govt)/.test(text)) return false;
-
   if (yr === "1st" && !/(1st|2nd|all|any|year-round|campus|open|beginner|ug|students|step|explore|postman)/.test(text)) return false;
   if (yr === "final" && !/(final|grad|all|any|ug|pg|research|clerk|fellow)/.test(text)) return false;
-
   if (cg === "mid" && /(top 10 rank|top 20%)/.test(text)) return false;
   return true;
 }
 
 function updateWizardAdvice() {
-  const deg = document.getElementById("w-degree").value;
-  const yr = document.getElementById("w-year").value;
-  const cg = document.getElementById("w-cgpa").value;
+  const deg = document.getElementById("w-degree").value, yr = document.getElementById("w-year").value, cg = document.getElementById("w-cgpa").value;
   const adv = [];
-  if (yr === "1st") adv.push("1st/2nd Yr Tip: Focus on Google STEP, Microsoft Explore, Postman Student Expert, AICTE & GSoC starter orgs.");
-  if (yr === "3rd") adv.push("Pre-Final Tip: Prioritize IIT SRFP/SURGE/SPARK (Feb-Mar), ISRO/DRDO, Flipkart GRiD & Big-Tech Summer Interns.");
-  if (cg === "mid") adv.push("Below 8.5 CGPA? Skip strict rank-cutoff fellowships & prioritize GSoC, C4GT, MLH, Hackathons & Startup Cold Emails (0 CGPA filter!).");
-  if (deg === "law") adv.push("Law/Policy Tip: Check PRS LAMP Fellowship, NHRC, Supreme Court, CCI & MEA Internships.");
+  if (yr === "1st") adv.push("1st/2nd Yr: Focus on Google STEP, Microsoft Explore, Postman Student Expert, AICTE & GSoC starter orgs.");
+  if (yr === "3rd") adv.push("Pre-Final Yr: Prioritize IIT SRFP/SURGE/SPARK (Feb-Mar), ISRO/DRDO, Flipkart GRiD & Big-Tech Summer Interns.");
+  if (cg === "mid") adv.push("Below 8.5 CGPA? Skip strict rank-cutoff fellowships & prioritize GSoC, C4GT, MLH, Hackathons & Startups.");
+  if (deg === "law") adv.push("Law/Policy: Target PRS LAMP Fellowship, NHRC, Supreme Court, CCI & MEA Internships.");
   document.getElementById("wizard-advice").textContent = adv.join(" • ");
 }
+
+window.showOppModal = (idx) => {
+  const o = window._filteredOpps[idx];
+  if (!o) return;
+  document.getElementById("dm-cat").textContent = o.Category;
+  document.getElementById("dm-title").textContent = `${o.Organization} — ${o["Program/Role"]}`;
+  document.getElementById("dm-body").innerHTML = `
+    <div><strong>Domain:</strong> ${esc(o.Domain)} | <strong>Mode:</strong> ${esc(o.Mode)} (${esc(o.Location)})</div>
+    <div><strong>Open Window:</strong> ${esc(o["Open Window"])} | <strong>Status:</strong> ${esc(o.Status)}</div>
+    <div><strong>Stipend:</strong> ${esc(o.Stipend)}</div>
+    <div><strong>Eligibility:</strong> ${esc(o.Eligibility)}</div>
+    <div><strong>Highlights / Perks:</strong> ${esc(o.Perks)}</div>`;
+  document.getElementById("dm-link").href = o["Application Link"];
+  document.getElementById("dm-track").onclick = () => { trackOpp(o.Organization, o["Program/Role"], o["Application Link"]); document.getElementById("detail-modal").classList.remove("open"); };
+  document.getElementById("detail-modal").classList.add("open");
+};
 
 function renderDirectory() {
   const q = document.getElementById("f-q").value.trim().toLowerCase();
@@ -424,81 +504,63 @@ function renderDirectory() {
     if (paid === "paid" && !o.is_paid) return false;
     if (st && o.Status !== st) return false;
     if (mo && !(o.open_months || []).includes(Number(mo))) return false;
-    if (q) {
-      const hay = `${o.Organization} ${o["Program/Role"]} ${o.Category} ${o.Domain} ${o.Location} ${o.Eligibility} ${o.Perks}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
+    if (q && !`${o.Organization} ${o["Program/Role"]} ${o.Category} ${o.Domain} ${o.Location} ${o.Eligibility} ${o.Perks}`.toLowerCase().includes(q)) return false;
     return true;
   });
+  window._filteredOpps = filtered;
 
   document.getElementById("dir-tbody").innerHTML = filtered.map((o, idx) => `
     <tr>
       <td><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="small-sub">${esc(o.Source)}</span></td>
-      <td>
-        <strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}
-        <span class="small-sub">${esc(o.Domain)}</span>
-      </td>
+      <td><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}<span class="small-sub">${esc(o.Domain)}</span></td>
       <td>${esc(o.Location)}<span class="small-sub">${esc(o.Mode)}</span></td>
-      <td style="max-width:210px;font-size:0.78rem">${esc(o.Eligibility)}</td>
+      <td style="max-width:200px;font-size:0.78rem">${esc(o.Eligibility)}</td>
       <td><strong>${esc(o["Open Window"])}</strong><span class="small-sub">${esc(o.Stipend)}</span></td>
       <td><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span></td>
       <td style="white-space:nowrap">
-        <a class="btn" style="padding:5px 9px;font-size:0.76rem" href="${esc(o["Application Link"])}" target="_blank">Apply</a>
-        <button class="btn" style="padding:5px 9px;font-size:0.76rem" onclick="trackOpp('${esc(o.Organization)}','${esc(o["Program/Role"])}','${esc(o["Application Link"])}')">+ Track</button>
+        <button class="btn" style="padding:4px 8px;font-size:0.74rem" onclick="showOppModal(${idx})">Details</button>
+        <a class="btn" style="padding:4px 8px;font-size:0.74rem" href="${esc(o["Application Link"])}" target="_blank">Apply</a>
+        <button class="btn" style="padding:4px 8px;font-size:0.74rem" onclick="trackOpp('${esc(o.Organization)}','${esc(o["Program/Role"])}','${esc(o["Application Link"])}')">+</button>
       </td>
-    </tr>
-  `).join("") || `<tr><td colspan="7" style="text-align:center;color:var(--muted)">No matching programs found.</td></tr>`;
+    </tr>`).join("") || `<tr><td colspan="7" style="text-align:center;color:var(--muted)">No matching programs found.</td></tr>`;
 }
 
-window.trackOpp = (org, role, url) => {
-  const saved = getSaved();
-  if (!saved.some(x => x.org === org && x.role === role)) {
-    saved.push({ org, role, url, stage: "Wishlist" });
-    saveList(saved);
-  }
-};
-window.updateStage = (i, stage) => {
-  const saved = getSaved();
-  if (saved[i]) { saved[i].stage = stage; saveList(saved); }
-};
-window.removeSaved = (i) => {
-  const saved = getSaved();
-  saved.splice(i, 1);
-  saveList(saved);
-};
+function renderOverviewCharts() {
+  const cats = Object.entries(hubData.category_counts || {}).sort((a, b) => b[1] - a[1]);
+  const maxC = Math.max(1, ...cats.map(c => c[1]));
+  document.getElementById("chart-cats").innerHTML = cats.map(([name, cnt]) => `
+    <div class="bar-row" style="cursor:pointer" onclick="jumpToCat('${esc(name)}')">
+      <div class="bar-meta"><strong>${esc(name)}</strong><span>${cnt} programs</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${Math.round((cnt / maxC) * 100)}%"></div></div>
+    </div>`).join("");
 
-function renderSaved() {
-  const saved = getSaved();
-  document.getElementById("k-saved").textContent = saved.length;
-  document.getElementById("saved-list").innerHTML = saved.length
-    ? saved.map((s, i) => `
-      <div style="padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-        <div><strong>${esc(s.org)}</strong><span class="small-sub">${esc(s.role)}</span></div>
-        <div style="display:flex;gap:6px;align-items:center">
-          <select onchange="updateStage(${i}, this.value)" style="padding:4px 8px;font-size:0.78rem">
-            ${["Wishlist","SOP/NOC Prep","Applied","Interviewing","Offer"].map(st => `<option ${s.stage===st?"selected":""}>${st}</option>`).join("")}
-          </select>
-          <a class="btn" style="padding:4px 8px;font-size:0.75rem" href="${esc(s.url)}" target="_blank">Portal</a>
-          <button class="btn" style="padding:4px 8px;font-size:0.75rem" onclick="removeSaved(${i})">x</button>
-        </div>
-      </div>`).join("")
-    : `<p class="small-sub">Click <strong>+ Track</strong> next to any internship in Tab 1 to track your application stages here.</p>`;
-}
+  const seasonal = allOpps.filter(o => (o.open_months || []).length < 12);
+  const mCounts = MONTHS.map((_, i) => seasonal.filter(o => o.open_months.includes(i + 1)).length);
+  const maxM = Math.max(1, ...mCounts);
+  document.getElementById("chart-months").innerHTML = mCounts.map((cnt, i) => `
+    <div class="spark-col" onclick="pickCalMonth(${i + 1}); openTab('cal');" title="${MONTHS[i]}: ${cnt} seasonal programs">
+      <span class="small-sub" style="font-size:0.68rem;color:var(--cyan)">${cnt}</span>
+      <div class="spark-fill" style="height:${Math.max(8, Math.round((cnt / maxM) * 88))}px"></div>
+      <span class="spark-lbl">${MONTHS[i]}</span>
+    </div>`).join("");
 
-function renderChecklist() {
-  let state = {};
-  try { state = JSON.parse(localStorage.getItem(DOCS_KEY) || "{}"); } catch {}
-  document.getElementById("doc-checklist").innerHTML = DOC_ITEMS.map((item, idx) => `
-    <label style="display:flex;gap:8px;align-items:center;padding:8px;background:var(--bg);border:1px solid var(--border);border-radius:8px;margin-bottom:6px;cursor:pointer;color:var(--text)">
-      <input type="checkbox" ${state[idx] ? "checked" : ""} onchange="toggleDoc(${idx}, this.checked)" style="width:auto">
-      <span>${esc(item)}</span>
-    </label>`).join("");
+  const spotlights = allOpps.filter(o => o.is_paid && (o.Status === "Open Now" || o.Status === "Rolling")).slice(0, 6);
+  document.getElementById("spotlight-grid").innerHTML = spotlights.map(o => `
+    <div style="background:var(--bg);border:1px solid var(--border);border-radius:11px;padding:12px">
+      <span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span>
+      <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong><div class="small-sub">${esc(o["Program/Role"])}</div></div>
+      <div class="small-sub" style="color:var(--green);margin:5px 0">${esc(o.Stipend)}</div>
+      <div style="display:flex;gap:6px;margin-top:6px">
+        <a class="btn btn-primary" style="padding:4px 9px;font-size:0.75rem" href="${esc(o["Application Link"])}" target="_blank">Apply</a>
+        <button class="btn" style="padding:4px 9px;font-size:0.75rem" onclick="trackOpp('${esc(o.Organization)}','${esc(o["Program/Role"])}','${esc(o["Application Link"])}')">+ Track</button>
+      </div>
+    </div>`).join("");
 }
-window.toggleDoc = (idx, checked) => {
-  let state = {};
-  try { state = JSON.parse(localStorage.getItem(DOCS_KEY) || "{}"); } catch {}
-  state[idx] = checked;
-  localStorage.setItem(DOCS_KEY, JSON.stringify(state));
+window.jumpToCat = (cat) => {
+  selectedCat = cat;
+  document.querySelectorAll("#cat-chips .chip").forEach(c => c.classList.toggle("active", c.dataset.cat === cat));
+  renderDirectory();
+  openTab("dir");
 };
 
 function renderCalendar() {
@@ -508,130 +570,103 @@ function renderCalendar() {
     const cnt = seasonal.filter(o => o.open_months.includes(moNum)).length;
     return `<div class="m-box ${moNum===selectedCalMonth?"active":""}" onclick="pickCalMonth(${moNum})"><strong>${m}</strong><span>${cnt} seasonal</span></div>`;
   }).join("");
-
   const list = seasonal.filter(o => o.open_months.includes(selectedCalMonth));
   document.getElementById("month-results").innerHTML = `
-    <h3 style="margin-bottom:10px;font-size:0.95rem">Seasonal Windows Active in ${MONTHS[selectedCalMonth - 1]} (${list.length} programs)</h3>
-    <div class="grid-2">
-      ${list.map(o => `
-        <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px">
-          <span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span>
-          <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}</div>
-          <span class="small-sub">Window: ${esc(o["Open Window"])} | Stipend: ${esc(o.Stipend)}</span>
-          <a class="btn" style="margin-top:8px;padding:5px 10px;font-size:0.76rem" href="${esc(o["Application Link"])}" target="_blank">Open Portal</a>
-        </div>`).join("")}
-    </div>`;
+    <h3 style="margin-bottom:10px;font-size:0.95rem">Active in ${MONTHS[selectedCalMonth - 1]} (${list.length} programs)</h3>
+    <div class="grid-2">${list.map(o => `
+      <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px">
+        <span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span>
+        <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}</div>
+        <span class="small-sub">Window: ${esc(o["Open Window"])} | Stipend: ${esc(o.Stipend)}</span>
+        <a class="btn" style="margin-top:8px;padding:5px 10px;font-size:0.76rem" href="${esc(o["Application Link"])}" target="_blank">Open Portal</a>
+      </div>`).join("")}</div>`;
 }
 window.pickCalMonth = (m) => { selectedCalMonth = m; renderCalendar(); };
 
 function updateEmailGen() {
-  const t = document.getElementById("e-type").value;
-  const me = document.getElementById("e-me").value.trim();
-  const target = document.getElementById("e-target").value.trim();
-  const org = document.getElementById("e-org").value.trim();
-  const proof = document.getElementById("e-proof").value.trim();
-
+  const t = document.getElementById("e-type").value, me = document.getElementById("e-me").value.trim(),
+        target = document.getElementById("e-target").value.trim(), org = document.getElementById("e-org").value.trim(),
+        proof = document.getElementById("e-proof").value.trim();
   let out = "";
-  if (t === "iit") {
-    out = `Subject: Summer Research Internship Inquiry — ${org} (${me})\n\nDear ${target},\n\nI am ${me}, writing to express strong interest in working under your guidance at ${org} during the upcoming summer break.\n\nI closely followed your group's recent work in this domain and built a related project:\n- ${proof}\n\nI would be grateful for an opportunity to contribute as a summer research intern (self-funded or institute-supported, with NOC ready from my college). My 1-page CV and transcripts are attached.\n\nThank you for your time.\n\nRegards,\n${me}`;
-  } else if (t === "iim") {
-    out = `Subject: Research Assistantship / Summer Project Inquiry — ${org}\n\nDear ${target},\n\nI am ${me}, keen on supporting empirical data collection, literature review, and Python/R analysis for your ongoing research at ${org}.\n\nRelevant proof of work:\n- ${proof}\n\nI can commit 8–12 weeks cleanly (onsite/remote) and would love to assist on any upcoming working papers.\n\nWarm regards,\n${me}`;
-  } else if (t === "startup") {
-    out = `Subject: Built something for ${org} — 10-week Engineering Intern Pitch\n\nHi ${target},\n\nBig fan of what you are shipping at ${org}. Rather than just sending a generic resume, here is proof of what I can ship from Day 1:\n- ${proof}\n\nI am ${me}, available immediately for a summer/semester internship. Open to a quick 10-minute chat this week?\n\nBest,\n${me}`;
-  } else {
-    out = `Statement of Purpose Outline (${org}):\n\n1. Hook & Focus (75 words): Specific problem in ${org} you want to solve.\n2. Concrete Proof (150 words): ${proof} — highlight metrics, codebases, and methodology.\n3. Fit With Host Lab (125 words): Reference 2 specific papers/initiatives from ${target}.\n4. Readiness & Logistics (50 words): Available 8 weeks full-time, NOC + transcripts ready.`;
-  }
+  if (t === "iit") out = `Subject: Summer Research Internship Inquiry — ${org} (${me})\n\nDear ${target},\n\nI am ${me}, writing to express strong interest in working under your guidance at ${org} during the upcoming summer break.\n\nRelated proof of work:\n- ${proof}\n\nI have my college NOC and transcripts ready and can commit 8-10 weeks full-time.\n\nRegards,\n${me}`;
+  else if (t === "iim") out = `Subject: Research Assistantship Inquiry — ${org}\n\nDear ${target},\n\nI am ${me}, keen to assist with empirical data analysis and literature synthesis at ${org}.\n- ${proof}\n\nWarm regards,\n${me}`;
+  else if (t === "startup") out = `Subject: Engineering Intern Pitch for ${org}\n\nHi ${target},\n\nBuilt something relevant before applying:\n- ${proof}\n\nAvailable immediately as a ${me}. Open to a quick 10-minute chat?\n\nBest,\n${me}`;
+  else out = `SOP Blueprint (${org}):\n1. Hook & Problem (75w)\n2. Concrete Proof: ${proof} (150w)\n3. Lab Fit with ${target} (125w)\n4. 8-Week Deliverable Plan & NOC Ready (50w)`;
   document.getElementById("e-out").value = out;
 }
 
-document.querySelectorAll(".tab-btn").forEach(b => {
-  b.onclick = () => {
-    document.querySelectorAll(".tab-btn").forEach(x => x.classList.remove("active"));
-    document.querySelectorAll(".panel").forEach(x => x.classList.remove("active"));
-    b.classList.add("active");
-    document.getElementById(`tab-${b.dataset.tab}`).classList.add("active");
-  };
+document.querySelectorAll(".nav-btn[data-tab]").forEach(b => b.onclick = () => openTab(b.dataset.tab));
+document.querySelectorAll(".sb-cat").forEach(b => b.onclick = () => jumpToCat(b.dataset.cat));
+document.querySelectorAll("#cat-chips .chip").forEach(c => c.onclick = () => {
+  document.querySelectorAll("#cat-chips .chip").forEach(x => x.classList.remove("active"));
+  c.classList.add("active"); selectedCat = c.dataset.cat; renderDirectory();
 });
 
-document.querySelectorAll("#cat-chips .chip").forEach(c => {
-  c.onclick = () => {
-    document.querySelectorAll("#cat-chips .chip").forEach(x => x.classList.remove("active"));
-    c.classList.add("active");
-    selectedCat = c.dataset.cat;
-    renderDirectory();
-  };
+document.getElementById("top-search").oninput = () => {
+  document.getElementById("f-q").value = document.getElementById("top-search").value;
+  renderDirectory();
+  if (document.getElementById("top-search").value.trim()) openTab("dir");
+};
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && !["INPUT","TEXTAREA"].includes(document.activeElement.tagName)) { e.preventDefault(); document.getElementById("top-search").focus(); }
 });
+document.getElementById("btn-menu").onclick = () => document.getElementById("sidebar").classList.toggle("open");
 
 ["f-q","f-mode","f-paid","f-status","f-month"].forEach(id => document.getElementById(id).oninput = renderDirectory);
 ["w-degree","w-year","w-cgpa"].forEach(id => document.getElementById(id).oninput = () => { updateWizardAdvice(); renderDirectory(); });
-document.getElementById("btn-wizard-reset").onclick = () => {
-  ["w-degree","w-year","w-cgpa"].forEach(id => document.getElementById(id).value = "");
-  updateWizardAdvice(); renderDirectory();
-};
+document.getElementById("btn-wizard-reset").onclick = () => { ["w-degree","w-year","w-cgpa"].forEach(id => document.getElementById(id).value = ""); updateWizardAdvice(); renderDirectory(); };
 ["e-type","e-me","e-target","e-org","e-proof"].forEach(id => document.getElementById(id).oninput = updateEmailGen);
-
 document.getElementById("btn-copy-email").onclick = () => {
   navigator.clipboard.writeText(document.getElementById("e-out").value);
   document.getElementById("btn-copy-email").textContent = "Copied!";
   setTimeout(() => document.getElementById("btn-copy-email").textContent = "Copy Draft", 1200);
 };
-
 document.getElementById("btn-export-saved").onclick = () => {
-  const saved = getSaved();
-  const csv = ["Organization,Program,Stage,Application Link", ...saved.map(s => `"${s.org}","${s.role}","${s.stage}","${s.url}"`)].join("\n");
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8;" }));
-  a.download = "my_india_internships.csv";
-  a.click();
+  const s = getSaved();
+  const csv = ["Organization,Program,Stage,Application Link", ...s.map(x => `"${x.org}","${x.role}","${x.stage}","${x.url}"`)].join("\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = "my_india_internships.csv"; a.click();
 };
-
-function renderExtras(d) {
-  document.getElementById("prep-list").innerHTML = (d.selection_prep || []).map(p => `
-    <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px">
-      <strong>${esc(p.program)}</strong>
-      <div class="small-sub"><strong>CGPA Reality:</strong> ${esc(p.cgpa_reality)}</div>
-      <div class="small-sub"><strong>Rounds:</strong> ${esc(p.selection_rounds)}</div>
-      <div class="small-sub" style="color:#86efac"><strong>Prep Focus:</strong> ${esc(p.prep_focus)}</div>
-    </div>`).join("");
-
-  document.getElementById("faculty-list").innerHTML = (d.faculty_portals || []).map(f => `
-    <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-        <strong>${esc(f.institute)}</strong>
-        <a class="btn" style="padding:4px 9px;font-size:0.75rem" href="${esc(f.directory_url)}" target="_blank">Faculty List</a>
-      </div>
-      <div class="small-sub">${esc(f.focus)} • <strong>Email Window:</strong> ${esc(f.best_email_window)}</div>
-      <div class="small-sub" style="color:#fde047">${esc(f.tip)}</div>
-    </div>`).join("");
-
-  document.getElementById("templates-list").innerHTML = (d.templates || []).map((t, i) => `
-    <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:14px">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
-        <strong>${esc(t.title)}</strong>
-        <button class="btn" style="padding:4px 10px;font-size:0.76rem" onclick="copyTemplate(${i})">Copy Template</button>
-      </div>
-      <pre style="white-space:pre-wrap;font-size:0.76rem;color:var(--muted);max-height:170px;overflow-y:auto;font-family:inherit">${esc(t.content)}</pre>
-    </div>`).join("");
-  window._tpls = d.templates || [];
-}
-window.copyTemplate = (i) => {
-  if (window._tpls && window._tpls[i]) navigator.clipboard.writeText(window._tpls[i].content);
-};
+window.copyTemplate = (i) => { if (window._tpls && window._tpls[i]) navigator.clipboard.writeText(window._tpls[i].content); };
 
 fetch("data/india_internships.json")
   .then(r => r.json())
   .then(d => {
-    allOpps = d.opportunities || [];
-    const cats = d.category_counts || {};
+    hubData = d; allOpps = d.opportunities || [];
+    const c = d.category_counts || {}, st = d.status_counts || {};
     document.getElementById("k-total").textContent = d.total || allOpps.length;
     document.getElementById("k-paid").textContent = d.paid_count || 0;
-    document.getElementById("k-govt").textContent = cats["Government & PSU"] || 0;
-    document.getElementById("k-acad").textContent = (cats["IIT / IISc / NIT Research"] || 0) + (cats["IIM & Management"] || 0);
+    document.getElementById("k-open").textContent = (st["Open Now"] || 0) + (st["Rolling"] || 0);
+    document.getElementById("sb-total").textContent = d.total || allOpps.length;
+    document.getElementById("sb-govt").textContent = c["Government & PSU"] || 0;
+    document.getElementById("sb-iit").textContent = c["IIT / IISc / NIT Research"] || 0;
+    document.getElementById("sb-iim").textContent = c["IIM & Management"] || 0;
+    document.getElementById("sb-prog").textContent = c["Student Programs & Fellowships"] || 0;
+    document.getElementById("sb-priv").textContent = c["Private Tech"] || 0;
+
+    renderOverviewCharts();
     renderDirectory();
     renderCalendar();
-    renderExtras(d);
-  })
-  .catch(() => {});
+
+    document.getElementById("prep-list").innerHTML = (d.selection_prep || []).map(p => `
+      <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px">
+        <strong>${esc(p.program)}</strong>
+        <div class="small-sub"><strong>CGPA:</strong> ${esc(p.cgpa_reality)}</div>
+        <div class="small-sub"><strong>Rounds:</strong> ${esc(p.selection_rounds)}</div>
+        <div class="small-sub" style="color:var(--green)"><strong>Focus:</strong> ${esc(p.prep_focus)}</div>
+      </div>`).join("");
+    document.getElementById("faculty-list").innerHTML = (d.faculty_portals || []).map(f => `
+      <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px">
+        <div style="display:flex;justify-content:space-between;align-items:center"><strong>${esc(f.institute)}</strong><a class="btn" style="padding:4px 9px;font-size:0.75rem" href="${esc(f.directory_url)}" target="_blank">Faculty List</a></div>
+        <div class="small-sub">${esc(f.focus)} • <strong>Window:</strong> ${esc(f.best_email_window)}</div>
+        <div class="small-sub" style="color:var(--gold)">${esc(f.tip)}</div>
+      </div>`).join("");
+    window._tpls = d.templates || [];
+    document.getElementById("templates-list").innerHTML = window._tpls.map((t, i) => `
+      <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><strong>${esc(t.title)}</strong><button class="btn" style="padding:4px 9px;font-size:0.75rem" onclick="copyTemplate(${i})">Copy</button></div>
+        <pre style="white-space:pre-wrap;font-size:0.75rem;color:var(--muted);max-height:160px;overflow-y:auto;font-family:inherit">${esc(t.content)}</pre>
+      </div>`).join("");
+  }).catch(() => {});
 
 renderSaved();
 renderChecklist();
