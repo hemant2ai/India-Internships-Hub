@@ -1,0 +1,40 @@
+name: Auto-Update India Internships Hub
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'India_Internships.csv'
+      - 'sources.json'
+      - 'updater.py'
+      - 'sync_india_live.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync Live India ATS Boards & Rebuild Artifacts
+        run: |
+          python updater.py
+          python -m unittest discover -s tests -v
+
+      - name: Commit Updated Dataset, JSON, ICS & README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add India_Internships.csv data/india_internships.json assets/internships.ics README.md
+          git diff --cached --quiet || (git commit -m "chore: auto-sync India internships and live ATS feeds" && git push)

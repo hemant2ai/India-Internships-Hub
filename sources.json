@@ -1,0 +1,37 @@
+{
+  "greenhouse_boards": [
+    { "slug": "razorpay", "organization": "Razorpay", "category": "Private Tech", "domain": "Fintech" },
+    { "slug": "groww", "organization": "Groww", "category": "Private Tech", "domain": "Fintech" },
+    { "slug": "inmobi", "organization": "InMobi", "category": "Private Tech", "domain": "AdTech / Mobile" },
+    { "slug": "phonepe", "organization": "PhonePe", "category": "Private Tech", "domain": "Fintech" },
+    { "slug": "postman", "organization": "Postman", "category": "Private Tech", "domain": "API / DevTools" },
+    { "slug": "browserstack", "organization": "BrowserStack", "category": "Private Tech", "domain": "QA / Cloud" },
+    { "slug": "chargebee", "organization": "Chargebee", "category": "Private Tech", "domain": "SaaS / Billing" },
+    { "slug": "rubrik", "organization": "Rubrik", "category": "Private Tech", "domain": "Cloud Security" },
+    { "slug": "cohesity", "organization": "Cohesity", "category": "Private Tech", "domain": "Data Security" },
+    { "slug": "databricks", "organization": "Databricks", "category": "Private Tech", "domain": "Data & AI" },
+    { "slug": "stripe", "organization": "Stripe", "category": "Private Tech", "domain": "Fintech" },
+    { "slug": "cloudflare", "organization": "Cloudflare", "category": "Private Tech", "domain": "Cloud / Security" },
+    { "slug": "zscaler", "organization": "Zscaler", "category": "Private Tech", "domain": "Cybersecurity" },
+    { "slug": "gitlab", "organization": "GitLab", "category": "Private Tech", "domain": "Remote / DevSecOps" },
+    { "slug": "canonical", "organization": "Canonical", "category": "Private Tech", "domain": "Remote / Linux" },
+    { "slug": "coinbase", "organization": "Coinbase", "category": "Private Tech", "domain": "Fintech / Web3" },
+    { "slug": "twilio", "organization": "Twilio", "category": "Private Tech", "domain": "Cloud Communications" },
+    { "slug": "elastic", "organization": "Elastic", "category": "Private Tech", "domain": "Search & AI" }
+  ],
+  "lever_boards": [
+    { "slug": "meesho", "organization": "Meesho", "category": "Private Tech", "domain": "E-Commerce" },
+    { "slug": "cred", "organization": "CRED", "category": "Private Tech", "domain": "Fintech" },
+    { "slug": "paytm", "organization": "Paytm", "category": "Private Tech", "domain": "Fintech" },
+    { "slug": "spotify", "organization": "Spotify", "category": "Private Tech", "domain": "Consumer Tech" }
+  ],
+  "ashby_boards": [
+    { "slug": "supabase", "organization": "Supabase", "category": "Private Tech", "domain": "Remote / Open Source" },
+    { "slug": "perplexity", "organization": "Perplexity", "category": "Private Tech", "domain": "AI Search" },
+    { "slug": "replit", "organization": "Replit", "category": "Private Tech", "domain": "AI Developer Tools" }
+  ],
+  "remotive": {
+    "enabled": true,
+    "url": "https://remotive.com/api/remote-jobs?category=software-dev&limit=50"
+  }
+}

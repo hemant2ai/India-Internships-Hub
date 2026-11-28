@@ -1,0 +1,40 @@
+name: Ingest Community Internship Issue
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  ingest:
+    if: contains(github.event.issue.labels.*.name, 'internship-submission')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate & Add Submission
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python issue_ingest.py --body "$ISSUE_BODY"
+
+      - name: Commit & Thank Contributor
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add India_Internships.csv data/india_internships.json assets/internships.ics README.md
+          git diff --cached --quiet || (git commit -m "chore: add community internship from #$ISSUE_NUMBER" && git push)
+          gh issue comment "$ISSUE_NUMBER" --body "Verified and added to India-Internships-Hub! Thanks for helping students."
+          gh issue close "$ISSUE_NUMBER"

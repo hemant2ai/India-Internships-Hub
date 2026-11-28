@@ -1,0 +1,88 @@
+name: Submit India Internship or Student Program
+description: Add a Government internship, IIT/IIM fellowship, student program, or Private tech portal to the hub.
+title: "[Opportunity]: "
+labels: ["internship-submission"]
+body:
+  - type: input
+    id: org
+    attributes:
+      label: Organization / Institute / Ministry
+      placeholder: "ISRO SAC / IIT Patna / Razorpay"
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Program / Internship Name
+      placeholder: "Summer Research Internship 2026"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Government & PSU
+        - IIT / IISc / NIT Research
+        - IIM & Management
+        - Student Programs & Fellowships
+        - Private Tech
+        - Finance & Consulting
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain / Field
+      placeholder: "AI / Embedded / Finance / Public Policy"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: "Bengaluru / Pan-India / Remote"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: [Onsite, Hybrid, Remote]
+    validations:
+      required: true
+  - type: input
+    id: eligibility
+    attributes:
+      label: Eligibility
+      placeholder: "B.Tech 3rd Year / Any UG/PG"
+    validations:
+      required: false
+  - type: input
+    id: window
+    attributes:
+      label: Typical Open Window / Months
+      placeholder: "Feb - Mar / Year-Round"
+    validations:
+      required: false
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline (YYYY-MM-DD / Seasonal / Rolling)
+      placeholder: "Seasonal"
+    validations:
+      required: false
+  - type: input
+    id: stipend
+    attributes:
+      label: Stipend / Perks
+      placeholder: "INR 25000/month + Hostel"
+    validations:
+      required: false
+  - type: input
+    id: link
+    attributes:
+      label: Official Application Link (https://...)
+      placeholder: "https://example.gov.in/internship"
+    validations:
+      required: true
