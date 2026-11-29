@@ -18,7 +18,14 @@ INDIA_LOC_RE = re.compile(
     r"\b(india|bengaluru|bangalore|mumbai|delhi|ncr|noida|gurugram|gurgaon|hyderabad|pune|chennai|kolkata|ahmedabad|jaipur|indore)\b",
     re.IGNORECASE,
 )
-REMOTE_INDIA_RE = re.compile(r"\b(remote|anywhere|worldwide|apac|global)\b", re.IGNORECASE)
+GLOBAL_REMOTE_RE = re.compile(r"\b(worldwide|anywhere|global|all regions)\b", re.IGNORECASE)
+NON_INDIA_LOC_RE = re.compile(
+    r"\b(us|usa|united states|california|san francisco|sf|new york|nyc|seattle|austin|boston|chicago|texas|washington|"
+    r"canada|toronto|vancouver|uk|united kingdom|london|dublin|ireland|europe|eu|emea|germany|berlin|munich|"
+    r"france|paris|netherlands|amsterdam|spain|madrid|poland|warsaw|serbia|belgrade|latam|brazil|mexico|"
+    r"argentina|americas|north america|australia|sydney|melbourne|singapore|tokyo|japan|korea|china|israel|tel aviv)\b",
+    re.IGNORECASE,
+)
 DEFAULT_TIMEOUT_SEC = 10
 USER_AGENT = "India-Internships-Hub-Bot/1.0 (+https://github.com/hemant2ai/India-Internships-Hub)"
 
@@ -30,24 +37,29 @@ def _fetch_json(url: str, timeout: int = DEFAULT_TIMEOUT_SEC) -> Any:
 
 
 def infer_india_location_and_mode(location: str, *, remote_flag: bool = False, workplace_type: str = "") -> tuple[str, str, bool]:
-    """Return (clean_location, mode, is_india_eligible)."""
+    """Return (clean_location, mode, is_india_eligible) with strict India/Worldwide checks."""
     loc = (location or "").strip()
     lower = loc.lower()
+    wp_low = workplace_type.strip().lower()
     is_india = bool(INDIA_LOC_RE.search(lower))
-    is_remote = remote_flag or "remote" in lower or workplace_type.strip().lower() == "remote"
+    is_global = bool(GLOBAL_REMOTE_RE.search(lower))
+    is_non_india = bool(NON_INDIA_LOC_RE.search(lower))
+    loc_says_remote = "remote" in lower
 
-    # Match Indian cities or global remote roles open to India
-    eligible = is_india or (is_remote and ("us only" not in lower and "united states only" not in lower and "eu only" not in lower))
-    if is_india and is_remote:
-        mode = "Remote"
-    elif "hybrid" in lower or workplace_type.strip().lower() == "hybrid":
-        mode = "Hybrid"
-    elif is_remote:
-        mode = "Remote"
+    # If city explicitly lies outside India (e.g. San Francisco, Belgrade) and is Hybrid/Onsite, reject even if remote_flag=True.
+    if is_india:
+        mode = "Hybrid" if "hybrid" in lower or wp_low == "hybrid" else ("Remote" if (remote_flag or loc_says_remote or wp_low == "remote") else "Onsite")
+        eligible = True
+    elif is_non_india and not is_global:
+        return loc, ("Hybrid" if "hybrid" in lower or wp_low == "hybrid" else "Onsite"), False
+    elif wp_low in ("hybrid", "onsite") and loc and not loc_says_remote and not is_global:
+        return loc, wp_low.title(), False
     else:
-        mode = "Onsite"
+        truly_remote = wp_low == "remote" or loc_says_remote or is_global or (remote_flag and not loc)
+        eligible = bool(truly_remote and not is_non_india and "us only" not in lower and "united states only" not in lower and "eu only" not in lower)
+        mode = "Remote" if truly_remote else "Onsite"
 
-    clean_loc = loc or ("Remote (India Eligible)" if mode == "Remote" else "India")
+    clean_loc = loc or ("Remote (Global / India Eligible)" if mode == "Remote" else "India")
     return clean_loc, mode, eligible
 
 
@@ -150,12 +162,13 @@ def fetch_remotive(url: str, fetch_fn: Any = _fetch_json) -> list[dict[str, str]
         if not title or not apply_url.startswith(("http://", "https://")) or not INTERN_TITLE_RE.search(title):
             continue
         raw_loc = str(job.get("candidate_required_location") or "Worldwide")
-        if not (INDIA_LOC_RE.search(raw_loc) or REMOTE_INDIA_RE.search(raw_loc)):
+        clean_loc, mode, eligible = infer_india_location_and_mode(raw_loc, remote_flag=True)
+        if not eligible:
             continue
         org = str(job.get("company_name") or "Remote Startup").strip()
         posted = _parse_iso_date(job.get("publication_date"))
         out.append(
-            _make_live_row(org, title, {"category": "Private Tech", "domain": "Remote Tech"}, raw_loc, "Remote", posted, apply_url, "Remotive")
+            _make_live_row(org, title, {"category": "Private Tech", "domain": "Remote Tech"}, clean_loc, mode, posted, apply_url, "Remotive")
         )
     return out
 

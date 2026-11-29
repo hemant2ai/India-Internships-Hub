@@ -160,6 +160,7 @@
   <section id="tab-internships" class="panel active">
     <div class="chips" id="quick-chips">
       <button class="chip active" data-chip="all">All Internships</button>
+      <button class="chip" data-chip="direct">Direct Apply Jobs (Exact Match)</button>
       <button class="chip" data-chip="open">Open / Rolling Now</button>
       <button class="chip" data-chip="paid">Paid Stipend</button>
       <button class="chip" data-chip="govt">Govt &amp; PSU</button>
@@ -400,6 +401,7 @@ function statusBadge(st) { return st === "Open Now" ? "p-open" : (st === "Rollin
 function matchesChip(o) {
   const c = o.Category || "";
   if (activeChip === "all") return true;
+  if (activeChip === "direct") return ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
   if (activeChip === "open") return o.Status === "Open Now" || o.Status === "Rolling";
   if (activeChip === "paid") return Boolean(o.is_paid);
   if (activeChip === "govt") return c.includes("Government") || c.includes("Law");
@@ -483,7 +485,10 @@ window.openDetailModal = (idx) => {
     <div><strong>Eligibility:</strong> ${esc(o.Eligibility)}</div>
     <div><strong>Perks / Highlights:</strong> ${esc(o.Perks)}</div>`;
   document.getElementById("dm-note").value = st.note || "";
-  document.getElementById("dm-link").href = o["Application Link"];
+  const isDirect = ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
+  const dmLink = document.getElementById("dm-link");
+  dmLink.href = o["Application Link"];
+  dmLink.textContent = isDirect ? "Apply Direct (Exact Role) ->" : "Open Program Portal ->";
   document.getElementById("dm-save-note").onclick = () => {
     const m = getTrackerMap();
     const cur = m[key] || { saved: true, stage: "Saved", note: "", updated: "" };
@@ -510,9 +515,13 @@ function renderPortal() {
     const key = oppKey(o);
     const st = trMap[key] || {};
     const isApplied = ["Applied","Interviewing","Offer"].includes(st.stage);
+    const isDirect = ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
+    const applyBtn = isDirect
+      ? `<a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply (Exact) ↗</a>`
+      : `<a class="btn btn-sm" href="${esc(o["Application Link"])}" target="_blank">Program Portal ↗</a>`;
     return `
       <tr>
-        <td><strong>${esc(o.Organization)}</strong><span class="small-sub">${esc(o.Source)}</span></td>
+        <td><strong>${esc(o.Organization)}</strong><span class="small-sub">${esc(o.Source)}${isDirect ? ` • Direct Role` : ""}</span></td>
         <td><strong>${esc(o["Program/Role"])}</strong><span class="small-sub">${esc(o.Domain)}</span></td>
         <td><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span></td>
         <td>${esc(o.Location)}<span class="small-sub">${esc(o.Mode)}</span></td>
@@ -523,7 +532,7 @@ function renderPortal() {
           <button class="btn btn-sm ${isApplied ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Applied')">${isApplied ? "Applied ✓" : "Applied"}</button>
           <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">${st.note ? "Note ✓" : "Details"}</button>
         </td>
-        <td><a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply -></a></td>
+        <td>${applyBtn}</td>
       </tr>`;
   }).join("") || `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:26px">No opportunities match your filters. Click Reset Filters.</td></tr>`;
 
@@ -536,6 +545,7 @@ function renderPortal() {
     const absIdx = start + i;
     const key = oppKey(o);
     const st = trMap[key] || {};
+    const isDirect = ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
     return `
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span></div>
@@ -543,7 +553,7 @@ function renderPortal() {
         <span class="small-sub">${esc(o.Location)} (${esc(o.Mode)}) • Window: ${esc(o["Open Window"])}</span>
         <span class="small-sub" style="color:var(--green);margin-top:4px">${esc(o.Stipend)}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
-          <a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply -></a>
+          <a class="btn ${isDirect ? "btn-primary" : ""} btn-sm" href="${esc(o["Application Link"])}" target="_blank">${isDirect ? "Apply (Exact) ↗" : "Program Portal ↗"}</a>
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
           <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">Details</button>
         </div>

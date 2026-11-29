@@ -15,15 +15,19 @@
     { "slug": "elastic", "organization": "Elastic", "category": "Private Tech", "domain": "Search & AI" },
     { "slug": "mongodb", "organization": "MongoDB", "category": "Private Tech", "domain": "Databases / Cloud" },
     { "slug": "datadog", "organization": "Datadog", "category": "Private Tech", "domain": "Cloud Monitoring" },
-    { "slug": "figma", "organization": "Figma", "category": "Private Tech", "domain": "Design / Software" }
+    { "slug": "figma", "organization": "Figma", "category": "Private Tech", "domain": "Design / Software" },
+    { "slug": "truefoundry", "organization": "TrueFoundry", "category": "Private Tech", "domain": "AI / MLOps Infrastructure" }
   ],
   "lever_boards": [
     { "slug": "meesho", "organization": "Meesho", "category": "Private Tech", "domain": "E-Commerce" },
     { "slug": "cred", "organization": "CRED", "category": "Private Tech", "domain": "Fintech" },
     { "slug": "paytm", "organization": "Paytm", "category": "Private Tech", "domain": "Fintech" },
+    { "slug": "fampay", "organization": "FamPay", "category": "Private Tech", "domain": "Fintech / Youth Banking" },
     { "slug": "spotify", "organization": "Spotify", "category": "Private Tech", "domain": "Consumer Tech" }
   ],
   "ashby_boards": [
+    { "slug": "sarvam", "organization": "Sarvam AI", "category": "Private Tech", "domain": "Sovereign & Indic AI" },
+    { "slug": "composio", "organization": "Composio", "category": "Private Tech", "domain": "AI Agent Tooling" },
     { "slug": "supabase", "organization": "Supabase", "category": "Private Tech", "domain": "Remote / Open Source" },
     { "slug": "perplexity", "organization": "Perplexity", "category": "Private Tech", "domain": "AI Search" },
     { "slug": "replit", "organization": "Replit", "category": "Private Tech", "domain": "AI Developer Tools" },

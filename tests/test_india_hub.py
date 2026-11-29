@@ -38,6 +38,8 @@ class TestIndiaInternshipsHub(unittest.TestCase):
         self.assertEqual(len(cats), 8)
         for r in rows:
             self.assertTrue(r["Application Link"].startswith(("http://", "https://")), f"Bad URL on {r}")
+            self.assertNotIn("MLH Fellowship", r["Program/Role"])
+            self.assertNotEqual(r["Application Link"].rstrip("/"), "https://unstop.com")
 
         iit_feb = filter_india.filter_opportunities(category="IIT", month="Feb", paid_only=True)
         self.assertGreaterEqual(len(iit_feb), 5)
@@ -75,6 +77,14 @@ class TestIndiaInternshipsHub(unittest.TestCase):
         self.assertEqual(len(gh), 1)
         self.assertEqual(gh[0]["Location"], "Bengaluru, India")
         self.assertEqual(gh[0]["Source"], "Greenhouse")
+
+    def test_strict_india_and_remote_location_filter(self) -> None:
+        self.assertFalse(sync_india_live.infer_india_location_and_mode("San Francisco, California", remote_flag=True, workplace_type="Hybrid")[2])
+        self.assertFalse(sync_india_live.infer_india_location_and_mode("Belgrade", remote_flag=True, workplace_type="Hybrid")[2])
+        self.assertFalse(sync_india_live.infer_india_location_and_mode("sf", remote_flag=False, workplace_type="OnSite")[2])
+        self.assertFalse(sync_india_live.infer_india_location_and_mode("Remote - North America", remote_flag=True)[2])
+        self.assertTrue(sync_india_live.infer_india_location_and_mode("Remote (Worldwide)", remote_flag=True)[2])
+        self.assertEqual(sync_india_live.infer_india_location_and_mode("Bengaluru, India", workplace_type="Hybrid"), ("Bengaluru, India", "Hybrid", True))
 
     def test_ics_rss_templates_and_webhook_digest(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

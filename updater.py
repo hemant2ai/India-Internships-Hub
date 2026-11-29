@@ -335,7 +335,7 @@ def update_readme(rows: list[dict[str, str]], payload: dict[str, Any], readme_pa
         f"| **IIM & Management** | {cats.get('IIM & Management', 0)} | IIM A/B/C/K/L/I/Shillong/Ranchi/Trichy RAs & NSRCEL, XLRI, MDI, ISB Hyderabad |",
         f"| **Law & Public Policy** | {cats.get('Law & Public Policy', 0)} | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |",
         f"| **Design & Product** | {cats.get('Design & Product', 0)} | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |",
-        f"| **Student Programs & Fellowships** | {cats.get('Student Programs & Fellowships', 0)} | GSoC, LFX, Outreachy, MLH, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |",
+        f"| **Student Programs & Fellowships** | {cats.get('Student Programs & Fellowships', 0)} | GSoC, LFX, Outreachy, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |",
         f"| **Private Tech** | {cats.get('Private Tech', 0)} | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |",
         f"| **Finance & Consulting** | {cats.get('Finance & Consulting', 0)} | Goldman Sachs, JPMorgan CFG, D.E. Shaw, Morgan Stanley, BCG/Bain/McKinsey, Tata Steel / L&T / ITC |",
     ]
@@ -347,7 +347,8 @@ def update_readme(rows: list[dict[str, str]], payload: dict[str, Any], readme_pa
     ]
     for r in rows:
         link = r["Application Link"]
-        apply_cell = f"[Official Portal]({link})" if link.startswith(("http://", "https://")) else _md_safe(link)
+        label = "Apply Direct" if r.get("Source") in ("Greenhouse", "Lever", "Ashby", "Remotive") else "Program Portal"
+        apply_cell = f"[{label}]({link})" if link.startswith(("http://", "https://")) else _md_safe(link)
         tbl_lines.append(
             f"| `{_md_safe(r['Category'])}` | **{_md_safe(r['Organization'])}** | {_md_safe(r['Program/Role'])} | "
             f"{_md_safe(r['Open Window'])} | {_md_safe(r['Stipend'])} | `{_md_safe(r['Status'])}` | {apply_cell} |"
