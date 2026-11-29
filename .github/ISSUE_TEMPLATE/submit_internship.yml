@@ -3,6 +3,19 @@ description: Add a Government internship, IIT/IIM fellowship, student program, o
 title: "[Opportunity]: "
 labels: ["internship-submission"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        > **READ BEFORE SUBMITTING:** This form is **ONLY** to suggest a missing official Government, IIT/IIM, PSU, or Company internship URL (`https://...`) for the public directory.
+        > - **Looking for Data Analyst, DevOps, or Tech internships for yourself?** Do **NOT** submit this form—search and apply directly in the **[Live Web Portal](https://hemant2ai.github.io/India-Internships-Hub/)**.
+        > - Incomplete requests or missing `https://` official links will be automatically closed.
+  - type: checkboxes
+    id: confirm_submission
+    attributes:
+      label: Submission Confirmation
+      options:
+        - label: I confirm I am submitting a verified official internship portal (`https://...`), NOT a personal job request or resume application.
+          required: true
   - type: input
     id: org
     attributes:

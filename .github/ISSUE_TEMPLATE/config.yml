@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Looking or Applying for an Internship? (Use the Web Portal!)
+    url: https://hemant2ai.github.io/India-Internships-Hub/
+    about: Do NOT open an issue to request or apply for an internship. Search & filter all Government, IIT/IIM, PSU & Tech internships directly on our live portal.
+  - name: Browse RSS Feed for Daily Alerts
+    url: https://github.com/hemant2ai/India-Internships-Hub/blob/main/assets/feed.xml
+    about: Subscribe to automatic internship updates without creating an issue.
