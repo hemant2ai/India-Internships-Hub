@@ -10,6 +10,8 @@ on:
       - 'sources.json'
       - 'updater.py'
       - 'sync_india_live.py'
+      - 'data/faculty_portals.json'
+      - 'data/selection_prep.json'
   workflow_dispatch:
 
 permissions:

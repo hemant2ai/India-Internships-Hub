@@ -32,12 +32,15 @@ _Last auto-sync: `2026-12-01T17:33:04Z` • **133 Opportunities Tracked** • **
 Read the step-by-step student guide in **[TUTORIAL.md](TUTORIAL.md)**.
 
 1. **Auto-Updated Live ATS Sync (`sync_india_live.py` + GitHub Actions Every 6 Hours):**
-   - Pulls live India-eligible internships across Groww, InMobi, Druva, Rubrik, Databricks, Stripe, Cloudflare, Zscaler, GitLab, Canonical, MongoDB, Datadog, Figma, CRED, Meesho, Paytm, Remotive & more via public no-auth ATS feeds (`Greenhouse`, `Lever`, `Ashby`, `Remotive`).
+   - Pulls live India-eligible internships across Groww, InMobi, Druva, Rubrik, Databricks, Stripe, Cloudflare, Zscaler, GitLab, Canonical, MongoDB, Datadog, Figma, CRED, Meesho, Paytm, Visa, Mastercard, SAP, Bosch, Collinear AI, Pramaana Labs, Certa & more via public no-auth feeds (`Greenhouse`, `Lever`, `Ashby`, `SmartRecruiters`, `SimplifyJobs`, `Workable`, `Recruitee`, `Remotive`).
 2. **RSS Feed (`assets/feed.xml`), Discord/Telegram Alerts (`notify_webhooks.py`) & `.ics` Calendar (`assets/internships.ics`):**
    - Campus placement clubs can subscribe to [assets/feed.xml](assets/feed.xml) or broadcast digests via `notify_webhooks.py`, while students import [assets/internships.ics](assets/internships.ics) straight into Google/Apple Calendar.
 3. **Interactive Web Portal (`index.html`):**
+   - **Quick Filters & Google Fallback:** Filter by `Winter`, `Summer`, `India Locations Only`, `Open / Rolling Now`, `Direct Apply Jobs`, plus a 1-click **`Google ↗`** fallback search on every listing in case an institute updates its URL.
+   - **12-Month Deadlines Calendar:** Filter seasonal windows by month, category, and season (Winter Sep–Dec vs. Summer Jan–May) alongside Rolling/Year-Round counts.
    - **"Am I Eligible?" Student Wizard:** Filter by Degree, Current Year, and CGPA Band.
-   - **Selection Syllabus & Direct Faculty Email Directory:** Real CGPA cutoffs, coding/interview formats, and faculty directories across IITs, IISc, IIITH & IIMs.
+   - **Selection Syllabus & Direct Faculty Email Directory:** Verified 2026 CGPA cutoffs (SPARK, SRFP, IITM SFP), fee cautions, and faculty directories across 13+ IITs, IISc, IIIT-H & IIMs.
+   - **International Fellowships & Multilateral Orgs:** Mitacs Globalink, DAAD WISE, CERN, ETH Zurich, EPFL, Charpak, OIST, KAUST, UN, World Bank, UNESCO, IMF & ADB.
    - **Student Templates Vault ([templates/](templates/)):** Ready-to-use College NOC Letter, IIT/IISc Professor Cold Email, 500-word Research SOP & GSoC/C4GT Proposal templates.
    - **Application Tracker & Paperwork Checklist** persisted locally in your browser.
 4. **Community Issue Submissions (`.github/ISSUE_TEMPLATE/submit_internship.yml`) + `--check-links` Health Audit.**
