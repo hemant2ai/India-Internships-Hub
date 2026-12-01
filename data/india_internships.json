@@ -10,7 +10,7 @@
   },
   "category_counts": {
     "Government & PSU": 16,
-    "IIT / IISc / NIT Research": 24,
+    "IIT / IISc / NIT Research": 27,
     "IIM & Management": 8,
     "Law & Public Policy": 5,
     "Design & Product": 3,
@@ -588,7 +588,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 6000/month (Typical)",
       "Perks": "8-Week Mentored Project + Hostel Access",
-      "Application Link": "https://ssp.iitm.ac.in",
+      "Application Link": "https://sfp.iitm.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -717,7 +717,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 15000 Total Fellowship",
       "Perks": "Research Under Top AI & Deep-Tech Labs",
-      "Application Link": "https://www.iith.ac.in",
+      "Application Link": "https://iith.ac.in/research/SURE/",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -738,7 +738,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 2000/week",
       "Perks": "Includes Weekly Cultural & Tech Seminars",
-      "Application Link": "https://sites.iitgn.ac.in/srip",
+      "Application Link": "https://srip.iitgn.ac.in/info/",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -1302,7 +1302,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 20000 - 80000/month (Clerk Role)",
       "Perks": "Highest Judicial Research Exposure in India",
-      "Application Link": "https://main.sci.gov.in",
+      "Application Link": "https://www.sci.gov.in/centre-for-research-and-planning/",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -1474,7 +1474,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 75000 - 100000/month",
       "Perks": "Top Product Management Launchpad in India",
-      "Application Link": "https://www.flipkartcareers.com",
+      "Application Link": "https://www.flipkartcareers.com/#!/joblist",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -1819,7 +1819,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 75000 - 110000/month",
       "Perks": "Unmatched Semiconductor & AI Infra Exposure",
-      "Application Link": "https://www.nvidia.com/en-in/about-nvidia/careers/university-recruiting",
+      "Application Link": "https://www.nvidia.com/en-us/careers/university-recruiting/",
       "Status": "Open Now",
       "Source": "Curated",
       "open_months": [
@@ -1845,7 +1845,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 45000 - 75000/month",
       "Perks": "Core Electronics PPO Pathway",
-      "Application Link": "https://www.qualcomm.com/company/careers/students",
+      "Application Link": "https://www.qualcomm.com/company/careers/students/india",
       "Status": "Open Now",
       "Source": "Curated",
       "open_months": [
@@ -2014,7 +2014,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 80000 - 110000/month",
       "Perks": "Global Finance Mentorship & PPO",
-      "Application Link": "https://www.morganstanley.com/people-opportunities/students-and-graduates",
+      "Application Link": "https://www.morganstanley.com/people-calendar/students-graduates",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -2037,7 +2037,7 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 15000 - 35000/month",
       "Perks": "Flagship Core Manufacturing & Infra Exposure",
-      "Application Link": "https://www.tatasteel.com/careers",
+      "Application Link": "https://www.tatasteel.com/careers/",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -2633,37 +2633,6 @@
       "Stipend": "Paid (Company Standard)",
       "Perks": "Live ATS Opening (Posted 2026-09-23)",
       "Application Link": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Zeta",
-      "Program/Role": "Intern - People Partner",
-      "Category": "Private Tech",
-      "Domain": "Banking Tech",
-      "Location": "Bangalore - DD",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-11-26)",
-      "Application Link": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2",
       "Status": "Rolling",
       "Source": "Lever",
       "open_months": [
