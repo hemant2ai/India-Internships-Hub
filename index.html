@@ -437,6 +437,10 @@ function catBadge(cat) {
   return "p-priv";
 }
 function statusBadge(st) { return st === "Open Now" ? "p-open" : (st === "Rolling" ? "p-roll" : "p-seas"); }
+function displayStatus(o) {
+  if (o.Source === "Curated" && o.Status === "Open Now") return "Est. Window (Verify)";
+  return o.Status;
+}
 
 function matchesChip(o) {
   const c = o.Category || "";
@@ -579,7 +583,7 @@ function renderPortal() {
         <td><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span></td>
         <td>${esc(o.Location)}<span class="small-sub">${esc(o.Mode)}</span></td>
         <td><strong>${esc(o["Open Window"])}</strong><span class="small-sub">${esc(o.Stipend)}</span></td>
-        <td><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span><span class="small-sub">Verified ${esc(o["Last Verified"] || "N/A")}</span></td>
+        <td><span class="pill ${statusBadge(o.Status)}">${esc(displayStatus(o))}</span><span class="small-sub">Verified ${esc(o["Last Verified"] || "N/A")}</span></td>
         <td style="white-space:nowrap">
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
           <button class="btn btn-sm ${isApplied ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Applied')">${isApplied ? "Applied ✓" : "Applied"}</button>
@@ -601,7 +605,7 @@ function renderPortal() {
     const isDirect = DIRECT_SOURCES.includes(o.Source);
     return `
       <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="pill ${statusBadge(o.Status)}">${esc(displayStatus(o))}</span></div>
         <h3 style="margin:8px 0 4px;font-size:1rem">${esc(o.Organization)} — ${esc(o["Program/Role"])}</h3>
         <span class="small-sub">${esc(o.Location)} (${esc(o.Mode)}) • Window: ${esc(o["Open Window"])}</span>
         <span class="small-sub" style="color:var(--green);margin-top:4px">${esc(o.Stipend)}</span>

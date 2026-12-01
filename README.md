@@ -5,7 +5,7 @@
 A centralized, **auto-updating open-source hub** covering **Government & PSU Schemes, IIT/IISc/NIT Research Fellowships, IIM & Management Assistantships, Global Student Programs (India-Eligible), Private Tech Startups/MNCs, Finance & Core Engineering** — built with zero pip dependencies.
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-01T17:43:15Z` • **157 Opportunities Tracked** • **137 Paid / Funded** • **59 Open / Rolling Right Now**_
+_Last auto-sync: `2026-12-01T18:04:18Z` • **157 Opportunities Tracked** • **137 Paid / Funded** • **58 Open / Rolling Right Now**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -159,8 +159,8 @@ python -m unittest discover -s tests -v
 | `Private Tech` | **Microsoft India** | Microsoft Explore / Software Engineer Intern | Aug - Nov | Paid (Verify Exact Stipend on Official Portal) | `Seasonal Window` | [Program Portal](https://careers.microsoft.com/students) |
 | `Private Tech` | **Adobe India** | Adobe Research Intern & SheCodes | Sep - Jan | Paid (Verify Exact Stipend on Official Portal) | `Open Now` | [Program Portal](https://www.adobe.com/in/careers/university.html) |
 | `Private Tech` | **NVIDIA India** | NVIDIA Hardware & Deep Learning Intern | Aug - Feb | INR 75000 - 110000/month | `Open Now` | [Program Portal](https://www.nvidia.com/en-us/careers/university-recruiting/) |
-| `Private Tech` | **Qualcomm India** | Hardware / Embedded / VLSI Summer Intern | Aug - Jan | INR 45000 - 75000/month | `Open Now` | [Program Portal](https://www.qualcomm.com/company/careers/students/india) |
-| `Private Tech` | **Texas Instruments India** | Hardware / Embedded / VLSI Summer Intern | Aug - Jan | INR 45000 - 75000/month | `Open Now` | [Program Portal](https://careers.ti.com/students-and-graduates/) |
+| `Private Tech` | **Qualcomm India** | Hardware / Embedded / VLSI Summer Intern | Jul (Summer/6m) & Mar (11m) | Paid (Verify on Official Portal) | `Seasonal Window` | [Program Portal](https://www.qualcomm.com/company/careers/students/india) |
+| `Private Tech` | **Texas Instruments India** | Hardware / Embedded / VLSI Summer Intern | Year-Round (Filter: Bengaluru + Interns) | Paid (Verify on Official Portal) | `Rolling` | [Program Portal](https://careers.ti.com/) |
 | `Private Tech` | **Atlassian India** | Atlassian Software Engineering Intern | Aug - Oct | INR 130000/month (Typical) | `Seasonal Window` | [Program Portal](https://www.atlassian.com/company/careers/students) |
 | `Private Tech` | **Zerodha** | Zerodha Tech / Razorpay FTX Internship | Year-Round | INR 40000 - 75000/month | `Rolling` | [Program Portal](https://zerodha.com/careers/) |
 | `Private Tech` | **Razorpay** | Zerodha Tech / Razorpay FTX Internship | Year-Round | INR 40000 - 75000/month | `Rolling` | [Program Portal](https://razorpay.com/jobs/) |
