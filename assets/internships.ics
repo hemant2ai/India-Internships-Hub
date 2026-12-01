@@ -96,8 +96,8 @@ UID:india-intern-18-20260201@hemant2ai
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260201
 SUMMARY:[Apply Window] IIT Madras - Summer Fellowship Programme (SFP)
-DESCRIPTION:Stipend: INR 6000/month (Typical) | Eligibility: 3rd Year B.E./B.Tech/B.Sc or 1st Year M.E./M.Tech/M.Sc/MBA | Link: https://sfp.iitm.ac.in/
-URL:https://sfp.iitm.ac.in/
+DESCRIPTION:Stipend: INR 6000/month (Typical) | Eligibility: Non-IIT Pre-Final Year UG / M.Sc / M.A Students (IIT students ineligible) | Link: https://ssp.iitm.ac.in/summer-fellowship-registration
+URL:https://ssp.iitm.ac.in/summer-fellowship-registration
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-19-20260101@hemant2ai
@@ -108,11 +108,11 @@ DESCRIPTION:Stipend: INR 12500 - 15000 Total + Award | Eligibility: Non-IIT & II
 URL:https://surge.iitk.ac.in
 END:VEVENT
 BEGIN:VEVENT
-UID:india-intern-20-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
+UID:india-intern-20-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
 SUMMARY:[Apply Window] IIT Roorkee - SPARK Summer Internship Programme
-DESCRIPTION:Stipend: INR 2500/week | Eligibility: Pre-Final Year UG (Min CGPA Cutoff Applies) | Link: https://spark.iitr.ac.in
+DESCRIPTION:Stipend: INR 2500/week | Eligibility: CGPA >= 7.5 (IIT/IISc), 8.0 (NIT/IISER), 8.5 (Others) | Link: https://spark.iitr.ac.in
 URL:https://spark.iitr.ac.in
 END:VEVENT
 BEGIN:VEVENT
@@ -120,16 +120,16 @@ UID:india-intern-21-20260101@hemant2ai
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260101
 SUMMARY:[Apply Window] IIT Bombay - IIT Bombay Summer Research & E-Yantra (eYSI)
-DESCRIPTION:Stipend: Stipend / Competition Award Varies | Eligibility: B.Tech/B.E./M.Tech Students via Dept / e-Yantra | Link: https://portal.e-yantra.org/
-URL:https://portal.e-yantra.org/
+DESCRIPTION:Stipend: Stipend / Competition Award Varies | Eligibility: B.Tech/B.E./M.Tech Students via Dept / e-Yantra | Link: https://eysip.e-yantra.org
+URL:https://eysip.e-yantra.org
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-22-20260201@hemant2ai
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260201
 SUMMARY:[Apply Window] IIT Kharagpur - GRISHMA & Departmental Summer Internships
-DESCRIPTION:Stipend: Lab/Faculty Funded Varies | Eligibility: External & Internal UG/PG Students | Link: http://www.iitkgp.ac.in
-URL:http://www.iitkgp.ac.in
+DESCRIPTION:Stipend: Lab/Faculty Funded Varies | Eligibility: External & Internal UG/PG Students | Link: https://kriti.iitkgp.ac.in/programs/GRISHMA
+URL:https://kriti.iitkgp.ac.in/programs/GRISHMA
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-23-20260201@hemant2ai
@@ -632,8 +632,8 @@ UID:india-intern-97-20260901@hemant2ai
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260901
 SUMMARY:[Apply Window] IIT Kanpur - IITK-RISE (Winter / Virtual Research Internship)
-DESCRIPTION:Stipend: Varies / Mentored Research | Eligibility: UG / PG Students (CGPA >= 7.5) | Link: https://iitk.ac.in/oir/iitk-rise
-URL:https://iitk.ac.in/oir/iitk-rise
+DESCRIPTION:Stipend: Varies / Mentored Research | Eligibility: UG / PG Students (CGPA >= 7.5) | Link: https://www.iitk.ac.in/oir/iitk-rise
+URL:https://www.iitk.ac.in/oir/iitk-rise
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-98-20261001@hemant2ai
@@ -706,5 +706,29 @@ DTEND;VALUE=DATE:20260201
 SUMMARY:[Apply Window] IISc Bangalore (CeNSE) - CeNSE Winter & Summer Nano-Science Internship
 DESCRIPTION:Stipend: Varies / Project Fellowship | Eligibility: B.Tech / M.Tech / M.Sc Students | Link: https://cense.iisc.ac.in/
 URL:https://cense.iisc.ac.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-109-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] IIT Jodhpur - SURAJ (Summer Undergraduate Research at IIT Jodhpur)
+DESCRIPTION:Stipend: Paid Fellowship / Varies | Eligibility: External UG / PG Students | Link: https://iitj.ac.in/suraj/en/apply
+URL:https://iitj.ac.in/suraj/en/apply
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-110-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] IIT Bhubaneswar - Winter & Summer Research Internship Portal
+DESCRIPTION:Stipend: Varies / Hostel Support | Eligibility: External UG / PG Engineering & Science Students | Link: https://webapps.iitbbs.ac.in/internship-application/index.php
+URL:https://webapps.iitbbs.ac.in/internship-application/index.php
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-111-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Kharagpur - CSE External Summer Internship (othinterns)
+DESCRIPTION:Stipend: Varies / Mentored Research | Eligibility: External B.Tech / M.Tech / M.Sc CS Students | Link: https://cse.iitkgp.ac.in/othinterns
+URL:https://cse.iitkgp.ac.in/othinterns
 END:VEVENT
 END:VCALENDAR
