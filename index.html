@@ -320,6 +320,20 @@
     </div>
     <div class="card"><h2 style="margin-top:0">Student Templates Vault (`NOC`, `Cold Email`, `SOP`, `GSoC Proposal`)</h2><div class="cards-grid" id="templates-list"></div></div>
   </section>
+
+  <footer id="portal-footer" style="margin-top:26px;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:0.78rem;color:var(--muted)">
+    <div>
+      <strong>India Internships &amp; Student Programs Hub</strong> &bull;
+      <a href="https://github.com/hemant2ai/India-Internships-Hub/blob/main/LICENSE" target="_blank" style="color:var(--accent);text-decoration:none;font-weight:600">MIT License</a> &bull;
+      <span>Schema-validated (<code>jsonschema</code>) &amp; 90-day ATS auto-expiry</span>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn btn-sm" href="https://github.com/hemant2ai/India-Internships-Hub" target="_blank">Repository</a>
+      <a class="btn btn-sm" href="https://github.com/hemant2ai/India-Internships-Hub/blob/main/CONTRIBUTING.md" target="_blank">Contributing Guide</a>
+      <a class="btn btn-sm" href="https://github.com/hemant2ai/India-Internships-Hub/issues/new?template=report_correction.yml" target="_blank">Report Error</a>
+      <a class="btn btn-sm" href="assets/feed.xml" target="_blank">RSS</a>
+    </div>
+  </footer>
 </div>
 
 <!-- DETAIL & NOTES MODAL -->
@@ -335,6 +349,7 @@
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
       <a class="btn btn-primary" id="dm-link" href="#" target="_blank">Open Official Portal -></a>
       <button class="btn" id="dm-save-note">Save Note &amp; Stage</button>
+      <a class="btn" id="dm-report" href="https://github.com/hemant2ai/India-Internships-Hub/issues/new?template=report_correction.yml" target="_blank">Report Error</a>
     </div>
   </div>
 </div>
@@ -543,12 +558,12 @@ function renderPortal() {
     const gBtn = `<a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank" title="Fallback Google Search for latest official link">Google ↗</a>`;
     return `
       <tr>
-        <td><strong>${esc(o.Organization)}</strong><span class="small-sub">${esc(o.Source)}${isDirect ? ` • Direct Role` : ""}</span></td>
+        <td><strong>${esc(o.Organization)}</strong><span class="small-sub">${esc(o.Source)}${isDirect ? ` • Live ATS` : ` • Official Portal`}</span></td>
         <td><strong>${esc(o["Program/Role"])}</strong><span class="small-sub">${esc(o.Domain)}</span></td>
         <td><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span></td>
         <td>${esc(o.Location)}<span class="small-sub">${esc(o.Mode)}</span></td>
         <td><strong>${esc(o["Open Window"])}</strong><span class="small-sub">${esc(o.Stipend)}</span></td>
-        <td><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span></td>
+        <td><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span><span class="small-sub">Verified ${esc(o["Last Verified"] || "N/A")}</span></td>
         <td style="white-space:nowrap">
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
           <button class="btn btn-sm ${isApplied ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Applied')">${isApplied ? "Applied ✓" : "Applied"}</button>
@@ -574,6 +589,7 @@ function renderPortal() {
         <h3 style="margin:8px 0 4px;font-size:1rem">${esc(o.Organization)} — ${esc(o["Program/Role"])}</h3>
         <span class="small-sub">${esc(o.Location)} (${esc(o.Mode)}) • Window: ${esc(o["Open Window"])}</span>
         <span class="small-sub" style="color:var(--green);margin-top:4px">${esc(o.Stipend)}</span>
+        <span class="small-sub" style="margin-top:2px">${isDirect ? "Live ATS" : "Official Portal"} • Verified ${esc(o["Last Verified"] || "N/A")}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
           <a class="btn ${isDirect ? "btn-primary" : ""} btn-sm" href="${esc(o["Application Link"])}" target="_blank">${isDirect ? "Apply (Exact) ↗" : "Program Portal ↗"}</a>
           <a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank">Google ↗</a>
@@ -670,7 +686,7 @@ function renderCalendar() {
           <span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span>
         </div>
         <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}</div>
-        <span class="small-sub">Window: ${esc(o["Open Window"])} | Loc: ${esc(o.Location)} | Stipend: ${esc(o.Stipend)}</span>
+        <span class="small-sub">Window: ${esc(o["Open Window"])} | Loc: ${esc(o.Location)} | Stipend: ${esc(o.Stipend)} | Verified: ${esc(o["Last Verified"] || "N/A")}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
           <a class="btn btn-sm" href="${esc(o["Application Link"])}" target="_blank">Open Program Portal &rarr;</a>
           <a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank">Google &rarr;</a>
