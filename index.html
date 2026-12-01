@@ -163,6 +163,8 @@
       <button class="chip active" data-chip="all">All Internships</button>
       <button class="chip" data-chip="direct">Direct Apply Jobs (Exact Match)</button>
       <button class="chip" data-chip="open">Open / Rolling Now</button>
+      <button class="chip" data-chip="winter">Winter Internships</button>
+      <button class="chip" data-chip="summer">Summer Internships</button>
       <button class="chip" data-chip="paid">Paid Stipend</button>
       <button class="chip" data-chip="govt">Govt &amp; PSU</button>
       <button class="chip" data-chip="iit">IIT / IISc / NIT</button>
@@ -402,8 +404,10 @@ function statusBadge(st) { return st === "Open Now" ? "p-open" : (st === "Rollin
 function matchesChip(o) {
   const c = o.Category || "";
   if (activeChip === "all") return true;
-  if (activeChip === "direct") return ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
+  if (activeChip === "direct") return ["Greenhouse","Lever","Ashby","SmartRecruiters","SimplifyJobs","Workable","Recruitee","Remotive"].includes(o.Source);
   if (activeChip === "open") return o.Status === "Open Now" || o.Status === "Rolling";
+  if (activeChip === "winter") return `${o["Program/Role"]} ${o.Perks} ${o["Open Window"]}`.toLowerCase().includes("winter") || [9,10,11,12].some(m => (o.open_months || []).includes(m) && (o.open_months || []).length < 12);
+  if (activeChip === "summer") return `${o["Program/Role"]} ${o.Perks}`.toLowerCase().includes("summer") || [1,2,3,4,5].some(m => (o.open_months || []).includes(m) && (o.open_months || []).length < 12);
   if (activeChip === "paid") return Boolean(o.is_paid);
   if (activeChip === "govt") return c.includes("Government") || c.includes("Law");
   if (activeChip === "iit") return c.includes("IIT");

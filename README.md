@@ -15,10 +15,10 @@ _Last auto-sync: `2026-12-01T16:26:37Z` • **122 Opportunities Tracked** • **
 <!-- CATEGORY_BREAKDOWN:START -->
 | Category | Programs Tracked | Highlights |
 |---|---:|---|
-| **Government & PSU** | 16 | PM Internship, AICTE/TULIP, MeitY, NITI Aayog, RBI, ISRO, DRDO, BARC, SEBI, MEA, NIC |
-| **IIT / IISc / NIT Research** | 31 | All Major IITs (SRFP/SFP/SURGE/SPARK/SURE/SRIP), IISc, IISERs, IIITs, IAS-INSA-NASI, TIFR, ISI/CMI |
+| **Government & PSU** | 19 | PM Internship, AICTE/TULIP, MeitY, NITI Aayog, RBI, ISRO, DRDO, BARC, SEBI, MEA, NIC |
+| **IIT / IISc / NIT Research** | 32 | All Major IITs (SRFP/SFP/SURGE/SPARK/SURE/SRIP), IISc, IISERs, IIITs, IAS-INSA-NASI, TIFR, ISI/CMI |
 | **IIM & Management** | 8 | IIM A/B/C/K/L/I/Shillong/Ranchi/Trichy RAs & NSRCEL, XLRI, MDI, ISB Hyderabad |
-| **Law & Public Policy** | 7 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
+| **Law & Public Policy** | 8 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
 | **Design & Product** | 3 | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |
 | **Student Programs & Fellowships** | 19 | GSoC, LFX, Outreachy, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |
 | **Private Tech** | 28 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
@@ -174,6 +174,12 @@ python -m unittest discover -s tests -v
 | `IIT / IISc / NIT Research` | **IIT Ropar** | iHub-AWaDH & sAIDE Winter / Summer Research Internship | Oct - Dec & Feb - Apr | Paid Fellowship / Varies | `Open Now` | [Program Portal](https://www.ihub-awadh.in/) |
 | `IIT / IISc / NIT Research` | **IIT Mandi** | CCE Winter Technical & Research Internship | Oct - Dec | Project-Based / Certificate | `Open Now` | [Program Portal](https://cce.iitmandi.ac.in/) |
 | `IIT / IISc / NIT Research` | **IIT Guwahati** | IITG Winter & Summer Departmental Research Internship | Oct - Dec & Feb - Apr | Varies by Department / Project | `Open Now` | [Program Portal](https://oes.iitg.ac.in/inp/) |
+| `Government & PSU` | **Invest India** | Invest India Internship Programme | Year-Round | Paid / Certificate | `Rolling` | [Program Portal](https://www.investindia.gov.in/) |
+| `Government & PSU` | **IDRBT (RBI Institute)** | IDRBT Summer & Winter Internship (ISIP) | Oct - Dec & Feb - Apr | Paid / Research Project | `Open Now` | [Program Portal](https://www.idrbt.ac.in/) |
+| `Government & PSU` | **ISRO - IIRS Dehradun** | IIRS External Student Research Internship | Oct - Dec & Feb - Apr | Unpaid / Project Certificate | `Open Now` | [Program Portal](https://www.iirs.gov.in/) |
+| `Law & Public Policy` | **NIDM (Ministry of Home Affairs)** | NIDM Disaster Management Internship Programme | Year-Round | Certificate / Exposure | `Rolling` | [Program Portal](https://nidm.gov.in/) |
+| `Student Programs & Fellowships` | **SBI Foundation** | SBI Youth for India Fellowship | Feb - May | INR 16,000/month + INR 90,000 Readjustment | `Seasonal Window` | [Program Portal](https://youthforindia.org/) |
+| `IIT / IISc / NIT Research` | **IISc Bangalore (CeNSE)** | CeNSE Winter & Summer Nano-Science Internship | Oct - Dec & Feb - Mar | Varies / Project Fellowship | `Open Now` | [Program Portal](https://cense.iisc.ac.in/) |
 | `Private Tech` | **Groww** | Content - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://job-boards.eu.greenhouse.io/groww/jobs/5049076101) |
 | `Private Tech` | **Rubrik** | Product Management Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
 | `Private Tech` | **Rubrik** | Software Engineer (UI) - Winter Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
