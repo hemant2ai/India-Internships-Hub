@@ -151,9 +151,7 @@ python -m unittest discover -s tests -v
 | `Finance & Consulting` | **BCG / Bain / McKinsey India** | Summer Associate / Junior Consulting Intern | Aug - Nov | INR 120000 - 200000/month | `Seasonal Window` | [Program Portal](https://careers.bcg.com/students) |
 | `Finance & Consulting` | **ITC Limited** | ITC Interrobang & KITES Summer Internship | Sep - Nov | INR 40000 - 150000/month | `Seasonal Window` | [Program Portal](https://www.itcportal.com/careers) |
 | `Private Tech` | **Groww** | Content - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://job-boards.eu.greenhouse.io/groww/jobs/5049076101) |
-| `Private Tech` | **Rubrik** | ENG Project/ Program - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514) |
 | `Private Tech` | **Rubrik** | Product Management Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
-| `Private Tech` | **Rubrik** | Software Engineer (CPD) - Winter Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) |
 | `Private Tech` | **Rubrik** | Software Engineer (UI) - Winter Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | `Private Tech` | **TrueFoundry** | Frontend Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008) |
 | `Private Tech` | **Paytm** | Intern - Talent Acquisition | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805) |
@@ -163,11 +161,18 @@ python -m unittest discover -s tests -v
 | `Private Tech` | **Paytm** | Talent Acquisition Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c) |
 | `Private Tech` | **Paytm** | Talent Acquisition Intern - Bangalore | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af) |
 | `Private Tech` | **Paytm** | Talent Acquisition Intern - IT Recruitment | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7) |
+| `Private Tech` | **Paytm** | Talent Acquisition Intern - Noida | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18) |
 | `Private Tech` | **Paytm** | Talent Acquisition Intern- Product  hiring | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1) |
 | `Private Tech` | **FamPay** | People Operations Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5) |
 | `Private Tech` | **FamPay** | Security Engineer Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24) |
+| `Private Tech` | **Zeta** | Intern - People Partner | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) |
 | `Private Tech` | **Sarvam AI** | Marketing internship (brand & communication) | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/sarvam/bba82f34-1544-421e-a393-3edd8a5f4cb2) |
 | `Private Tech` | **Composio** | Product  Ops Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff) |
+| `Private Tech` | **Certa** | Frontend Engineer - Internship | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) |
+| `Private Tech` | **Avery Dennison** | Internship - Customer Service (Bangalore) | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.smartrecruiters.com/AveryDennison/744000158204269) |
+| `Private Tech` | **Collinear AI** | Research Scientist Intern - Applied Scientist | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b) |
+| `Private Tech` | **Pramaana Labs** | Research Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) |
+| `Private Tech` | **Certa** | Frontend Engineer Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) |
 <!-- LIVE_TABLE:END -->
 ---
 

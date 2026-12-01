@@ -16,26 +16,53 @@
     { "slug": "mongodb", "organization": "MongoDB", "category": "Private Tech", "domain": "Databases / Cloud" },
     { "slug": "datadog", "organization": "Datadog", "category": "Private Tech", "domain": "Cloud Monitoring" },
     { "slug": "figma", "organization": "Figma", "category": "Private Tech", "domain": "Design / Software" },
-    { "slug": "truefoundry", "organization": "TrueFoundry", "category": "Private Tech", "domain": "AI / MLOps Infrastructure" }
+    { "slug": "truefoundry", "organization": "TrueFoundry", "category": "Private Tech", "domain": "AI / MLOps Infrastructure" },
+    { "slug": "okta", "organization": "Okta", "category": "Private Tech", "domain": "Identity & Cloud Security" },
+    { "slug": "highradius", "organization": "HighRadius", "category": "Private Tech", "domain": "Fintech SaaS" },
+    { "slug": "qualtrics", "organization": "Qualtrics", "category": "Private Tech", "domain": "Experience Management SaaS" }
   ],
   "lever_boards": [
     { "slug": "meesho", "organization": "Meesho", "category": "Private Tech", "domain": "E-Commerce" },
     { "slug": "cred", "organization": "CRED", "category": "Private Tech", "domain": "Fintech" },
     { "slug": "paytm", "organization": "Paytm", "category": "Private Tech", "domain": "Fintech" },
     { "slug": "fampay", "organization": "FamPay", "category": "Private Tech", "domain": "Fintech / Youth Banking" },
+    { "slug": "zeta", "organization": "Zeta", "category": "Private Tech", "domain": "Banking Tech" },
     { "slug": "spotify", "organization": "Spotify", "category": "Private Tech", "domain": "Consumer Tech" }
   ],
   "ashby_boards": [
     { "slug": "sarvam", "organization": "Sarvam AI", "category": "Private Tech", "domain": "Sovereign & Indic AI" },
     { "slug": "composio", "organization": "Composio", "category": "Private Tech", "domain": "AI Agent Tooling" },
+    { "slug": "cohere", "organization": "Cohere", "category": "Private Tech", "domain": "Enterprise AI" },
+    { "slug": "collinear-ai", "organization": "Collinear AI", "category": "Private Tech", "domain": "Applied AI Research" },
+    { "slug": "pramaana-labs", "organization": "Pramaana Labs", "category": "Private Tech", "domain": "AI Research" },
+    { "slug": "certa", "organization": "Certa", "category": "Private Tech", "domain": "Enterprise Workflow SaaS" },
+    { "slug": "devrev", "organization": "DevRev", "category": "Private Tech", "domain": "AI / Developer CRM" },
+    { "slug": "plane", "organization": "Plane", "category": "Private Tech", "domain": "Open Source / Project Tools" },
+    { "slug": "signoz", "organization": "SigNoz", "category": "Private Tech", "domain": "Open Source Observability" },
     { "slug": "supabase", "organization": "Supabase", "category": "Private Tech", "domain": "Remote / Open Source" },
     { "slug": "perplexity", "organization": "Perplexity", "category": "Private Tech", "domain": "AI Search" },
     { "slug": "replit", "organization": "Replit", "category": "Private Tech", "domain": "AI Developer Tools" },
     { "slug": "notion", "organization": "Notion", "category": "Private Tech", "domain": "Productivity / Software" },
     { "slug": "linear", "organization": "Linear", "category": "Private Tech", "domain": "Developer Tools" }
   ],
+  "smartrecruiters_boards": [
+    { "slug": "Visa", "organization": "Visa", "category": "Private Tech", "domain": "Payments & Fintech" },
+    { "slug": "Mastercard", "organization": "Mastercard", "category": "Private Tech", "domain": "Payments & Data" },
+    { "slug": "SAP", "organization": "SAP Labs India", "category": "Private Tech", "domain": "Enterprise Cloud" },
+    { "slug": "Siemens", "organization": "Siemens India", "category": "Private Tech", "domain": "Industrial Tech & Software" },
+    { "slug": "BoschGroup", "organization": "Bosch India", "category": "Private Tech", "domain": "Embedded & Mobility Tech" },
+    { "slug": "WesternDigital", "organization": "Western Digital", "category": "Private Tech", "domain": "Storage & Hardware Engineering" },
+    { "slug": "AveryDennison", "organization": "Avery Dennison", "category": "Private Tech", "domain": "Enterprise & Ops" },
+    { "slug": "NielsenIQ", "organization": "NielsenIQ", "category": "Private Tech", "domain": "Data & Analytics" },
+    { "slug": "PublicisSapient", "organization": "Publicis Sapient", "category": "Private Tech", "domain": "Digital Engineering" },
+    { "slug": "Eurofins", "organization": "Eurofins IT India", "category": "Private Tech", "domain": "BioTech / Software" }
+  ],
   "remotive": {
     "enabled": true,
     "url": "https://remotive.com/api/remote-jobs?category=software-dev&limit=50"
+  },
+  "simplify_jobs": {
+    "enabled": true,
+    "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
   }
 }

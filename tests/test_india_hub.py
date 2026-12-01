@@ -127,6 +127,59 @@ class TestIndiaInternshipsHub(unittest.TestCase):
             self.assertGreaterEqual(len(updater._load_optional_json(updater.FACULTY_PATH)), 5)
             self.assertGreaterEqual(len(updater._load_optional_json(updater.PREP_PATH)), 5)
 
+    def test_smartrecruiters_and_simplify_india_connectors(self) -> None:
+        def fake_sr(url: str):
+            return {
+                "content": [
+                    {
+                        "id": "12345",
+                        "name": "Software Engineering Intern",
+                        "location": {"city": "Bengaluru", "country": "in", "remote": False},
+                        "releasedDate": "2026-11-29T00:00:00Z",
+                    },
+                    {
+                        "id": "99999",
+                        "name": "Senior Manager - Trainee Program",
+                        "location": {"city": "Bengaluru", "country": "in", "remote": False},
+                    },
+                ]
+            }
+
+        sr_rows = sync_india_live.fetch_smartrecruiters_board(
+            {"slug": "Visa", "organization": "Visa", "category": "Private Tech", "domain": "Payments"},
+            fetch_fn=fake_sr,
+        )
+        self.assertEqual(len(sr_rows), 1)
+        self.assertEqual(sr_rows[0]["Application Link"], "https://jobs.smartrecruiters.com/Visa/12345")
+        self.assertEqual(sr_rows[0]["Source"], "SmartRecruiters")
+
+        def fake_simp(url: str):
+            return [
+                {
+                    "active": True,
+                    "is_visible": True,
+                    "company_name": "Collinear AI",
+                    "title": "Research Scientist Intern",
+                    "locations": ["Bengaluru, Karnataka, India"],
+                    "url": "https://jobs.ashbyhq.com/collinear-ai/abc/application?embed=true",
+                    "date_posted": 1764000000,
+                },
+                {
+                    "active": True,
+                    "is_visible": True,
+                    "company_name": "US Corp",
+                    "title": "Software Intern",
+                    "locations": ["Indianapolis, IN"],
+                    "url": "https://example.com/us-only",
+                },
+            ]
+
+        simp_rows = sync_india_live.fetch_simplify_india("https://example.com/listings.json", fetch_fn=fake_simp)
+        self.assertEqual(len(simp_rows), 1)
+        self.assertEqual(simp_rows[0]["Organization"], "Collinear AI")
+        self.assertEqual(simp_rows[0]["Application Link"], "https://jobs.ashbyhq.com/collinear-ai/abc")
+        self.assertEqual(simp_rows[0]["Source"], "SimplifyJobs")
+
 
 if __name__ == "__main__":
     unittest.main()

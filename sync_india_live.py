@@ -11,9 +11,10 @@ from pathlib import Path
 from typing import Any
 
 INTERN_TITLE_RE = re.compile(
-    r"\b(intern|internship|internships|co-op|apprentice|fellow|summer analyst|student trainee)\b",
+    r"\b(intern|internship|internships|co-op|apprentice|fellow|summer analyst|student trainee|graduate engineer trainee|research intern)\b",
     re.IGNORECASE,
 )
+_SENIOR_EXCLUDE_RE = re.compile(r"\b(sr\.?|senior|director|vp|vice president|principal|staff|manager)\b", re.IGNORECASE)
 INDIA_LOC_RE = re.compile(
     r"\b(india|bengaluru|bangalore|mumbai|delhi|ncr|noida|gurugram|gurgaon|hyderabad|pune|chennai|kolkata|ahmedabad|jaipur|indore)\b",
     re.IGNORECASE,
@@ -173,6 +174,56 @@ def fetch_remotive(url: str, fetch_fn: Any = _fetch_json) -> list[dict[str, str]
     return out
 
 
+def fetch_smartrecruiters_board(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    slug = board["slug"]
+    org = board.get("organization") or slug.title()
+    data = fetch_fn(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?country=in&limit=100")
+    out: list[dict[str, str]] = []
+    for job in (data.get("content", []) if isinstance(data, dict) else []):
+        title = str(job.get("name") or "").strip()
+        job_id = str(job.get("id") or "").strip()
+        if not title or not job_id or not INTERN_TITLE_RE.search(title) or _SENIOR_EXCLUDE_RE.search(title):
+            continue
+        loc_obj = job.get("location") or {}
+        city = str(loc_obj.get("city") or "").strip()
+        country = str(loc_obj.get("country") or "").strip()
+        raw_loc = ", ".join(p for p in (city, "India" if country.lower() == "in" else country) if p) or "India"
+        loc, mode, eligible = infer_india_location_and_mode(raw_loc, remote_flag=bool(loc_obj.get("remote")))
+        if not eligible:
+            continue
+        url = f"https://jobs.smartrecruiters.com/{slug}/{job_id}"
+        posted = _parse_iso_date(job.get("releasedDate"))
+        out.append(_make_live_row(org, title, board, loc, mode, posted, url, "SmartRecruiters"))
+    return out
+
+
+def fetch_simplify_india(url: str, fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    data = fetch_fn(url)
+    out: list[dict[str, str]] = []
+    for item in (data if isinstance(data, list) else []):
+        if not isinstance(item, dict) or not item.get("active") or item.get("is_visible") is False:
+            continue
+        title = str(item.get("title") or "").strip()
+        apply_url = str(item.get("url") or "").strip()
+        if not title or not apply_url.startswith(("http://", "https://")) or not INTERN_TITLE_RE.search(title):
+            continue
+        apply_url = re.sub(r"/application\?embed=true$", "", apply_url)
+        locs = [str(l) for l in (item.get("locations") or [])]
+        india_locs = [l for l in locs if INDIA_LOC_RE.search(l)]
+        if not india_locs:
+            continue
+        raw_loc = india_locs[0]
+        loc, mode, eligible = infer_india_location_and_mode(raw_loc)
+        if not eligible:
+            continue
+        org = str(item.get("company_name") or "Tech Company").strip()
+        posted = _parse_iso_date(item.get("date_posted"))
+        out.append(
+            _make_live_row(org, title, {"category": "Private Tech", "domain": "Software / AI / Engineering"}, loc, mode, posted, apply_url, "SimplifyJobs")
+        )
+    return out
+
+
 def sync_india_opportunities(sources_path: Path, fetch_fn: Any = _fetch_json) -> dict[str, Any]:
     """Fetch India-eligible internships across all configured public ATS feeds cleanly."""
     if not sources_path.exists():
@@ -185,6 +236,7 @@ def sync_india_opportunities(sources_path: Path, fetch_fn: Any = _fetch_json) ->
         ("greenhouse_boards", fetch_greenhouse_board),
         ("lever_boards", fetch_lever_board),
         ("ashby_boards", fetch_ashby_board),
+        ("smartrecruiters_boards", fetch_smartrecruiters_board),
     )
     for key, fn in feed_groups:
         for board in cfg.get(key, []):
@@ -199,5 +251,12 @@ def sync_india_opportunities(sources_path: Path, fetch_fn: Any = _fetch_json) ->
             rows.extend(fetch_remotive(rem["url"], fetch_fn=fetch_fn))
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError, OSError) as exc:
             errors.append(f"remotive: {exc}")
+
+    simp = cfg.get("simplify_jobs") or {}
+    if simp.get("enabled") and simp.get("url"):
+        try:
+            rows.extend(fetch_simplify_india(simp["url"], fetch_fn=fetch_fn))
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError, OSError) as exc:
+            errors.append(f"simplify_jobs: {exc}")
 
     return {"rows": rows, "errors": errors, "fetched_total": len(rows)}
