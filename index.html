@@ -623,7 +623,7 @@ window.toggleDoc = (idx, checked) => {
 function renderCalendar() {
   const calCatEl = document.getElementById("cal-category");
   if (calCatEl && calCatEl.options.length <= 1) {
-    Object.keys(categoryCounts || {}).forEach(c => {
+    Object.keys(hubData.category_counts || {}).forEach(c => {
       const opt = document.createElement("option");
       opt.value = c; opt.textContent = c;
       calCatEl.appendChild(opt);
