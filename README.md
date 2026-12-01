@@ -5,7 +5,7 @@
 A centralized, **auto-updating open-source hub** covering **Government & PSU Schemes, IIT/IISc/NIT Research Fellowships, IIM & Management Assistantships, Global Student Programs (India-Eligible), Private Tech Startups/MNCs, Finance & Core Engineering** — built with zero pip dependencies.
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-01T18:05:08Z` • **153 Opportunities Tracked** • **133 Paid / Funded** • **54 Open / Rolling Right Now**_
+_Last auto-sync: `2026-12-01T18:11:04Z` • **151 Opportunities Tracked** • **132 Paid / Funded** • **52 Open / Rolling Right Now**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -21,7 +21,7 @@ _Last auto-sync: `2026-12-01T18:05:08Z` • **153 Opportunities Tracked** • **
 | **Law & Public Policy** | 8 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
 | **Design & Product** | 5 | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |
 | **Student Programs & Fellowships** | 21 | GSoC, LFX, Outreachy, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |
-| **Private Tech** | 24 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
+| **Private Tech** | 23 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
 | **Finance & Consulting** | 16 | Goldman Sachs, JPMorgan CFG, D.E. Shaw, Morgan Stanley, BCG/Bain/McKinsey, Tata Steel / L&T / ITC |
 <!-- CATEGORY_BREAKDOWN:END -->
 
@@ -216,7 +216,6 @@ python -m unittest discover -s tests -v
 | `Private Tech` | **TrueFoundry** | Frontend Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008) |
 | `Private Tech` | **FamPay** | People Operations Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5) |
 | `Private Tech` | **FamPay** | Security Engineer Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24) |
-| `Private Tech` | **Zeta** | Intern - People Partner | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) |
 | `Private Tech` | **Sarvam AI** | Marketing internship (brand & communication) | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/sarvam/bba82f34-1544-421e-a393-3edd8a5f4cb2) |
 | `Private Tech` | **Composio** | Product  Ops Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff) |
 | `Private Tech` | **Certa** | Frontend Engineer - Internship | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) |
