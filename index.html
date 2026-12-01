@@ -163,6 +163,7 @@
       <button class="chip active" data-chip="all">All Internships</button>
       <button class="chip" data-chip="direct">Direct Apply Jobs (Exact Match)</button>
       <button class="chip" data-chip="open">Open / Rolling Now</button>
+      <button class="chip" data-chip="india_only">India Locations Only</button>
       <button class="chip" data-chip="winter">Winter Internships</button>
       <button class="chip" data-chip="summer">Summer Internships</button>
       <button class="chip" data-chip="paid">Paid Stipend</button>
@@ -259,8 +260,12 @@
   <section id="tab-cal" class="panel">
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-        <div><h2 style="margin:0">12-Month Application Windows (Click Any Month)</h2><span class="small-sub">Focused on seasonal IIT SRFP, ISRO, DRDO, RBI, MeitY &amp; GSoC deadlines.</span></div>
-        <a class="btn btn-primary" href="assets/internships.ics" download>Add All Windows to Google/Apple Calendar (.ics)</a>
+        <div><h2 style="margin:0">12-Month Application Windows (Click Any Month)</h2><span class="small-sub">Filter seasonal IIT, IIM, IISc, Govt &amp; International deadlines by month, category, and season.</span></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <select id="cal-category" style="padding:6px 9px;border-radius:7px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:0.82rem"><option value="">All Categories</option></select>
+          <select id="cal-season" style="padding:6px 9px;border-radius:7px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:0.82rem"><option value="">All Seasons</option><option value="winter">Winter (Sep–Dec)</option><option value="summer">Summer (Jan–May)</option></select>
+          <a class="btn btn-primary" href="assets/internships.ics" download>Export .ics Calendar</a>
+        </div>
       </div>
       <div class="months-grid" id="months-grid"></div>
       <div id="month-results"></div>
@@ -406,6 +411,10 @@ function matchesChip(o) {
   if (activeChip === "all") return true;
   if (activeChip === "direct") return ["Greenhouse","Lever","Ashby","SmartRecruiters","SimplifyJobs","Workable","Recruitee","Remotive"].includes(o.Source);
   if (activeChip === "open") return o.Status === "Open Now" || o.Status === "Rolling";
+  if (activeChip === "india_only") {
+    const loc = (o.Location || "").toLowerCase();
+    return !/(canada|germany|switzerland|france|japan|saudi arabia|washington dc|manila)/i.test(loc);
+  }
   if (activeChip === "winter") return `${o["Program/Role"]} ${o.Perks} ${o["Open Window"]}`.toLowerCase().includes("winter") || [9,10,11,12].some(m => (o.open_months || []).includes(m) && (o.open_months || []).length < 12);
   if (activeChip === "summer") return `${o["Program/Role"]} ${o.Perks}`.toLowerCase().includes("summer") || [1,2,3,4,5].some(m => (o.open_months || []).includes(m) && (o.open_months || []).length < 12);
   if (activeChip === "paid") return Boolean(o.is_paid);
@@ -612,7 +621,28 @@ window.toggleDoc = (idx, checked) => {
 };
 
 function renderCalendar() {
-  const seasonal = allOpps.filter(o => (o.open_months || []).length < 12);
+  const calCatEl = document.getElementById("cal-category");
+  if (calCatEl && calCatEl.options.length <= 1) {
+    Object.keys(categoryCounts || {}).forEach(c => {
+      const opt = document.createElement("option");
+      opt.value = c; opt.textContent = c;
+      calCatEl.appendChild(opt);
+    });
+    calCatEl.addEventListener("change", renderCalendar);
+    document.getElementById("cal-season").addEventListener("change", renderCalendar);
+  }
+  const calCat = calCatEl ? calCatEl.value : "";
+  const calSeason = document.getElementById("cal-season") ? document.getElementById("cal-season").value : "";
+
+  const seasonal = allOpps.filter(o => {
+    if ((o.open_months || []).length >= 12) return false;
+    if (calCat && o.Category !== calCat) return false;
+    if (calSeason === "winter" && !(`${o["Program/Role"]} ${o.Perks}`.toLowerCase().includes("winter") || [9,10,11,12].some(m => o.open_months.includes(m)))) return false;
+    if (calSeason === "summer" && !(`${o["Program/Role"]} ${o.Perks}`.toLowerCase().includes("summer") || [1,2,3,4,5].some(m => o.open_months.includes(m)))) return false;
+    return true;
+  });
+  const rollingCount = allOpps.filter(o => (o.open_months || []).length === 12 && (!calCat || o.Category === calCat)).length;
+
   document.getElementById("months-grid").innerHTML = MONTHS.map((m, idx) => {
     const mo = idx + 1;
     const cnt = seasonal.filter(o => o.open_months.includes(mo)).length;
@@ -620,14 +650,20 @@ function renderCalendar() {
   }).join("");
   const list = seasonal.filter(o => o.open_months.includes(selectedCalMonth));
   document.getElementById("month-results").innerHTML = `
-    <h3 style="margin-bottom:10px;font-size:0.95rem">Active in ${MONTHS[selectedCalMonth - 1]} (${list.length} seasonal programs)</h3>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+      <h3 style="margin:0;font-size:0.95rem">Active in ${MONTHS[selectedCalMonth - 1]} (${list.length} seasonal programs)</h3>
+      <span class="small-sub">+ <strong>${rollingCount}</strong> Rolling / Year-Round opportunities also open</span>
+    </div>
     <div class="cards-grid">${list.map(o => `
       <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px">
-        <span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span>
+        <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap">
+          <span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span>
+          <span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span>
+        </div>
         <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}</div>
-        <span class="small-sub">Window: ${esc(o["Open Window"])} | Stipend: ${esc(o.Stipend)}</span>
-        <a class="btn btn-sm" style="margin-top:8px" href="${esc(o["Application Link"])}" target="_blank">Open Portal</a>
-      </div>`).join("")}</div>`;
+        <span class="small-sub">Window: ${esc(o["Open Window"])} | Loc: ${esc(o.Location)} | Stipend: ${esc(o.Stipend)}</span>
+        <a class="btn btn-sm" style="margin-top:8px" href="${esc(o["Application Link"])}" target="_blank">Open Program Portal &rarr;</a>
+      </div>`).join("") || '<p class="small-sub">No seasonal programs matched this month &amp; filter.</p>'}</div>`;
 }
 window.pickCalMonth = (m) => { selectedCalMonth = m; renderCalendar(); };
 

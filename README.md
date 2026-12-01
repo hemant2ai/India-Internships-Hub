@@ -74,8 +74,8 @@ python -m unittest discover -s tests -v
 | `Government & PSU` | **NITI Aayog** | NITI Aayog Internship Scheme | 1st-10th Every Month | Unpaid | `Rolling` | [Program Portal](https://www.niti.gov.in/internship) |
 | `Government & PSU` | **Reserve Bank of India (RBI)** | RBI Summer Placement & Research Internship | Oct - Dec | INR 20000 - 45000/month | `Open Now` | [Program Portal](https://opportunities.rbi.org.in) |
 | `Government & PSU` | **ISRO (Department of Space)** | ISRO Student Internship & Project Trainee Scheme | Feb - Apr & Oct | Unpaid / Stipend varies by Center | `Seasonal Window` | [Program Portal](https://www.isro.gov.in) |
-| `Government & PSU` | **DRDO (Defence R&D)** | DRDO Summer Research Internship | Feb - Apr | Varies by Lab (Up to INR 5000/mo) | `Seasonal Window` | [Program Portal](https://www.drdo.gov.in) |
-| `Government & PSU` | **BARC (Bhabha Atomic Research Centre)** | BARC Practical Training & Student Project | Jan - Mar | Unpaid | `Seasonal Window` | [Program Portal](https://www.barc.gov.in) |
+| `Government & PSU` | **DRDO (Defence R&D)** | DRDO Summer Research Internship | Feb - Apr | Varies by Lab (Up to INR 5000/mo) | `Seasonal Window` | [Program Portal](https://www.drdo.gov.in/labs-establishments) |
+| `Government & PSU` | **BARC (Bhabha Atomic Research Centre)** | BARC Practical Training & Student Project | Jan - Mar | Unpaid | `Seasonal Window` | [Program Portal](https://www.barc.gov.in/student/) |
 | `Government & PSU` | **CSIR India** | CSIR Summer Research Training Program (SRTP) | Mar - May | Stipend / Certificate Varies | `Seasonal Window` | [Program Portal](https://www.csir.res.in) |
 | `Government & PSU` | **Ministry of External Affairs (MEA)** | MEA Internship Programme | Year-Round (2 Terms) | INR 10000/month + Airfare Support | `Seasonal Window` | [Program Portal](https://internship.mea.gov.in) |
 | `Government & PSU` | **SEBI (Securities & Exchange Board of India)** | SEBI Internship Programme | Rolling Terms | INR 25000 - 30000/month | `Seasonal Window` | [Program Portal](https://www.sebi.gov.in) |
@@ -90,39 +90,39 @@ python -m unittest discover -s tests -v
 | `IIT / IISc / NIT Research` | **IIT Roorkee** | SPARK Summer Internship Programme | Feb - Mar | INR 2500/week | `Seasonal Window` | [Program Portal](https://spark.iitr.ac.in) |
 | `IIT / IISc / NIT Research` | **IIT Bombay** | IIT Bombay Summer Research & E-Yantra (eYSI) | Jan - Apr | Stipend / Competition Award Varies | `Seasonal Window` | [Program Portal](https://portal.e-yantra.org/) |
 | `IIT / IISc / NIT Research` | **IIT Kharagpur** | GRISHMA & Departmental Summer Internships | Feb - Apr | Lab/Faculty Funded Varies | `Seasonal Window` | [Program Portal](http://www.iitkgp.ac.in) |
-| `IIT / IISc / NIT Research` | **IIT Guwahati** | IITG Summer Research Internship | Feb - Mar | Hostel + Lab Access (Dept Stipend Varies) | `Seasonal Window` | [Program Portal](https://www.iitg.ac.in) |
+| `IIT / IISc / NIT Research` | **IIT Guwahati** | IITG Summer Research Internship | Feb - Mar | Hostel + Lab Access (Dept Stipend Varies) | `Seasonal Window` | [Program Portal](https://iitg.ac.in/intern/) |
 | `IIT / IISc / NIT Research` | **IIT Hyderabad** | SURE (Summer Undergraduate Research Exposure) | Feb - Mar | INR 15000 Total Fellowship | `Seasonal Window` | [Program Portal](https://iith.ac.in/research/SURE/) |
 | `IIT / IISc / NIT Research` | **IIT Gandhinagar** | SRIP (Summer Research Internship Program) | Feb - Mar | INR 2000/week | `Seasonal Window` | [Program Portal](https://srip.iitgn.ac.in/info/) |
-| `IIT / IISc / NIT Research` | **IIT (BHU) Varanasi** | IIT BHU Summer Research Internship | Feb - Apr | Varies by Funded Project | `Seasonal Window` | [Program Portal](https://www.iitbhu.ac.in) |
-| `IIT / IISc / NIT Research` | **IIT Indore** | IIT Indore Summer Internship Programme | Mar - Apr | Varies by Faculty Grant | `Seasonal Window` | [Program Portal](https://www.iiti.ac.in) |
+| `IIT / IISc / NIT Research` | **IIT (BHU) Varanasi** | IIT BHU Summer Research Internship | Feb - Apr | Varies by Funded Project | `Seasonal Window` | [Program Portal](https://placement.iitbhu.ac.in/) |
+| `IIT / IISc / NIT Research` | **IIT Indore** | IIT Indore Summer Internship Programme | Mar - Apr | Varies by Faculty Grant | `Seasonal Window` | [Program Portal](https://www.iiti.ac.in/page/internships) |
 | `IIT / IISc / NIT Research` | **IIT Ropar & IIT Mandi** | Summer Research Internships (Joint/Dept) | Mar - Apr | Hostel / Stipend Varies | `Seasonal Window` | [Program Portal](https://www.iitrpr.ac.in) |
-| `IIT / IISc / NIT Research` | **IIT Patna & IIT Jodhpur** | Summer Research & AI Lab Internships | Mar - Apr | Hostel + Project Grant Varies | `Seasonal Window` | [Program Portal](https://www.iitp.ac.in) |
-| `IIT / IISc / NIT Research` | **IIT (ISM) Dhanbad & IIT Tirupati** | Summer Research Internship Scheme | Feb - Apr | Hostel / Lab Access (Stipend Varies) | `Seasonal Window` | [Program Portal](https://www.iitism.ac.in) |
+| `IIT / IISc / NIT Research` | **IIT Patna & IIT Jodhpur** | Summer Research & AI Lab Internships | Mar - Apr | Hostel + Project Grant Varies | `Seasonal Window` | [Program Portal](https://iciitp.com/index.php/career/) |
+| `IIT / IISc / NIT Research` | **IIT (ISM) Dhanbad & IIT Tirupati** | Summer Research Internship Scheme | Feb - Apr | Hostel / Lab Access (Stipend Varies) | `Seasonal Window` | [Program Portal](https://www.iitism.ac.in/~cdc/) |
 | `IIT / IISc / NIT Research` | **IIT Bhilai & IIT Palakkad** | Summer Undergraduate Research Fellowship | Mar - Apr | INR 5000/month (Typical) | `Seasonal Window` | [Program Portal](https://iitpkd.ac.in) |
 | `IIT / IISc / NIT Research` | **IISc Bangalore** | IISc Summer Fellowship & CeNSE / CSA Internships | Feb - Mar | INR 5000/month + Hostel & Travel | `Seasonal Window` | [Program Portal](https://www.csa.iisc.ac.in/event/narendra-summer-internship/) |
 | `IIT / IISc / NIT Research` | **IAS-INSA-NASI** | Science Academies Summer Research Fellowship | Oct - Nov | Travel + Fellowship Support | `Seasonal Window` | [Program Portal](https://webjapps.ias.ac.in/fellowship2026) |
 | `IIT / IISc / NIT Research` | **IISER Pune & IISER Kolkata** | Summer Student Research Programme (SSRP) | Feb - Mar | INR 5000/month (Typical) + Hostel | `Seasonal Window` | [Program Portal](https://www.iiserpune.ac.in) |
 | `IIT / IISc / NIT Research` | **IISER Bhopal & IISER Mohali** | Summer Research Internship Program | Feb - Mar | Hostel + Project Stipend Varies | `Seasonal Window` | [Program Portal](https://www.iiserb.ac.in) |
 | `IIT / IISc / NIT Research` | **IIIT Hyderabad** | SRFP & R&D Summer Internship (CVIT/LTRC) | Feb - Apr | INR 10000 - 20000/month (Lab Varies) | `Seasonal Window` | [Program Portal](https://www.iiit.ac.in/people/faculty) |
-| `IIT / IISc / NIT Research` | **IIIT Delhi & IIIT Bangalore** | Summer Research Internship (SRIP) | Feb - Apr | INR 5000 - 15000/month (Lab Varies) | `Seasonal Window` | [Program Portal](https://www.iiitd.ac.in) |
+| `IIT / IISc / NIT Research` | **IIIT Delhi & IIIT Bangalore** | Summer Research Internship (SRIP) | Feb - Apr | INR 5000 - 15000/month (Lab Varies) | `Seasonal Window` | [Program Portal](https://www.iiitd.edu.in/internship/) |
 | `IIT / IISc / NIT Research` | **ISI Kolkata & CMI Chennai** | Summer Internship in Stats / Math / CS | Feb - Mar | Travel + Hostel / Fellowship Varies | `Seasonal Window` | [Program Portal](https://www.isical.ac.in) |
-| `IIT / IISc / NIT Research` | **NIT Trichy & NIT Surathkal** | NIT Summer Research Internships | Mar - Apr | Certificate / Project Stipend Varies | `Seasonal Window` | [Program Portal](https://www.nitt.edu) |
+| `IIT / IISc / NIT Research` | **NIT Trichy & NIT Surathkal** | NIT Summer Research Internships | Mar - Apr | Certificate / Project Stipend Varies | `Seasonal Window` | [Program Portal](https://www.nitt.edu/home/academics/internship/) |
 | `IIT / IISc / NIT Research` | **TIFR (Tata Institute of Fundamental Research)** | VSRP (Visiting Students Research Programme) | Jan - Mar | INR 7000/month + Return Train Fare + Hostel | `Seasonal Window` | [Program Portal](https://vsrp.ncra.tifr.res.in/) |
 | `IIM & Management` | **IIM Ahmedabad** | IIMA Summer Research Assistantship & Faculty RAs | Rolling / Spring | INR 25000 - 45000/month (RA Roles) | `Rolling` | [Program Portal](https://www.iima.ac.in/faculty-research) |
-| `IIM & Management` | **IIM Bangalore** | IIMB NSRCEL Startup & Faculty Research Internships | Jan - Apr & Rolling | INR 15000 - 40000/month | `Rolling` | [Program Portal](https://www.iimb.ac.in) |
+| `IIM & Management` | **IIM Bangalore** | IIMB NSRCEL Startup & Faculty Research Internships | Jan - Apr & Rolling | INR 15000 - 40000/month | `Rolling` | [Program Portal](https://www.iimb.ac.in/job-opportunities) |
 | `IIM & Management` | **IIM Calcutta** | IIMC Financial Research & Lab Internships | Rolling / Spring | INR 20000 - 40000/month | `Rolling` | [Program Portal](https://www.iimcal.ac.in) |
-| `IIM & Management` | **IIM Kozhikode & IIM Lucknow** | IIMK / IIML Research & Summer Internships | Feb - Apr | Varies by Project Grant | `Seasonal Window` | [Program Portal](https://www.iimk.ac.in) |
+| `IIM & Management` | **IIM Kozhikode & IIM Lucknow** | IIMK / IIML Research & Summer Internships | Feb - Apr | Varies by Project Grant | `Seasonal Window` | [Program Portal](https://webapps.iimk.ac.in/jobportal/) |
 | `IIM & Management` | **IIM Indore & IIM Udaipur** | Research Assistantship & IPM Summer Programs | Rolling | INR 15000 - 30000/month | `Rolling` | [Program Portal](https://www.iimidr.ac.in) |
 | `IIM & Management` | **IIM Shillong & IIM Ranchi / Trichy** | IIM Research Associate & Management Internships | Jan - Apr | INR 15000 - 25000/month | `Seasonal Window` | [Program Portal](https://www.iimshillong.ac.in) |
 | `IIM & Management` | **XLRI & MDI Gurgaon** | Research Assistantship & Policy Lab Internships | Rolling | INR 15000 - 30000/month | `Rolling` | [Program Portal](https://xlri.ac.in) |
-| `IIM & Management` | **ISB Hyderabad** | ISB Research Fellowship & Pre-Doctoral RA | Dec - Mar | INR 40000 - 65000/month | `Open Now` | [Program Portal](https://www.isb.edu) |
+| `IIM & Management` | **ISB Hyderabad** | ISB Research Fellowship & Pre-Doctoral RA | Dec - Mar | INR 40000 - 65000/month | `Open Now` | [Program Portal](https://www.isb.edu/en/research-faculty/academic-openings.html) |
 | `Law & Public Policy` | **Supreme Court of India** | Law Clerk-cum-Research Associate & Summer Intern | Year-Round / Spring | INR 20000 - 80000/month (Clerk Role) | `Seasonal Window` | [Program Portal](https://www.sci.gov.in/centre-for-research-and-planning/) |
 | `Law & Public Policy` | **Competition Commission of India (CCI)** | CCI Internship Programme | Monthly Terms | Unpaid / Honorarium Varies | `Rolling` | [Program Portal](https://www.cci.gov.in) |
 | `Law & Public Policy` | **National Human Rights Commission (NHRC)** | NHRC Summer & Winter Internship Programme | Apr - Jun & Nov - Dec | INR 2000/month + Certificate | `Open Now` | [Program Portal](https://nhrc.nic.in) |
 | `Law & Public Policy` | **PRS Legislative Research** | LAMP Fellowship (Legislative Assistant to MP) | Feb - Mar | INR 25000/month | `Seasonal Window` | [Program Portal](https://prsindia.org/lamp) |
-| `Law & Public Policy` | **Law Commission of India** | Law Commission Internship Programme | Summer (May-Jun) & Winter | Unpaid | `Seasonal Window` | [Program Portal](https://lawcommissionofindia.nic.in) |
-| `Design & Product` | **IDC IIT Bombay** | IDC Summer Design Internship & Portfolio Track | Feb - Apr | Stipend Varies by Studio/Project | `Seasonal Window` | [Program Portal](https://www.idc.iitb.ac.in) |
-| `Design & Product` | **NID Ahmedabad & IISc CPDM** | Design Research & Product Design Internships | Feb - Apr | Varies by Faculty Lab | `Seasonal Window` | [Program Portal](https://www.nid.edu) |
+| `Law & Public Policy` | **Law Commission of India** | Law Commission Internship Programme | Summer (May-Jun) & Winter | Unpaid | `Seasonal Window` | [Program Portal](https://lawcommissionofindia.nic.in/programmes/) |
+| `Design & Product` | **IDC IIT Bombay** | IDC Summer Design Internship & Portfolio Track | Feb - Apr | Stipend Varies by Studio/Project | `Seasonal Window` | [Program Portal](https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/) |
+| `Design & Product` | **NID Ahmedabad & IISc CPDM** | Design Research & Product Design Internships | Feb - Apr | Varies by Faculty Lab | `Seasonal Window` | [Program Portal](https://industryinterface.nid.edu/) |
 | `Design & Product` | **Flipkart & Razorpay APM Programs** | Associate Product Manager (APM) Internships | Aug - Nov | INR 75000 - 100000/month | `Seasonal Window` | [Program Portal](https://www.flipkartcareers.com/#!/joblist) |
 | `Student Programs & Fellowships` | **Google** | Google Summer of Code (GSoC) | Mar - Apr | USD 1500 - 3000 (India PPP Adjusted) | `Seasonal Window` | [Program Portal](https://summerofcode.withgoogle.com) |
 | `Student Programs & Fellowships` | **Linux Foundation** | LFX Mentorship Program | 3 Cohorts/Yr (Feb/Jun/Sep) | USD 3000 (India Stipend Tier) | `Seasonal Window` | [Program Portal](https://lfx.linuxfoundation.org/tools/mentorship) |
@@ -150,10 +150,6 @@ python -m unittest discover -s tests -v
 | `Finance & Consulting` | **Tata Steel / L&T / Reliance** | Core Engineering Graduate & Summer Trainee | Jan - Apr | INR 15000 - 35000/month | `Seasonal Window` | [Program Portal](https://www.tatasteel.com/careers/) |
 | `Finance & Consulting` | **BCG / Bain / McKinsey India** | Summer Associate / Junior Consulting Intern | Aug - Nov | INR 120000 - 200000/month | `Seasonal Window` | [Program Portal](https://careers.bcg.com/students) |
 | `Finance & Consulting` | **ITC Limited** | ITC Interrobang & KITES Summer Internship | Sep - Nov | INR 40000 - 150000/month | `Seasonal Window` | [Program Portal](https://www.itcportal.com/careers) |
-| `Private Tech` | **Avery Dennison** | Internship - Customer Service (Bangalore) | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.smartrecruiters.com/AveryDennison/744000158204269) |
-| `Private Tech` | **Collinear AI** | Research Scientist Intern - Applied Scientist | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b) |
-| `Private Tech` | **Pramaana Labs** | Research Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) |
-| `Private Tech` | **Certa** | Frontend Engineer Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) |
 | `Student Programs & Fellowships` | **Mitacs (Canada)** | Mitacs Globalink Research Internship (India Eligible) | Jul - Sep | Fully Funded (Airfare + Housing + Stipend) | `Seasonal Window` | [Program Portal](https://www.mitacs.ca/our-programs/globalink-research-internship-students/) |
 | `Student Programs & Fellowships` | **DAAD (Germany)** | DAAD WISE (Working Internships in Science & Engineering) | Sep - Nov | EUR 934/month + Travel Subsidy | `Seasonal Window` | [Program Portal](https://www.daad.de/en/) |
 | `Student Programs & Fellowships` | **CERN (Switzerland)** | CERN Summer Student Programme | Oct - Jan | CHF 90/day + Travel Allowance | `Open Now` | [Program Portal](https://careers.cern/summer) |
@@ -174,9 +170,9 @@ python -m unittest discover -s tests -v
 | `IIT / IISc / NIT Research` | **IIT Ropar** | iHub-AWaDH & sAIDE Winter / Summer Research Internship | Oct - Dec & Feb - Apr | Paid Fellowship / Varies | `Open Now` | [Program Portal](https://www.ihub-awadh.in/) |
 | `IIT / IISc / NIT Research` | **IIT Mandi** | CCE Winter Technical & Research Internship | Oct - Dec | Project-Based / Certificate | `Open Now` | [Program Portal](https://cce.iitmandi.ac.in/) |
 | `IIT / IISc / NIT Research` | **IIT Guwahati** | IITG Winter & Summer Departmental Research Internship | Oct - Dec & Feb - Apr | Varies by Department / Project | `Open Now` | [Program Portal](https://oes.iitg.ac.in/inp/) |
-| `Government & PSU` | **Invest India** | Invest India Internship Programme | Year-Round | Paid / Certificate | `Rolling` | [Program Portal](https://www.investindia.gov.in/) |
+| `Government & PSU` | **Invest India** | Invest India Internship Programme | Year-Round | Paid / Certificate | `Rolling` | [Program Portal](https://www.investindia.gov.in/careers) |
 | `Government & PSU` | **IDRBT (RBI Institute)** | IDRBT Summer & Winter Internship (ISIP) | Oct - Dec & Feb - Apr | Paid / Research Project | `Open Now` | [Program Portal](https://www.idrbt.ac.in/) |
-| `Government & PSU` | **ISRO - IIRS Dehradun** | IIRS External Student Research Internship | Oct - Dec & Feb - Apr | Unpaid / Project Certificate | `Open Now` | [Program Portal](https://www.iirs.gov.in/) |
+| `Government & PSU` | **ISRO - IIRS Dehradun** | IIRS External Student Research Internship | Oct - Dec & Feb - Apr | Unpaid / Project Certificate | `Open Now` | [Program Portal](https://www.iirs.gov.in/content/external-student-internship) |
 | `Law & Public Policy` | **NIDM (Ministry of Home Affairs)** | NIDM Disaster Management Internship Programme | Year-Round | Certificate / Exposure | `Rolling` | [Program Portal](https://nidm.gov.in/) |
 | `Student Programs & Fellowships` | **SBI Foundation** | SBI Youth for India Fellowship | Feb - May | INR 16,000/month + INR 90,000 Readjustment | `Seasonal Window` | [Program Portal](https://youthforindia.org/) |
 | `IIT / IISc / NIT Research` | **IISc Bangalore (CeNSE)** | CeNSE Winter & Summer Nano-Science Internship | Oct - Dec & Feb - Mar | Varies / Project Fellowship | `Open Now` | [Program Portal](https://cense.iisc.ac.in/) |
@@ -198,6 +194,9 @@ python -m unittest discover -s tests -v
 | `Private Tech` | **Sarvam AI** | Marketing internship (brand & communication) | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/sarvam/bba82f34-1544-421e-a393-3edd8a5f4cb2) |
 | `Private Tech` | **Composio** | Product  Ops Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff) |
 | `Private Tech` | **Certa** | Frontend Engineer - Internship | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) |
+| `Private Tech` | **Avery Dennison** | Internship - Customer Service (Bangalore) | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.smartrecruiters.com/AveryDennison/744000158204269) |
+| `Private Tech` | **Collinear AI** | Research Scientist Intern - Applied Scientist | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b) |
+| `Private Tech` | **Pramaana Labs** | Research Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) |
 <!-- LIVE_TABLE:END -->
 ---
 

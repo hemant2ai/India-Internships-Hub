@@ -347,7 +347,7 @@ def update_readme(rows: list[dict[str, str]], payload: dict[str, Any], readme_pa
     ]
     for r in rows:
         link = r["Application Link"]
-        label = "Apply Direct" if r.get("Source") in ("Greenhouse", "Lever", "Ashby", "Remotive") else "Program Portal"
+        label = "Apply Direct" if r.get("Source") in ("Greenhouse", "Lever", "Ashby", "SmartRecruiters", "SimplifyJobs", "Workable", "Recruitee", "Remotive") else "Program Portal"
         apply_cell = f"[{label}]({link})" if link.startswith(("http://", "https://")) else _md_safe(link)
         tbl_lines.append(
             f"| `{_md_safe(r['Category'])}` | **{_md_safe(r['Organization'])}** | {_md_safe(r['Program/Role'])} | "
@@ -362,7 +362,7 @@ def run_update(*, sync_network: bool = True, today: date | None = None) -> dict[
     raw_rows = load_csv()
     curated = [normalize_row(r, today=ref_date) for r in raw_rows if r.get("Source", "Curated") == "Curated" or r.get("Category") != "Private Tech"]
     # Keep all non-ATS curated entries plus any user-submitted entries
-    live_sources = {"Greenhouse", "Lever", "Ashby", "Remotive"}
+    live_sources = {"Greenhouse", "Lever", "Ashby", "SmartRecruiters", "SimplifyJobs", "Workable", "Recruitee", "Remotive"}
     preserved = [normalize_row(r, today=ref_date) for r in raw_rows if r.get("Source") not in live_sources]
     previous_live = [normalize_row(r, today=ref_date) for r in raw_rows if r.get("Source") in live_sources]
 
@@ -375,12 +375,17 @@ def run_update(*, sync_network: bool = True, today: date | None = None) -> dict[
         live_rows = previous_live
 
     seen: set[tuple[str, str]] = set()
+    seen_urls: set[str] = set()
     merged: list[dict[str, str]] = []
     for item in [*preserved, *live_rows]:
         key = (item["Organization"].lower(), item["Program/Role"].lower())
-        if key in seen:
+        norm_url = item["Application Link"].strip().rstrip("/").lower()
+        is_ats = item.get("Source") in live_sources
+        if key in seen or (is_ats and norm_url and norm_url in seen_urls):
             continue
         seen.add(key)
+        if norm_url:
+            seen_urls.add(norm_url)
         merged.append(item)
 
     write_csv(merged)
