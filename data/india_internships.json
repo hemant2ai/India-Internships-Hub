@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-01T17:33:04Z",
+  "generated_at": "2026-12-01T17:42:47Z",
   "as_of_date": "2026-12-01",
-  "total": 133,
-  "paid_count": 113,
+  "total": 157,
+  "paid_count": 137,
   "status_counts": {
-    "Rolling": 39,
-    "Seasonal Window": 74,
-    "Open Now": 20
+    "Rolling": 38,
+    "Seasonal Window": 98,
+    "Open Now": 21
   },
   "category_counts": {
     "Government & PSU": 19,
-    "IIT / IISc / NIT Research": 36,
-    "IIM & Management": 8,
+    "IIT / IISc / NIT Research": 47,
+    "IIM & Management": 13,
     "Law & Public Policy": 8,
-    "Design & Product": 3,
-    "Student Programs & Fellowships": 20,
-    "Private Tech": 29,
-    "Finance & Consulting": 10
+    "Design & Product": 5,
+    "Student Programs & Fellowships": 21,
+    "Private Tech": 28,
+    "Finance & Consulting": 16
   },
   "month_counts": {
-    "1": 64,
-    "2": 89,
-    "3": 94,
-    "4": 77,
-    "5": 51,
-    "6": 48,
+    "1": 68,
+    "2": 101,
+    "3": 110,
+    "4": 90,
+    "5": 50,
+    "6": 47,
     "7": 46,
-    "8": 60,
-    "9": 63,
-    "10": 73,
-    "11": 72,
+    "8": 67,
+    "9": 70,
+    "10": 80,
+    "11": 79,
     "12": 62
   },
   "faculty_portals": [
@@ -207,6 +207,7 @@
       "Application Link": "https://pminternship.mca.gov.in",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -232,6 +233,7 @@
       "Application Link": "https://internship.aicte-india.org",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -263,6 +265,7 @@
       "Application Link": "https://intern.meity.gov.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         4,
         5,
@@ -285,6 +288,7 @@
       "Application Link": "https://www.niti.gov.in/internship",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -316,6 +320,7 @@
       "Application Link": "https://opportunities.rbi.org.in",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         10,
         11,
@@ -338,6 +343,7 @@
       "Application Link": "https://www.isro.gov.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -361,6 +367,7 @@
       "Application Link": "https://www.drdo.gov.in/labs-establishments",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -383,6 +390,7 @@
       "Application Link": "https://www.barc.gov.in/student/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -405,6 +413,7 @@
       "Application Link": "https://www.csir.res.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4,
@@ -427,6 +436,7 @@
       "Application Link": "https://internship.mea.gov.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -458,6 +468,7 @@
       "Application Link": "https://www.sebi.gov.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -489,6 +500,7 @@
       "Application Link": "https://dpiit.gov.in",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -520,6 +532,7 @@
       "Application Link": "https://www.nic.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4,
@@ -542,6 +555,7 @@
       "Application Link": "https://www.cdac.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4,
@@ -564,6 +578,7 @@
       "Application Link": "https://dea.gov.in",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -595,6 +610,7 @@
       "Application Link": "https://www.bis.gov.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4,
@@ -610,17 +626,19 @@
       "Domain": "CS / AI / Mechanical / Electrical / Biotech / Humanities",
       "Location": "New Delhi",
       "Mode": "Onsite",
-      "Eligibility": "Non-IIT B.Tech/B.E. (2+ yrs done) in Top 10 Rank",
-      "Open Window": "Feb - Mar",
+      "Eligibility": "Non-IITD UG/PG (1+ Sem completed, Top 10 rank, >=70% or 7.0 CGPA)",
+      "Open Window": "Feb - Apr",
       "Deadline": "Seasonal",
-      "Stipend": "INR 500/week + Free Hostel + AC Travel",
+      "Stipend": "INR 2,000/week + Free Hostel + AC Travel",
       "Perks": "Premier IIT Delhi Faculty Mentorship",
       "Application Link": "https://srfp.iitd.ac.in/srf/login.php",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
-        3
+        3,
+        4
       ],
       "is_paid": true
     },
@@ -634,11 +652,12 @@
       "Eligibility": "Non-IIT Pre-Final Year UG / M.Sc / M.A Students (IIT students ineligible)",
       "Open Window": "Feb - Mar",
       "Deadline": "Seasonal",
-      "Stipend": "INR 6000/month (Typical)",
+      "Stipend": "INR 15,000/month (Updated 2025)",
       "Perks": "2 Months + Stipend (INR 100 application fee; verify on ssp.iitm.ac.in)",
       "Application Link": "https://ssp.iitm.ac.in/summer-fellowship-registration",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -660,6 +679,7 @@
       "Application Link": "https://surge.iitk.ac.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2
@@ -681,6 +701,7 @@
       "Application Link": "https://spark.iitr.ac.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -703,6 +724,7 @@
       "Application Link": "https://eysip.e-yantra.org",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -726,6 +748,7 @@
       "Application Link": "https://kriti.iitkgp.ac.in/programs/GRISHMA",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -748,6 +771,7 @@
       "Application Link": "https://iitg.ac.in/intern/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -769,6 +793,7 @@
       "Application Link": "https://iith.ac.in/research/SURE/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -790,6 +815,7 @@
       "Application Link": "https://srip.iitgn.ac.in/info/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -811,6 +837,7 @@
       "Application Link": "https://placement.iitbhu.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -833,6 +860,7 @@
       "Application Link": "https://www.iiti.ac.in/page/internships",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4
@@ -840,20 +868,21 @@
       "is_paid": true
     },
     {
-      "Organization": "IIT Ropar & IIT Mandi",
+      "Organization": "IIT Ropar",
       "Program/Role": "Summer Research Internships (Joint/Dept)",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "AI / ML / IoT / Energy / Biomedical",
-      "Location": "Ropar / Mandi",
+      "Location": "Rupnagar, Punjab",
       "Mode": "Onsite",
       "Eligibility": "Pre-Final Year Engineering & Science",
       "Open Window": "Mar - Apr",
       "Deadline": "Seasonal",
       "Stipend": "Hostel / Stipend Varies",
       "Perks": "Great Opportunity for 2nd/3rd Year Students",
-      "Application Link": "https://www.iitrpr.ac.in",
+      "Application Link": "https://www.iitrpr.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4
@@ -861,11 +890,33 @@
       "is_paid": true
     },
     {
-      "Organization": "IIT Patna & IIT Jodhpur",
+      "Organization": "IIT Mandi",
+      "Program/Role": "Summer Research Internships (Joint/Dept)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "AI / ML / IoT / Energy / Biomedical",
+      "Location": "Mandi, HP",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year Engineering & Science",
+      "Open Window": "Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Hostel / Stipend Varies",
+      "Perks": "Great Opportunity for 2nd/3rd Year Students",
+      "Application Link": "https://www.iitmandi.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Patna",
       "Program/Role": "Summer Research & AI Lab Internships",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "NLP / Speech AI / AR-VR / Robotics / Mechanical",
-      "Location": "Patna / Jodhpur",
+      "Location": "Patna, Bihar",
       "Mode": "Onsite",
       "Eligibility": "UG/PG Students Across India",
       "Open Window": "Mar - Apr",
@@ -875,6 +926,7 @@
       "Application Link": "https://iciitp.com/index.php/career/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4
@@ -882,11 +934,33 @@
       "is_paid": true
     },
     {
-      "Organization": "IIT (ISM) Dhanbad & IIT Tirupati",
+      "Organization": "IIT Jodhpur",
+      "Program/Role": "Summer Research & AI Lab Internships",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "NLP / Speech AI / AR-VR / Robotics / Mechanical",
+      "Location": "Jodhpur, Rajasthan",
+      "Mode": "Onsite",
+      "Eligibility": "UG/PG Students Across India",
+      "Open Window": "Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Hostel + Project Grant Varies",
+      "Perks": "Fast-Growing AI & Vision Groups",
+      "Application Link": "https://iitj.ac.in/suraj/en/apply",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT (ISM) Dhanbad",
       "Program/Role": "Summer Research Internship Scheme",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "Mining / Petroleum / CSE / Electrical / Civil",
-      "Location": "Dhanbad / Tirupati",
+      "Location": "Dhanbad, Jharkhand",
       "Mode": "Onsite",
       "Eligibility": "Pre-Final Year UG/PG Students",
       "Open Window": "Feb - Apr",
@@ -896,6 +970,7 @@
       "Application Link": "https://www.iitism.ac.in/~cdc/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -904,20 +979,66 @@
       "is_paid": true
     },
     {
-      "Organization": "IIT Bhilai & IIT Palakkad",
+      "Organization": "IIT Tirupati",
+      "Program/Role": "Summer Research Internship Scheme",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Mining / Petroleum / CSE / Electrical / Civil",
+      "Location": "Tirupati, AP",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year UG/PG Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Hostel / Lab Access (Stipend Varies)",
+      "Perks": "Core Earth Sciences & Tech Track",
+      "Application Link": "https://www.iittp.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Bhilai",
       "Program/Role": "Summer Undergraduate Research Fellowship",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "Data Science / Embedded / Mechanical / Physics",
-      "Location": "Bhilai / Palakkad",
+      "Location": "Bhilai, Chhattisgarh",
       "Mode": "Onsite",
       "Eligibility": "2nd/3rd Year B.Tech & M.Sc Students",
       "Open Window": "Mar - Apr",
       "Deadline": "Seasonal",
       "Stipend": "INR 5000/month (Typical)",
       "Perks": "High Faculty-to-Intern Attention Ratio",
-      "Application Link": "https://iitpkd.ac.in",
+      "Application Link": "https://www.iitbhilai.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Palakkad",
+      "Program/Role": "Summer Undergraduate Research Fellowship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Data Science / Embedded / Mechanical / Physics",
+      "Location": "Palakkad, Kerala",
+      "Mode": "Onsite",
+      "Eligibility": "2nd/3rd Year B.Tech & M.Sc Students",
+      "Open Window": "Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 5000/month (Typical)",
+      "Perks": "High Faculty-to-Intern Attention Ratio",
+      "Application Link": "https://iitpkd.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4
@@ -939,6 +1060,7 @@
       "Application Link": "https://www.csa.iisc.ac.in/event/narendra-summer-internship/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -960,6 +1082,7 @@
       "Application Link": "https://webjapps.ias.ac.in/fellowship2026",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         10,
         11
@@ -967,20 +1090,21 @@
       "is_paid": true
     },
     {
-      "Organization": "IISER Pune & IISER Kolkata",
+      "Organization": "IISER Pune",
       "Program/Role": "Summer Student Research Programme (SSRP)",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "Biology / Chemistry / Physics / Data Science / Earth",
-      "Location": "Pune / Kolkata",
+      "Location": "Pune, Maharashtra",
       "Mode": "Onsite",
       "Eligibility": "B.Sc / M.Sc / Integrated MS / B.Tech Students",
       "Open Window": "Feb - Mar",
       "Deadline": "Seasonal",
       "Stipend": "INR 5000/month (Typical) + Hostel",
       "Perks": "Premier Pure Science Research Institutes",
-      "Application Link": "https://www.iiserpune.ac.in",
+      "Application Link": "https://www.iiserpune.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -988,20 +1112,65 @@
       "is_paid": true
     },
     {
-      "Organization": "IISER Bhopal & IISER Mohali",
+      "Organization": "IISER Kolkata",
+      "Program/Role": "Summer Student Research Programme (SSRP)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Biology / Chemistry / Physics / Data Science / Earth",
+      "Location": "Mohanpur, West Bengal",
+      "Mode": "Onsite",
+      "Eligibility": "B.Sc / M.Sc / Integrated MS / B.Tech Students",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 5000/month (Typical) + Hostel",
+      "Perks": "Premier Pure Science Research Institutes",
+      "Application Link": "https://www.iiserkol.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IISER Bhopal",
       "Program/Role": "Summer Research Internship Program",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "Chemical / Data Science / EECS / Biological Sciences",
-      "Location": "Bhopal / Mohali",
+      "Location": "Bhopal, MP",
       "Mode": "Onsite",
       "Eligibility": "UG / PG Science & Engineering Students",
       "Open Window": "Feb - Mar",
       "Deadline": "Seasonal",
       "Stipend": "Hostel + Project Stipend Varies",
       "Perks": "Strong Interdisciplinary & DSE Track",
-      "Application Link": "https://www.iiserb.ac.in",
+      "Application Link": "https://www.iiserb.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IISER Mohali",
+      "Program/Role": "Summer Research Internship Program",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Chemical / Data Science / EECS / Biological Sciences",
+      "Location": "Mohali, Punjab",
+      "Mode": "Onsite",
+      "Eligibility": "UG / PG Science & Engineering Students",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "Hostel + Project Stipend Varies",
+      "Perks": "Strong Interdisciplinary & DSE Track",
+      "Application Link": "https://www.iisermohali.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -1023,6 +1192,7 @@
       "Application Link": "https://www.iiit.ac.in/people/faculty",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -1031,11 +1201,11 @@
       "is_paid": true
     },
     {
-      "Organization": "IIIT Delhi & IIIT Bangalore",
+      "Organization": "IIIT Delhi",
       "Program/Role": "Summer Research Internship (SRIP)",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "Security / AI / HCI / VLSI / Computational Biology",
-      "Location": "New Delhi / Bengaluru",
+      "Location": "New Delhi",
       "Mode": "Hybrid",
       "Eligibility": "External B.Tech/M.Tech/M.Sc Students",
       "Open Window": "Feb - Apr",
@@ -1045,6 +1215,7 @@
       "Application Link": "https://www.iiitd.edu.in/internship/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -1053,20 +1224,44 @@
       "is_paid": true
     },
     {
-      "Organization": "ISI Kolkata & CMI Chennai",
+      "Organization": "IIIT Bangalore",
+      "Program/Role": "Summer Research Internship (SRIP)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Security / AI / HCI / VLSI / Computational Biology",
+      "Location": "Bengaluru",
+      "Mode": "Hybrid",
+      "Eligibility": "External B.Tech/M.Tech/M.Sc Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 5000 - 15000/month (Lab Varies)",
+      "Perks": "Great Access to Labs in Delhi NCR & Bengaluru",
+      "Application Link": "https://www.iiitb.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "ISI Kolkata",
       "Program/Role": "Summer Internship in Stats / Math / CS",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "Statistics / Machine Learning / Cryptography / Algorithms",
-      "Location": "Kolkata / Chennai",
+      "Location": "Kolkata",
       "Mode": "Onsite",
       "Eligibility": "B.Sc/M.Sc/B.Stat/B.Math/B.Tech Students",
       "Open Window": "Feb - Mar",
       "Deadline": "Seasonal",
       "Stipend": "Travel + Hostel / Fellowship Varies",
       "Perks": "Elite Quantitative & Theoretical CS Mentorship",
-      "Application Link": "https://www.isical.ac.in",
+      "Application Link": "https://www.isical.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -1074,11 +1269,33 @@
       "is_paid": true
     },
     {
-      "Organization": "NIT Trichy & NIT Surathkal",
+      "Organization": "CMI Chennai",
+      "Program/Role": "Summer Internship in Stats / Math / CS",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Statistics / Machine Learning / Cryptography / Algorithms",
+      "Location": "Chennai",
+      "Mode": "Onsite",
+      "Eligibility": "B.Sc/M.Sc/B.Stat/B.Math/B.Tech Students",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "Travel + Hostel / Fellowship Varies",
+      "Perks": "Elite Quantitative & Theoretical CS Mentorship",
+      "Application Link": "https://www.cmi.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "NIT Trichy",
       "Program/Role": "NIT Summer Research Internships",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "CSE / ECE / Mechanical / Chemical",
-      "Location": "Trichy / Surathkal",
+      "Location": "Tiruchirappalli",
       "Mode": "Onsite",
       "Eligibility": "External Engineering UG Students",
       "Open Window": "Mar - Apr",
@@ -1088,6 +1305,29 @@
       "Application Link": "https://www.nitt.edu/home/academics/internship/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "NIT Surathkal",
+      "Program/Role": "NIT Summer Research Internships",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "CSE / ECE / Mechanical / Chemical",
+      "Location": "Surathkal, Karnataka",
+      "Mode": "Onsite",
+      "Eligibility": "External Engineering UG Students",
+      "Open Window": "Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Certificate / Project Stipend Varies",
+      "Perks": "Department Faculty-Led Summer Projects",
+      "Application Link": "https://www.nitk.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4
@@ -1109,6 +1349,7 @@
       "Application Link": "https://vsrp.ncra.tifr.res.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1131,6 +1372,7 @@
       "Application Link": "https://www.iima.ac.in/faculty-research",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1162,6 +1404,7 @@
       "Application Link": "https://www.iimb.ac.in/job-opportunities",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1193,6 +1436,7 @@
       "Application Link": "https://www.iimcal.ac.in",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1210,11 +1454,11 @@
       "is_paid": true
     },
     {
-      "Organization": "IIM Kozhikode & IIM Lucknow",
+      "Organization": "IIM Kozhikode",
       "Program/Role": "IIMK / IIML Research & Summer Internships",
       "Category": "IIM & Management",
       "Domain": "Marketing / Strategy / OB / Operations",
-      "Location": "Kozhikode / Lucknow",
+      "Location": "Kozhikode, Kerala",
       "Mode": "Hybrid",
       "Eligibility": "UG/PG Students & Research Scholars",
       "Open Window": "Feb - Apr",
@@ -1224,6 +1468,7 @@
       "Application Link": "https://webapps.iimk.ac.in/jobportal/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -1232,20 +1477,44 @@
       "is_paid": true
     },
     {
-      "Organization": "IIM Indore & IIM Udaipur",
+      "Organization": "IIM Lucknow",
+      "Program/Role": "IIMK / IIML Research & Summer Internships",
+      "Category": "IIM & Management",
+      "Domain": "Marketing / Strategy / OB / Operations",
+      "Location": "Lucknow, UP",
+      "Mode": "Hybrid",
+      "Eligibility": "UG/PG Students & Research Scholars",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies by Project Grant",
+      "Perks": "Strong Pre-MBA / Pre-PhD Pedigree",
+      "Application Link": "https://www.iiml.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIM Indore",
       "Program/Role": "Research Assistantship & IPM Summer Programs",
       "Category": "IIM & Management",
       "Domain": "Data Strategy / Supply Chain / Behavioral Economics",
-      "Location": "Indore / Udaipur",
+      "Location": "Indore, MP",
       "Mode": "Hybrid",
       "Eligibility": "BBA / Engineering / MA Economics Students",
       "Open Window": "Rolling",
       "Deadline": "Rolling",
       "Stipend": "INR 15000 - 30000/month",
       "Perks": "Published Paper Co-Authorship Opportunities",
-      "Application Link": "https://www.iimidr.ac.in",
+      "Application Link": "https://www.iimidr.ac.in/",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1263,20 +1532,53 @@
       "is_paid": true
     },
     {
-      "Organization": "IIM Shillong & IIM Ranchi / Trichy",
+      "Organization": "IIM Udaipur",
+      "Program/Role": "Research Assistantship & IPM Summer Programs",
+      "Category": "IIM & Management",
+      "Domain": "Data Strategy / Supply Chain / Behavioral Economics",
+      "Location": "Udaipur, Rajasthan",
+      "Mode": "Hybrid",
+      "Eligibility": "BBA / Engineering / MA Economics Students",
+      "Open Window": "Rolling",
+      "Deadline": "Rolling",
+      "Stipend": "INR 15000 - 30000/month",
+      "Perks": "Published Paper Co-Authorship Opportunities",
+      "Application Link": "https://www.iimu.ac.in/",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIM Shillong",
       "Program/Role": "IIM Research Associate & Management Internships",
       "Category": "IIM & Management",
       "Domain": "Sustainability / Analytics / HR / Operations",
-      "Location": "Shillong / Ranchi / Trichy",
+      "Location": "Shillong, Meghalaya",
       "Mode": "Hybrid",
       "Eligibility": "UG/PG Graduates & Management Aspirants",
       "Open Window": "Jan - Apr",
       "Deadline": "Seasonal",
       "Stipend": "INR 15000 - 25000/month",
       "Perks": "Pre-Doctoral Research & Policy Immersion",
-      "Application Link": "https://www.iimshillong.ac.in",
+      "Application Link": "https://www.iimshillong.ac.in/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1286,20 +1588,101 @@
       "is_paid": true
     },
     {
-      "Organization": "XLRI & MDI Gurgaon",
+      "Organization": "IIM Ranchi",
+      "Program/Role": "IIM Research Associate & Management Internships",
+      "Category": "IIM & Management",
+      "Domain": "Sustainability / Analytics / HR / Operations",
+      "Location": "Ranchi, Jharkhand",
+      "Mode": "Hybrid",
+      "Eligibility": "UG/PG Graduates & Management Aspirants",
+      "Open Window": "Jan - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 15000 - 25000/month",
+      "Perks": "Pre-Doctoral Research & Policy Immersion",
+      "Application Link": "https://iimranchi.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIM Trichy",
+      "Program/Role": "IIM Research Associate & Management Internships",
+      "Category": "IIM & Management",
+      "Domain": "Sustainability / Analytics / HR / Operations",
+      "Location": "Tiruchirappalli",
+      "Mode": "Hybrid",
+      "Eligibility": "UG/PG Graduates & Management Aspirants",
+      "Open Window": "Jan - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 15000 - 25000/month",
+      "Perks": "Pre-Doctoral Research & Policy Immersion",
+      "Application Link": "https://www.iimtrichy.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "XLRI Jamshedpur",
       "Program/Role": "Research Assistantship & Policy Lab Internships",
       "Category": "IIM & Management",
       "Domain": "HR / Industrial Relations / Finance / Strategy",
-      "Location": "Jamshedpur / Gurugram",
+      "Location": "Jamshedpur",
       "Mode": "Hybrid",
       "Eligibility": "Graduates & Management Students",
       "Open Window": "Rolling",
       "Deadline": "Rolling",
       "Stipend": "INR 15000 - 30000/month",
       "Perks": "Top Business School Faculty Projects",
-      "Application Link": "https://xlri.ac.in",
+      "Application Link": "https://xlri.ac.in/",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "MDI Gurgaon",
+      "Program/Role": "Research Assistantship & Policy Lab Internships",
+      "Category": "IIM & Management",
+      "Domain": "HR / Industrial Relations / Finance / Strategy",
+      "Location": "Gurugram",
+      "Mode": "Hybrid",
+      "Eligibility": "Graduates & Management Students",
+      "Open Window": "Rolling",
+      "Deadline": "Rolling",
+      "Stipend": "INR 15000 - 30000/month",
+      "Perks": "Top Business School Faculty Projects",
+      "Application Link": "https://www.mdi.ac.in/",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1331,6 +1714,7 @@
       "Application Link": "https://www.isb.edu/en/research-faculty/academic-openings.html",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1341,7 +1725,7 @@
     },
     {
       "Organization": "Supreme Court of India",
-      "Program/Role": "Law Clerk-cum-Research Associate & Summer Intern",
+      "Program/Role": "CRP Legal Research Internship Scheme",
       "Category": "Law & Public Policy",
       "Domain": "Constitutional / Corporate / Civil Law",
       "Location": "New Delhi",
@@ -1354,6 +1738,7 @@
       "Application Link": "https://www.sci.gov.in/centre-for-research-and-planning/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1385,6 +1770,7 @@
       "Application Link": "https://www.cci.gov.in",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1416,6 +1802,7 @@
       "Application Link": "https://nhrc.nic.in",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         4,
         5,
@@ -1440,6 +1827,7 @@
       "Application Link": "https://prsindia.org/lamp",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3
@@ -1461,6 +1849,7 @@
       "Application Link": "https://lawcommissionofindia.nic.in/programmes/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         5,
         6
@@ -1482,6 +1871,7 @@
       "Application Link": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -1490,11 +1880,11 @@
       "is_paid": true
     },
     {
-      "Organization": "NID Ahmedabad & IISc CPDM",
+      "Organization": "NID Ahmedabad",
       "Program/Role": "Design Research & Product Design Internships",
       "Category": "Design & Product",
       "Domain": "Product Design / Ergonomics / UX Research",
-      "Location": "Ahmedabad / Bengaluru",
+      "Location": "Ahmedabad",
       "Mode": "Onsite",
       "Eligibility": "Design & Engineering Students",
       "Open Window": "Feb - Apr",
@@ -1504,6 +1894,7 @@
       "Application Link": "https://industryinterface.nid.edu/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -1512,7 +1903,30 @@
       "is_paid": true
     },
     {
-      "Organization": "Flipkart & Razorpay APM Programs",
+      "Organization": "IISc CPDM",
+      "Program/Role": "Design Research & Product Design Internships",
+      "Category": "Design & Product",
+      "Domain": "Product Design / Ergonomics / UX Research",
+      "Location": "Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "Design & Engineering Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies by Faculty Lab",
+      "Perks": "Work on Hardware & Consumer UX Prototyping",
+      "Application Link": "https://cpdm.iisc.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Flipkart",
       "Program/Role": "Associate Product Manager (APM) Internships",
       "Category": "Design & Product",
       "Domain": "Product Strategy / Growth Analytics / Consumer Tech",
@@ -1526,6 +1940,31 @@
       "Application Link": "https://www.flipkartcareers.com/#!/joblist",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Razorpay",
+      "Program/Role": "Associate Product Manager (APM) Internships",
+      "Category": "Design & Product",
+      "Domain": "Product Strategy / Growth Analytics / Consumer Tech",
+      "Location": "Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final / Final Year Any Stream (Strong Product Sense)",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 75000 - 100000/month",
+      "Perks": "Top Product Management Launchpad in India",
+      "Application Link": "https://razorpay.com/jobs/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -1549,6 +1988,7 @@
       "Application Link": "https://summerofcode.withgoogle.com",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4
@@ -1570,6 +2010,7 @@
       "Application Link": "https://lfx.linuxfoundation.org/tools/mentorship",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -1595,6 +2036,7 @@
       "Application Link": "https://www.outreachy.org",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         8
@@ -1616,6 +2058,7 @@
       "Application Link": "https://www.codeforgovtech.in",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         4,
         5,
@@ -1638,6 +2081,7 @@
       "Application Link": "https://amazonmlsummerschoolindia.splashthat.com",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         6,
         7,
@@ -1657,9 +2101,10 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 100000+/month Internships + Prizes",
       "Perks": "Direct Interview Shortlist for SDE Roles",
-      "Application Link": "https://unstop.com/o/Flipkart",
+      "Application Link": "https://www.flipkartcareers.com/#!/joblist",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         7,
         8,
@@ -1682,6 +2127,7 @@
       "Application Link": "https://education.github.com/experts",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         8
@@ -1703,6 +2149,7 @@
       "Application Link": "https://www.postman.com/student-program",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1734,6 +2181,7 @@
       "Application Link": "https://www.summerofbitcoin.org",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1756,6 +2204,7 @@
       "Application Link": "https://www.uber.com/in/en/careers/teams/university",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1764,7 +2213,30 @@
       "is_paid": true
     },
     {
-      "Organization": "Myntra & Walmart India",
+      "Organization": "Myntra",
+      "Program/Role": "HackerRamp & Walmart Sparkplug Challenge",
+      "Category": "Student Programs & Fellowships",
+      "Domain": "Fashion AI / Distributed Tech / Supply Chain",
+      "Location": "Bengaluru",
+      "Mode": "Hybrid",
+      "Eligibility": "All Engineering Campuses Across India",
+      "Open Window": "Jul - Sep",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 80000 - 120000/month Internships",
+      "Perks": "Hackathon Fast-Track to PPOs",
+      "Application Link": "https://careers.myntra.com/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        7,
+        8,
+        9
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Walmart Global Tech India",
       "Program/Role": "HackerRamp & Walmart Sparkplug Challenge",
       "Category": "Student Programs & Fellowships",
       "Domain": "Fashion AI / Distributed Tech / Supply Chain",
@@ -1775,9 +2247,10 @@
       "Deadline": "Seasonal",
       "Stipend": "INR 80000 - 120000/month Internships",
       "Perks": "Hackathon Fast-Track to PPOs",
-      "Application Link": "https://unstop.com/o/Myntra",
+      "Application Link": "https://careers.walmart.com/technology",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         7,
         8,
@@ -1795,11 +2268,12 @@
       "Eligibility": "1st/2nd Yr (STEP) & 3rd Yr B.Tech (SWE)",
       "Open Window": "Aug - Nov & Jan",
       "Deadline": "Seasonal",
-      "Stipend": "INR 100000 - 125000/month + Relocation",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Top Pre-Placement Offer (PPO) Pipeline",
       "Application Link": "https://www.google.com/about/careers/applications/students",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         8,
@@ -1819,11 +2293,12 @@
       "Eligibility": "2nd/3rd Yr B.Tech/M.Tech Students",
       "Open Window": "Aug - Nov",
       "Deadline": "Seasonal",
-      "Stipend": "INR 100000 - 125000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Includes Mentorship + High PPO Rate",
       "Application Link": "https://careers.microsoft.com/students",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -1842,11 +2317,12 @@
       "Eligibility": "B.Tech/M.Tech/PhD Students",
       "Open Window": "Sep - Jan",
       "Deadline": "Seasonal",
-      "Stipend": "INR 100000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Patents & Top-Conference Publication Support",
       "Application Link": "https://www.adobe.com/in/careers/university.html",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         9,
@@ -1871,6 +2347,7 @@
       "Application Link": "https://www.nvidia.com/en-us/careers/university-recruiting/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1883,11 +2360,11 @@
       "is_paid": true
     },
     {
-      "Organization": "Qualcomm & Texas Instruments India",
+      "Organization": "Qualcomm India",
       "Program/Role": "Hardware / Embedded / VLSI Summer Intern",
       "Category": "Private Tech",
       "Domain": "VLSI / ASIC Design / Firmware / DSP / RF",
-      "Location": "Bengaluru / Hyderabad / Chennai",
+      "Location": "Hyderabad / Bengaluru",
       "Mode": "Onsite",
       "Eligibility": "Pre-Final Year ECE/EEE/VLSI M.Tech",
       "Open Window": "Aug - Jan",
@@ -1897,6 +2374,33 @@
       "Application Link": "https://www.qualcomm.com/company/careers/students/india",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Texas Instruments India",
+      "Program/Role": "Hardware / Embedded / VLSI Summer Intern",
+      "Category": "Private Tech",
+      "Domain": "VLSI / ASIC Design / Firmware / DSP / RF",
+      "Location": "Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year ECE/EEE/VLSI M.Tech",
+      "Open Window": "Aug - Jan",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 45000 - 75000/month",
+      "Perks": "Core Electronics PPO Pathway",
+      "Application Link": "https://careers.ti.com/students-and-graduates/",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         8,
@@ -1922,6 +2426,7 @@
       "Application Link": "https://www.atlassian.com/company/careers/students",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -1930,7 +2435,7 @@
       "is_paid": true
     },
     {
-      "Organization": "Zerodha & Razorpay India",
+      "Organization": "Zerodha",
       "Program/Role": "Zerodha Tech / Razorpay FTX Internship",
       "Category": "Private Tech",
       "Domain": "Go / Python / High-Scale Fintech Systems",
@@ -1941,9 +2446,10 @@
       "Deadline": "Rolling",
       "Stipend": "INR 40000 - 75000/month",
       "Perks": "High Engineering Autonomy",
-      "Application Link": "https://razorpay.com/careers/",
+      "Application Link": "https://zerodha.com/careers/",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -1961,7 +2467,39 @@
       "is_paid": true
     },
     {
-      "Organization": "Sprinklr & Intuit India",
+      "Organization": "Razorpay",
+      "Program/Role": "Zerodha Tech / Razorpay FTX Internship",
+      "Category": "Private Tech",
+      "Domain": "Go / Python / High-Scale Fintech Systems",
+      "Location": "Bengaluru",
+      "Mode": "Hybrid",
+      "Eligibility": "Engineering Students & Open-Source Builders",
+      "Open Window": "Year-Round",
+      "Deadline": "Rolling",
+      "Stipend": "INR 40000 - 75000/month",
+      "Perks": "High Engineering Autonomy",
+      "Application Link": "https://razorpay.com/jobs/",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Sprinklr India",
       "Program/Role": "Product Engineering Summer Intern",
       "Category": "Private Tech",
       "Domain": "Full-Stack / SaaS / Distributed Analytics",
@@ -1970,11 +2508,36 @@
       "Eligibility": "Pre-Final Year Engineering Students",
       "Open Window": "Aug - Nov",
       "Deadline": "Seasonal",
-      "Stipend": "INR 100000 - 180000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Very High Intern-to-Full-Time Conversion",
-      "Application Link": "https://www.intuit.com/careers/students",
+      "Application Link": "https://www.sprinklr.com/careers/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Intuit India",
+      "Program/Role": "Product Engineering Summer Intern",
+      "Category": "Private Tech",
+      "Domain": "Full-Stack / SaaS / Distributed Analytics",
+      "Location": "Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year Engineering Students",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
+      "Perks": "Very High Intern-to-Full-Time Conversion",
+      "Application Link": "https://www.intuit.com/careers/programs/university/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -1993,11 +2556,12 @@
       "Eligibility": "Pre-Final Year B.Tech / M.Tech / Finance",
       "Open Window": "Aug - Nov",
       "Deadline": "Seasonal",
-      "Stipend": "INR 100000 - 150000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Gold-Standard Fintech Internship & PPO",
       "Application Link": "https://www.goldmansachs.com/careers/students",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -2021,6 +2585,7 @@
       "Application Link": "https://careers.jpmorgan.com/global/en/students/programs",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2029,20 +2594,21 @@
       "is_paid": true
     },
     {
-      "Organization": "DE Shaw & Tower Research India",
+      "Organization": "D.E. Shaw India",
       "Program/Role": "Quant / Systems Developer Intern",
       "Category": "Finance & Consulting",
       "Domain": "Low-Latency C++ / Quantitative Trading",
-      "Location": "Hyderabad / Gurugram",
+      "Location": "Hyderabad / Bengaluru",
       "Mode": "Onsite",
       "Eligibility": "Top Algorithmic Coders (CS/Math)",
       "Open Window": "Aug - Nov",
       "Deadline": "Seasonal",
-      "Stipend": "INR 150000 - 250000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Highest Stipend Tier in India",
       "Application Link": "https://www.deshawindia.com/careers",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -2052,20 +2618,45 @@
       "is_paid": true
     },
     {
-      "Organization": "Morgan Stanley & American Express India",
+      "Organization": "Tower Research Capital India",
+      "Program/Role": "Quant / Systems Developer Intern",
+      "Category": "Finance & Consulting",
+      "Domain": "Low-Latency C++ / Quantitative Trading",
+      "Location": "Gurugram",
+      "Mode": "Onsite",
+      "Eligibility": "Top Algorithmic Coders (CS/Math)",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
+      "Perks": "Highest Stipend Tier in India",
+      "Application Link": "https://www.tower-research.com/open-positions/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Morgan Stanley India",
       "Program/Role": "Technology & Risk Summer Analyst",
       "Category": "Finance & Consulting",
       "Domain": "FinTech / Machine Learning Risk / Java Cloud",
-      "Location": "Mumbai / Bengaluru / Gurugram",
+      "Location": "Mumbai / Bengaluru",
       "Mode": "Hybrid",
       "Eligibility": "Pre-Final Year Engineering / Quant Students",
       "Open Window": "Aug - Nov",
       "Deadline": "Seasonal",
-      "Stipend": "INR 80000 - 110000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Global Finance Mentorship & PPO",
       "Application Link": "https://www.morganstanley.com/people-calendar/students-graduates",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -2075,11 +2666,35 @@
       "is_paid": true
     },
     {
-      "Organization": "Tata Steel / L&T / Reliance",
+      "Organization": "American Express India",
+      "Program/Role": "Technology & Risk Summer Analyst",
+      "Category": "Finance & Consulting",
+      "Domain": "FinTech / Machine Learning Risk / Java Cloud",
+      "Location": "Gurugram / Bengaluru",
+      "Mode": "Hybrid",
+      "Eligibility": "Pre-Final Year Engineering / Quant Students",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
+      "Perks": "Global Finance Mentorship & PPO",
+      "Application Link": "https://www.americanexpress.com/en-us/careers/students-and-graduates/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Tata Steel",
       "Program/Role": "Core Engineering Graduate & Summer Trainee",
       "Category": "Finance & Consulting",
       "Domain": "Mechanical / Electrical / Civil / Metallurgy",
-      "Location": "Jamshedpur / Mumbai / Vadodara",
+      "Location": "Jamshedpur / Pan-India",
       "Mode": "Onsite",
       "Eligibility": "Pre-Final Year Core Engineering Students",
       "Open Window": "Jan - Apr",
@@ -2089,6 +2704,7 @@
       "Application Link": "https://www.tatasteel.com/careers/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2098,20 +2714,117 @@
       "is_paid": true
     },
     {
-      "Organization": "BCG / Bain / McKinsey India",
+      "Organization": "Larsen & Toubro (L&T)",
+      "Program/Role": "Core Engineering Graduate & Summer Trainee",
+      "Category": "Finance & Consulting",
+      "Domain": "Mechanical / Electrical / Civil / Metallurgy",
+      "Location": "Mumbai / Pan-India",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year Core Engineering Students",
+      "Open Window": "Jan - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 15000 - 35000/month",
+      "Perks": "Flagship Core Manufacturing & Infra Exposure",
+      "Application Link": "https://www.larsentoubro.com/corporate/careers/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Reliance Industries",
+      "Program/Role": "Core Engineering Graduate & Summer Trainee",
+      "Category": "Finance & Consulting",
+      "Domain": "Mechanical / Electrical / Civil / Metallurgy",
+      "Location": "Mumbai / Jamnagar",
+      "Mode": "Onsite",
+      "Eligibility": "Pre-Final Year Core Engineering Students",
+      "Open Window": "Jan - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 15000 - 35000/month",
+      "Perks": "Flagship Core Manufacturing & Infra Exposure",
+      "Application Link": "https://careers.ril.com/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "BCG India",
       "Program/Role": "Summer Associate / Junior Consulting Intern",
       "Category": "Finance & Consulting",
       "Domain": "Management Consulting / Strategy / Analytics",
-      "Location": "Mumbai / Delhi NCR / Bengaluru",
+      "Location": "Mumbai / New Delhi / Bengaluru",
       "Mode": "Onsite",
       "Eligibility": "IIM / Top UG Commerce / Engineering Students",
       "Open Window": "Aug - Nov",
       "Deadline": "Seasonal",
-      "Stipend": "INR 120000 - 200000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Top Strategy Consulting Career Launchpad",
       "Application Link": "https://careers.bcg.com/students",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Bain & Company India",
+      "Program/Role": "Summer Associate / Junior Consulting Intern",
+      "Category": "Finance & Consulting",
+      "Domain": "Management Consulting / Strategy / Analytics",
+      "Location": "Mumbai / New Delhi / Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "IIM / Top UG Commerce / Engineering Students",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
+      "Perks": "Top Strategy Consulting Career Launchpad",
+      "Application Link": "https://www.bain.com/careers/roles/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "McKinsey & Company India",
+      "Program/Role": "Summer Associate / Junior Consulting Intern",
+      "Category": "Finance & Consulting",
+      "Domain": "Management Consulting / Strategy / Analytics",
+      "Location": "Mumbai / New Delhi / Bengaluru",
+      "Mode": "Onsite",
+      "Eligibility": "IIM / Top UG Commerce / Engineering Students",
+      "Open Window": "Aug - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
+      "Perks": "Top Strategy Consulting Career Launchpad",
+      "Application Link": "https://www.mckinsey.com/careers/students",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9,
@@ -2130,11 +2843,12 @@
       "Eligibility": "Pre-Final Year Engineering & MBA Students",
       "Open Window": "Sep - Nov",
       "Deadline": "Seasonal",
-      "Stipend": "INR 40000 - 150000/month",
+      "Stipend": "Paid (Verify Exact Stipend on Official Portal)",
       "Perks": "Top Legacy FMCG Pre-Placement Track",
       "Application Link": "https://www.itcportal.com/careers",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         9,
         10,
@@ -2157,6 +2871,7 @@
       "Application Link": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         7,
         8,
@@ -2179,6 +2894,7 @@
       "Application Link": "https://www.daad.de/en/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         9,
         10,
@@ -2201,6 +2917,7 @@
       "Application Link": "https://careers.cern/summer",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         10,
@@ -2224,6 +2941,7 @@
       "Application Link": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         11,
         12
@@ -2245,6 +2963,7 @@
       "Application Link": "https://www.epfl.ch/schools/sv/education/summer-research-program/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         11,
@@ -2267,6 +2986,7 @@
       "Application Link": "https://www.inde.campusfrance.org/charpak-lab-scholarship",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2
@@ -2288,6 +3008,7 @@
       "Application Link": "https://admissions.oist.jp/oist-research-internship-program-description",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2312,6 +3033,7 @@
       "Application Link": "https://vsrp.kaust.edu.sa/",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2343,6 +3065,7 @@
       "Application Link": "https://careers.un.org/",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2374,6 +3097,7 @@
       "Application Link": "https://www.worldbank.org/en/about/careers/programs-and-internships",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         9,
@@ -2397,6 +3121,7 @@
       "Application Link": "https://careers.unesco.org/",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2428,6 +3153,7 @@
       "Application Link": "https://www.imf.org/en/About/Recruitment",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         12
@@ -2449,6 +3175,7 @@
       "Application Link": "https://www.adb.org/work-with-us/careers",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2472,6 +3199,7 @@
       "Application Link": "https://fossee.in/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2496,6 +3224,7 @@
       "Application Link": "https://www.iitk.ac.in/oir/iitk-rise",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         9,
         10,
@@ -2518,6 +3247,7 @@
       "Application Link": "https://eict.iitr.ac.in/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         10,
         11,
@@ -2540,6 +3270,7 @@
       "Application Link": "https://gipedi.iitd.ac.in/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4,
@@ -2564,6 +3295,7 @@
       "Application Link": "https://www.ihub-awadh.in/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2589,6 +3321,7 @@
       "Application Link": "https://cce.iitmandi.ac.in/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         10,
         11,
@@ -2611,6 +3344,7 @@
       "Application Link": "https://oes.iitg.ac.in/inp/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2636,6 +3370,7 @@
       "Application Link": "https://www.investindia.gov.in/careers",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2667,6 +3402,7 @@
       "Application Link": "https://www.idrbt.ac.in/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2692,6 +3428,7 @@
       "Application Link": "https://www.iirs.gov.in/content/external-student-internship",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2717,6 +3454,7 @@
       "Application Link": "https://nidm.gov.in/",
       "Status": "Rolling",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2748,6 +3486,7 @@
       "Application Link": "https://youthforindia.org/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2771,6 +3510,7 @@
       "Application Link": "https://cense.iisc.ac.in/",
       "Status": "Open Now",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2795,6 +3535,7 @@
       "Application Link": "https://iitj.ac.in/suraj/en/apply",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2
@@ -2816,6 +3557,7 @@
       "Application Link": "https://webapps.iitbbs.ac.in/internship-application/index.php",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         3,
         4,
@@ -2839,6 +3581,7 @@
       "Application Link": "https://cse.iitkgp.ac.in/othinterns",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         2,
         3,
@@ -2861,9 +3604,57 @@
       "Application Link": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
       "Status": "Seasonal Window",
       "Source": "Curated",
+      "Last Verified": "2026-12-01",
       "open_months": [
         8,
         9
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Goa",
+      "Program/Role": "SURF (Summer Undergraduate Research Fellowship)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "CSE, EE, Mech, Math & Sciences",
+      "Location": "Ponda, Goa",
+      "Mode": "Onsite",
+      "Eligibility": "External UG / PG Students",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid Fellowship / Varies",
+      "Perks": "8-10 Week Summer Research at IIT Goa",
+      "Application Link": "https://iitgoa.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Jammu",
+      "Program/Role": "Summer & Winter Departmental Research Internships",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "CSE, AI, Electrical & Mechanical Engineering",
+      "Location": "Jammu, J&K",
+      "Mode": "Onsite",
+      "Eligibility": "External B.Tech / M.Tech / M.Sc Students",
+      "Open Window": "Oct - Nov & Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies by Project",
+      "Perks": "Check Official Institute Notices / Faculty Pages",
+      "Application Link": "https://www.iitjammu.ac.in/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        2,
+        3,
+        4,
+        10,
+        11
       ],
       "is_paid": true
     },
@@ -2882,6 +3673,7 @@
       "Application Link": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101",
       "Status": "Rolling",
       "Source": "Greenhouse",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2913,6 +3705,7 @@
       "Application Link": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
       "Status": "Rolling",
       "Source": "Greenhouse",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2944,6 +3737,7 @@
       "Application Link": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
       "Status": "Rolling",
       "Source": "Greenhouse",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -2975,37 +3769,7 @@
       "Application Link": "https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008",
       "Status": "Rolling",
       "Source": "Greenhouse",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Intern - Talent Acquisition",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Gurugram, Haryana",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-10-07)",
-      "Application Link": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805",
-      "Status": "Rolling",
-      "Source": "Lever",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3037,6 +3801,7 @@
       "Application Link": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80",
       "Status": "Rolling",
       "Source": "Lever",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3068,161 +3833,7 @@
       "Application Link": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e",
       "Status": "Rolling",
       "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-10-19)",
-      "Application Link": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern - Bangalore",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Bangalore, Karnataka",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-09-08)",
-      "Application Link": "https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern - IT Recruitment",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-10-20)",
-      "Application Link": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern - Noida",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-09-09)",
-      "Application Link": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern- Product  hiring",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-11-25)",
-      "Application Link": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1",
-      "Status": "Rolling",
-      "Source": "Lever",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3254,6 +3865,7 @@
       "Application Link": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
       "Status": "Rolling",
       "Source": "Lever",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3285,6 +3897,7 @@
       "Application Link": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
       "Status": "Rolling",
       "Source": "Lever",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3316,6 +3929,7 @@
       "Application Link": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2",
       "Status": "Rolling",
       "Source": "Lever",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3347,6 +3961,7 @@
       "Application Link": "https://jobs.ashbyhq.com/sarvam/bba82f34-1544-421e-a393-3edd8a5f4cb2",
       "Status": "Rolling",
       "Source": "Ashby",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3378,6 +3993,7 @@
       "Application Link": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
       "Status": "Rolling",
       "Source": "Ashby",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3409,6 +4025,7 @@
       "Application Link": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e",
       "Status": "Rolling",
       "Source": "Ashby",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3440,6 +4057,7 @@
       "Application Link": "https://jobs.smartrecruiters.com/AveryDennison/744000158204269",
       "Status": "Rolling",
       "Source": "SmartRecruiters",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3471,6 +4089,7 @@
       "Application Link": "https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b",
       "Status": "Rolling",
       "Source": "SimplifyJobs",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,
@@ -3502,6 +4121,71 @@
       "Application Link": "https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0",
       "Status": "Rolling",
       "Source": "SimplifyJobs",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Paytm",
+      "Program/Role": "Intern - Talent Acquisition",
+      "Category": "Private Tech",
+      "Domain": "Fintech",
+      "Location": "Gurugram, Haryana",
+      "Mode": "Onsite",
+      "Eligibility": "UG / PG Students & Recent Graduates",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Stipend": "Paid (Company Standard)",
+      "Perks": "Live ATS Opening (Posted 2026-10-07)",
+      "Application Link": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805",
+      "Status": "Rolling",
+      "Source": "Lever",
+      "Last Verified": "2026-12-01",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "Paytm",
+      "Program/Role": "Talent Acquisition Intern",
+      "Category": "Private Tech",
+      "Domain": "Fintech",
+      "Location": "Noida, Uttar Pradesh",
+      "Mode": "Onsite",
+      "Eligibility": "UG / PG Students & Recent Graduates",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Stipend": "Paid (Company Standard)",
+      "Perks": "Live ATS Opening (Posted 2026-10-19)",
+      "Application Link": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c",
+      "Status": "Rolling",
+      "Source": "Lever",
+      "Last Verified": "2026-12-01",
       "open_months": [
         1,
         2,

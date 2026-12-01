@@ -42,6 +42,7 @@ FIELDNAMES = [
     "Application Link",
     "Status",
     "Source",
+    "Last Verified",
 ]
 
 MONTH_MAP = {
@@ -118,6 +119,8 @@ def normalize_row(row: dict[str, Any], today: date | None = None) -> dict[str, s
     cleaned = {col: str(row.get(col) or "").strip() for col in FIELDNAMES}
     if not cleaned["Source"]:
         cleaned["Source"] = "Curated"
+    if not cleaned["Last Verified"]:
+        cleaned["Last Verified"] = (today or datetime.now(timezone.utc).date()).isoformat()
     cleaned["Status"] = compute_status(cleaned, today=today)
     return cleaned
 

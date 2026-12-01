@@ -28,6 +28,8 @@ NON_INDIA_LOC_RE = re.compile(
     re.IGNORECASE,
 )
 DEFAULT_TIMEOUT_SEC = 10
+STALE_ATS_DAYS = 90
+MAX_PER_ORG_ATS = 4
 USER_AGENT = "India-Internships-Hub-Bot/1.0 (+https://github.com/hemant2ai/India-Internships-Hub)"
 
 
@@ -301,4 +303,29 @@ def sync_india_opportunities(sources_path: Path, fetch_fn: Any = _fetch_json) ->
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError, OSError) as exc:
             errors.append(f"simplify_jobs: {exc}")
 
-    return {"rows": rows, "errors": errors, "fetched_total": len(rows)}
+    # Filter out stale ATS postings (> STALE_ATS_DAYS) and cap per-company spam (prioritizing tech/product over HR)
+    today_dt = datetime.now(timezone.utc).date()
+    fresh_rows: list[dict[str, str]] = []
+    for r in rows:
+        m = re.search(r"Posted\s+(\d{4}-\d{2}-\d{2})", r.get("Perks", ""))
+        if m:
+            try:
+                pdate = datetime.strptime(m.group(1), "%Y-%m-%d").date()
+                if (today_dt - pdate).days > STALE_ATS_DAYS:
+                    continue
+            except ValueError:
+                pass
+        fresh_rows.append(r)
+
+    # Sort so non-HR roles come first before applying per-org cap
+    fresh_rows.sort(key=lambda r: (1 if re.search(r"talent acquisition|recruit|hr\b", r.get("Program/Role", ""), re.I) else 0))
+    org_counts: dict[str, int] = {}
+    capped_rows: list[dict[str, str]] = []
+    for r in fresh_rows:
+        org_k = r.get("Organization", "").strip().lower()
+        if org_counts.get(org_k, 0) >= MAX_PER_ORG_ATS:
+            continue
+        org_counts[org_k] = org_counts.get(org_k, 0) + 1
+        capped_rows.append(r)
+
+    return {"rows": capped_rows, "errors": errors, "fetched_total": len(capped_rows)}

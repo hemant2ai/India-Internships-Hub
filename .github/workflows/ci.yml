@@ -1,0 +1,38 @@
+name: CI Tests & Link Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run Unit Tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify Offline Rebuild & Schema
+        run: |
+          python updater.py --no-sync
+          python - << 'PY'
+          import csv, json
+          from pathlib import Path
+
+          rows = list(csv.DictReader(Path("India_Internships.csv").open(encoding="utf-8")))
+          assert len(rows) >= 100, f"Expected >=100 rows, got {len(rows)}"
+          for r in rows:
+              assert r["Application Link"].startswith(("http://", "https://")), f"Bad link: {r}"
+              assert "unstop.com" not in r["Application Link"].lower(), f"Generic unstop link: {r}"
+              assert r.get("Last Verified"), f"Missing Last Verified: {r}"
+          data = json.loads(Path("data/india_internships.json").read_text(encoding="utf-8"))
+          assert data["total"] == len(rows)
+          print(f"Schema & dataset guards passed ({len(rows)} rows).")
+          PY
+      - name: Advisory Link Check
+        continue-on-error: true
+        run: python updater.py --no-sync --check-links
