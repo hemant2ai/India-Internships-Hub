@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T16:49:29Z",
+  "generated_at": "2026-12-01T17:02:44Z",
   "as_of_date": "2026-12-01",
-  "total": 130,
-  "paid_count": 110,
+  "total": 129,
+  "paid_count": 109,
   "status_counts": {
-    "Rolling": 40,
+    "Rolling": 39,
     "Seasonal Window": 70,
     "Open Now": 20
   },
@@ -15,22 +15,22 @@
     "Law & Public Policy": 8,
     "Design & Product": 3,
     "Student Programs & Fellowships": 20,
-    "Private Tech": 30,
+    "Private Tech": 29,
     "Finance & Consulting": 10
   },
   "month_counts": {
-    "1": 63,
-    "2": 88,
-    "3": 93,
-    "4": 76,
-    "5": 52,
-    "6": 49,
-    "7": 47,
-    "8": 60,
-    "9": 63,
-    "10": 73,
-    "11": 72,
-    "12": 63
+    "1": 62,
+    "2": 87,
+    "3": 92,
+    "4": 75,
+    "5": 51,
+    "6": 48,
+    "7": 46,
+    "8": 59,
+    "9": 62,
+    "10": 72,
+    "11": 71,
+    "12": 62
   },
   "faculty_portals": [
     {
