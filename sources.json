@@ -57,6 +57,8 @@
     { "slug": "PublicisSapient", "organization": "Publicis Sapient", "category": "Private Tech", "domain": "Digital Engineering" },
     { "slug": "Eurofins", "organization": "Eurofins IT India", "category": "Private Tech", "domain": "BioTech / Software" }
   ],
+  "workable_boards": [],
+  "recruitee_boards": [],
   "remotive": {
     "enabled": true,
     "url": "https://remotive.com/api/remote-jobs?category=software-dev&limit=50"

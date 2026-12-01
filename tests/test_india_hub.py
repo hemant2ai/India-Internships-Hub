@@ -180,6 +180,49 @@ class TestIndiaInternshipsHub(unittest.TestCase):
         self.assertEqual(simp_rows[0]["Application Link"], "https://jobs.ashbyhq.com/collinear-ai/abc")
         self.assertEqual(simp_rows[0]["Source"], "SimplifyJobs")
 
+    def test_workable_and_recruitee_connectors(self) -> None:
+        wk_rows = sync_india_live.fetch_workable_board(
+            {"slug": "acme", "organization": "Acme", "category": "Private Tech", "domain": "SaaS"},
+            fetch_fn=lambda _: {
+                "jobs": [
+                    {
+                        "title": "Backend Engineering Intern",
+                        "url": "https://apply.workable.com/acme/j/123/",
+                        "city": "Bengaluru",
+                        "country": "India",
+                        "telecommuting": False,
+                        "published_on": "2026-11-30",
+                    },
+                    {
+                        "title": "Software Intern",
+                        "url": "https://apply.workable.com/acme/j/456/",
+                        "city": "Berlin",
+                        "country": "Germany",
+                        "telecommuting": False,
+                    },
+                ]
+            },
+        )
+        self.assertEqual(len(wk_rows), 1)
+        self.assertEqual(wk_rows[0]["Source"], "Workable")
+
+        rc_rows = sync_india_live.fetch_recruitee_board(
+            {"slug": "beta", "organization": "Beta", "category": "Private Tech", "domain": "AI"},
+            fetch_fn=lambda _: {
+                "offers": [
+                    {
+                        "title": "ML Research Intern",
+                        "careers_url": "https://beta.recruitee.com/o/ml-intern",
+                        "location": "Remote (Worldwide)",
+                        "remote": True,
+                        "created_at": "2026-11-30T00:00:00Z",
+                    }
+                ]
+            },
+        )
+        self.assertEqual(len(rc_rows), 1)
+        self.assertEqual(rc_rows[0]["Source"], "Recruitee")
+
 
 if __name__ == "__main__":
     unittest.main()

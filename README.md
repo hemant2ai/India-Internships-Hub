@@ -18,7 +18,7 @@ _Last auto-sync: `2026-12-01T16:11:02Z` • **96 Opportunities Tracked** • **8
 | **Government & PSU** | 16 | PM Internship, AICTE/TULIP, MeitY, NITI Aayog, RBI, ISRO, DRDO, BARC, SEBI, MEA, NIC |
 | **IIT / IISc / NIT Research** | 24 | All Major IITs (SRFP/SFP/SURGE/SPARK/SURE/SRIP), IISc, IISERs, IIITs, IAS-INSA-NASI, TIFR, ISI/CMI |
 | **IIM & Management** | 8 | IIM A/B/C/K/L/I/Shillong/Ranchi/Trichy RAs & NSRCEL, XLRI, MDI, ISB Hyderabad |
-| **Law & Public Policy** | 5 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
+| **Law & Public Policy** | 7 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
 | **Design & Product** | 3 | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |
 | **Student Programs & Fellowships** | 11 | GSoC, LFX, Outreachy, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |
 | **Private Tech** | 22 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
@@ -154,6 +154,19 @@ python -m unittest discover -s tests -v
 | `Private Tech` | **Collinear AI** | Research Scientist Intern - Applied Scientist | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b) |
 | `Private Tech` | **Pramaana Labs** | Research Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) |
 | `Private Tech` | **Certa** | Frontend Engineer Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Program Portal](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) |
+| `Student Programs & Fellowships` | **Mitacs (Canada)** | Mitacs Globalink Research Internship (India Eligible) | Jul - Sep | Fully Funded (Airfare + Housing + Stipend) | `Seasonal Window` | [Program Portal](https://www.mitacs.ca/our-programs/globalink-research-internship-students/) |
+| `Student Programs & Fellowships` | **DAAD (Germany)** | DAAD WISE (Working Internships in Science & Engineering) | Sep - Nov | EUR 934/month + Travel Subsidy | `Seasonal Window` | [Program Portal](https://www.daad.de/en/) |
+| `Student Programs & Fellowships` | **CERN (Switzerland)** | CERN Summer Student Programme | Oct - Jan | CHF 90/day + Travel Allowance | `Open Now` | [Program Portal](https://careers.cern/summer) |
+| `Student Programs & Fellowships` | **ETH Zurich** | ETH Zurich Summer Research Fellowship (CS / Math) | Nov - Dec | CHF 1,750/month + Travel & Housing | `Open Now` | [Program Portal](https://inf.ethz.ch/studies/summer-research-fellowship.html) |
+| `Student Programs & Fellowships` | **EPFL (Switzerland)** | EPFL Summer Research Program (Life Sciences) | Nov - Jan | CHF 3,600 (2 Months) + Housing & Travel | `Open Now` | [Program Portal](https://www.epfl.ch/schools/sv/education/summer-research-program/) |
+| `Student Programs & Fellowships` | **Campus France / Embassy of France** | Charpak Lab Scholarship (Summer Research in France) | Jan - Feb | EUR 860/month + Visa Fee Waiver | `Seasonal Window` | [Program Portal](https://www.inde.campusfrance.org/charpak-lab-scholarship) |
+| `Student Programs & Fellowships` | **OIST (Japan)** | OIST Research Internship Program | Feb - Apr & Sep - Oct | JPY 2,400/day + Airfare & Housing | `Seasonal Window` | [Program Portal](https://admissions.oist.jp/oist-research-internship-program-description) |
+| `Student Programs & Fellowships` | **KAUST (Saudi Arabia)** | KAUST Visiting Student Research Program (VSRP) | Year-Round | USD 1,000/month + Airfare & Housing | `Rolling` | [Program Portal](https://vsrp.kaust.edu.sa/) |
+| `Law & Public Policy` | **United Nations (UN)** | UN Secretariat & Agency Internship Programme | Year-Round | Unpaid (UN Secretariat) / Varies by Agency | `Rolling` | [Program Portal](https://careers.un.org/) |
+| `Finance & Consulting` | **World Bank Group** | World Bank Group Internship Program | Dec - Jan & Sep - Oct | Paid Hourly + Travel Allowance | `Open Now` | [Program Portal](https://www.worldbank.org/en/about/careers/programs-and-internships) |
+| `Law & Public Policy` | **UNESCO** | UNESCO Internship Programme (HQ & New Delhi) | Year-Round | Unpaid (Academic Credit / Certificate) | `Rolling` | [Program Portal](https://careers.unesco.org/) |
+| `Finance & Consulting` | **International Monetary Fund (IMF)** | IMF Fund Internship Program (FIP) | Dec - Jan | Paid Competitive Salary + Airfare & Housing | `Open Now` | [Program Portal](https://www.imf.org/en/About/Recruitment) |
+| `Finance & Consulting` | **Asian Development Bank (ADB)** | ADB Internship Program | Jan - Feb & Jul - Aug | Paid Daily Stipend + Airfare | `Seasonal Window` | [Program Portal](https://www.adb.org/work-with-us/careers) |
 | `Private Tech` | **Groww** | Content - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://job-boards.eu.greenhouse.io/groww/jobs/5049076101) |
 | `Private Tech` | **Rubrik** | Product Management Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
 | `Private Tech` | **Rubrik** | Software Engineer (UI) - Winter Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
