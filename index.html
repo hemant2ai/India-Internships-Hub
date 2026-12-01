@@ -578,9 +578,10 @@ function renderPortal() {
     const st = trMap[key] || {};
     const isApplied = ["Applied","Interviewing","Offer"].includes(st.stage);
     const isDirect = DIRECT_SOURCES.includes(o.Source);
+    const isFaculty = /\/(faculty|people\/faculty|faculty-research)/i.test(o["Application Link"] || "");
     const applyBtn = isDirect
       ? `<a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply (Exact) ↗</a>`
-      : `<a class="btn btn-sm" href="${esc(o["Application Link"])}" target="_blank">Program Portal ↗</a>`;
+      : `<a class="btn btn-sm" href="${esc(o["Application Link"])}" target="_blank">${isFaculty ? "Faculty Directory ↗" : "Program Portal ↗"}</a>`;
     const gBtn = `<a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank" title="Fallback Google Search for latest official link">Google ↗</a>`;
     return `
       <tr>
@@ -617,7 +618,7 @@ function renderPortal() {
         <span class="small-sub" style="color:var(--green);margin-top:4px">${esc(o.Stipend)}</span>
         <span class="small-sub" style="margin-top:2px">${isDirect ? "Live ATS Role (Auto-Synced)" : `Official Portal • Link Checked ${esc(o["Last Verified"] || "N/A")}`}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
-          <a class="btn ${isDirect ? "btn-primary" : ""} btn-sm" href="${esc(o["Application Link"])}" target="_blank">${isDirect ? "Apply (Exact) ↗" : "Program Portal ↗"}</a>
+          <a class="btn ${isDirect ? "btn-primary" : ""} btn-sm" href="${esc(o["Application Link"])}" target="_blank">${isDirect ? "Apply (Exact) ↗" : (/\/(faculty|people\/faculty|faculty-research)/i.test(o["Application Link"] || "") ? "Faculty Directory ↗" : "Program Portal ↗")}</a>
           <a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank">Google ↗</a>
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
           <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">Details</button>
