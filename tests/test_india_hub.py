@@ -44,6 +44,10 @@ class TestIndiaInternshipsHub(unittest.TestCase):
         iit_feb = filter_india.filter_opportunities(category="IIT", month="Feb", paid_only=True)
         self.assertGreaterEqual(len(iit_feb), 5)
 
+        iit_dec = filter_india.filter_opportunities(category="IIT", month="Dec")
+        self.assertGreaterEqual(len(iit_dec), 5)
+        self.assertTrue(any("Winter" in r["Program/Role"] for r in iit_dec))
+
     def test_live_india_ats_filtering_mocked(self) -> None:
         def fake_fetch(url: str):
             if "greenhouse" in url:

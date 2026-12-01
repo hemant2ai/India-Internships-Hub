@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T16:18:23Z",
+  "generated_at": "2026-12-01T16:25:58Z",
   "as_of_date": "2026-12-01",
-  "total": 117,
-  "paid_count": 101,
+  "total": 124,
+  "paid_count": 106,
   "status_counts": {
     "Rolling": 38,
-    "Seasonal Window": 68,
-    "Open Now": 11
+    "Seasonal Window": 69,
+    "Open Now": 17
   },
   "category_counts": {
     "Government & PSU": 16,
-    "IIT / IISc / NIT Research": 24,
+    "IIT / IISc / NIT Research": 31,
     "IIM & Management": 8,
     "Law & Public Policy": 7,
     "Design & Product": 3,
@@ -20,17 +20,17 @@
   },
   "month_counts": {
     "1": 61,
-    "2": 79,
-    "3": 83,
-    "4": 68,
+    "2": 82,
+    "3": 87,
+    "4": 71,
     "5": 49,
     "6": 47,
     "7": 45,
     "8": 58,
-    "9": 60,
-    "10": 61,
-    "11": 60,
-    "12": 52
+    "9": 61,
+    "10": 68,
+    "11": 67,
+    "12": 58
   },
   "faculty_portals": [
     {
@@ -2529,6 +2529,170 @@
         2,
         7,
         8
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Bombay",
+      "Program/Role": "FOSSEE Winter & Summer Open-Source Internship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Open-Source Software, Python & Simulation",
+      "Location": "Mumbai / Remote",
+      "Mode": "Remote",
+      "Eligibility": "UG / PG Engineering & Science Students",
+      "Open Window": "Oct - Dec & Feb - Mar",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid Fellowship / Certificate",
+      "Perks": "Winter & Summer Cycles; Certificate + Honorarium",
+      "Application Link": "https://fossee.in/",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Kanpur",
+      "Program/Role": "IITK-RISE (Winter / Virtual Research Internship)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Science, Engineering & Interdisciplinary Research",
+      "Location": "Kanpur / Virtual",
+      "Mode": "Hybrid",
+      "Eligibility": "UG / PG Students (CGPA >= 7.5)",
+      "Open Window": "Sep - Nov",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies / Mentored Research",
+      "Perks": "Winter Research Track under IITK Faculty",
+      "Application Link": "https://iitk.ac.in/oir/iitk-rise",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        9,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Roorkee",
+      "Program/Role": "E&ICT Academy Winter Training & Internship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "AI, Data Science & Cybersecurity",
+      "Location": "Roorkee / Hybrid",
+      "Mode": "Hybrid",
+      "Eligibility": "B.Tech / M.Tech / BCA / MCA Students",
+      "Open Window": "Oct - Dec",
+      "Deadline": "Seasonal",
+      "Stipend": "Project-Based / Training",
+      "Perks": "6-Week Winter Technical Internship + IITR Certificate",
+      "Application Link": "https://eict.iitr.ac.in/",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        10,
+        11,
+        12
+      ],
+      "is_paid": false
+    },
+    {
+      "Organization": "IIT Delhi",
+      "Program/Role": "GIPEDI Winter & Summer Research Internship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Engineering Design, AI & Innovation",
+      "Location": "New Delhi / Hybrid",
+      "Mode": "Hybrid",
+      "Eligibility": "UG / PG Engineering & Design Students",
+      "Open Window": "Oct - Dec & Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies / Mentored Project",
+      "Perks": "Winter & Summer Batches at IIT Delhi",
+      "Application Link": "https://gipedi.iitd.ac.in/",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        3,
+        4,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Ropar",
+      "Program/Role": "iHub-AWaDH & sAIDE Winter / Summer Research Internship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Cyber-Physical Systems, IoT & AI",
+      "Location": "Rupnagar, Punjab / Hybrid",
+      "Mode": "Hybrid",
+      "Eligibility": "B.Tech / M.Tech / PhD Students",
+      "Open Window": "Oct - Dec & Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid Fellowship / Varies",
+      "Perks": "Winter & Summer Research Schools + Lab Access",
+      "Application Link": "https://www.ihub-awadh.in/",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Mandi",
+      "Program/Role": "CCE Winter Technical & Research Internship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "AI, ML, Data Science & Core Engineering",
+      "Location": "Mandi, HP / Hybrid",
+      "Mode": "Hybrid",
+      "Eligibility": "UG / PG Students",
+      "Open Window": "Oct - Dec",
+      "Deadline": "Seasonal",
+      "Stipend": "Project-Based / Certificate",
+      "Perks": "Winter Immersion & Research Project",
+      "Application Link": "https://cce.iitmandi.ac.in/",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        10,
+        11,
+        12
+      ],
+      "is_paid": false
+    },
+    {
+      "Organization": "IIT Guwahati",
+      "Program/Role": "IITG Winter & Summer Departmental Research Internship",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "CSE, ECE, Physics & Interdisciplinary Research",
+      "Location": "Guwahati, Assam",
+      "Mode": "Onsite",
+      "Eligibility": "UG / PG Students",
+      "Open Window": "Oct - Dec & Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies by Department / Project",
+      "Perks": "Winter & Summer Research Windows",
+      "Application Link": "https://oes.iitg.ac.in/inp/",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4,
+        10,
+        11,
+        12
       ],
       "is_paid": true
     },
