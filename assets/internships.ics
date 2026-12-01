@@ -675,4 +675,36 @@ SUMMARY:[Apply Window] IIT Guwahati - IITG Winter & Summer Departmental Research
 DESCRIPTION:Stipend: Varies by Department / Project | Eligibility: UG / PG Students | Link: https://oes.iitg.ac.in/inp/
 URL:https://oes.iitg.ac.in/inp/
 END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-108-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IDRBT (RBI Institute) - IDRBT Summer & Winter Internship (ISIP)
+DESCRIPTION:Stipend: Paid / Research Project | Eligibility: B.Tech / M.Tech / MCA / MBA Students | Link: https://www.idrbt.ac.in/
+URL:https://www.idrbt.ac.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-109-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] ISRO - IIRS Dehradun - IIRS External Student Research Internship
+DESCRIPTION:Stipend: Unpaid / Project Certificate | Eligibility: Final/Pre-Final Year UG / PG / PhD Students | Link: https://www.iirs.gov.in/
+URL:https://www.iirs.gov.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-111-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] SBI Foundation - SBI Youth for India Fellowship
+DESCRIPTION:Stipend: INR 16,000/month + INR 90,000 Readjustment | Eligibility: Indian Graduates / Young Professionals (Age 21-32) | Link: https://youthforindia.org/
+URL:https://youthforindia.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-112-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IISc Bangalore (CeNSE) - CeNSE Winter & Summer Nano-Science Internship
+DESCRIPTION:Stipend: Varies / Project Fellowship | Eligibility: B.Tech / M.Tech / M.Sc Students | Link: https://cense.iisc.ac.in/
+URL:https://cense.iisc.ac.in/
+END:VEVENT
 END:VCALENDAR
