@@ -539,4 +539,84 @@ SUMMARY:[Apply Window] ITC Limited - ITC Interrobang & KITES Summer Internship
 DESCRIPTION:Stipend: INR 40000 - 150000/month | Eligibility: Pre-Final Year Engineering & MBA Students | Link: https://www.itcportal.com/careers
 URL:https://www.itcportal.com/careers
 END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-87-20260701@hemant2ai
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260701
+SUMMARY:[Apply Window] Mitacs (Canada) - Mitacs Globalink Research Internship (India Eligible)
+DESCRIPTION:Stipend: Fully Funded (Airfare + Housing + Stipend) | Eligibility: Pre-Final Year UG / Integrated Master's (India) | Link: https://www.mitacs.ca/our-programs/globalink-research-internship-students/
+URL:https://www.mitacs.ca/our-programs/globalink-research-internship-students/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-88-20260901@hemant2ai
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260901
+SUMMARY:[Apply Window] DAAD (Germany) - DAAD WISE (Working Internships in Science & Engineering)
+DESCRIPTION:Stipend: EUR 934/month + Travel Subsidy | Eligibility: Indian UG/Dual-Degree (5th-8th Sem, >= 8.5 CGPA) | Link: https://www.daad.de/en/
+URL:https://www.daad.de/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-89-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] CERN (Switzerland) - CERN Summer Student Programme
+DESCRIPTION:Stipend: CHF 90/day + Travel Allowance | Eligibility: UG / Master's Students (3+ Years Completed) | Link: https://careers.cern/summer
+URL:https://careers.cern/summer
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-90-20261101@hemant2ai
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261101
+SUMMARY:[Apply Window] ETH Zurich - ETH Zurich Summer Research Fellowship (CS / Math)
+DESCRIPTION:Stipend: CHF 1,750/month + Travel & Housing | Eligibility: UG / Master's Students Worldwide | Link: https://inf.ethz.ch/studies/summer-research-fellowship.html
+URL:https://inf.ethz.ch/studies/summer-research-fellowship.html
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-91-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] EPFL (Switzerland) - EPFL Summer Research Program (Life Sciences)
+DESCRIPTION:Stipend: CHF 3,600 (2 Months) + Housing & Travel | Eligibility: UG Students (Life Sciences / Bio / CS) | Link: https://www.epfl.ch/schools/sv/education/summer-research-program/
+URL:https://www.epfl.ch/schools/sv/education/summer-research-program/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-92-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Campus France / Embassy of France - Charpak Lab Scholarship (Summer Research in France)
+DESCRIPTION:Stipend: EUR 860/month + Visa Fee Waiver | Eligibility: Indian UG / Master's Students | Link: https://www.inde.campusfrance.org/charpak-lab-scholarship
+URL:https://www.inde.campusfrance.org/charpak-lab-scholarship
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-93-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] OIST (Japan) - OIST Research Internship Program
+DESCRIPTION:Stipend: JPY 2,400/day + Airfare & Housing | Eligibility: UG / Master's / Recent Graduates | Link: https://admissions.oist.jp/oist-research-internship-program-description
+URL:https://admissions.oist.jp/oist-research-internship-program-description
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-96-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] World Bank Group - World Bank Group Internship Program
+DESCRIPTION:Stipend: Paid Hourly + Travel Allowance | Eligibility: UG / Master's / PhD Students | Link: https://www.worldbank.org/en/about/careers/programs-and-internships
+URL:https://www.worldbank.org/en/about/careers/programs-and-internships
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-98-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] International Monetary Fund (IMF) - IMF Fund Internship Program (FIP)
+DESCRIPTION:Stipend: Paid Competitive Salary + Airfare & Housing | Eligibility: Master's / PhD Students | Link: https://www.imf.org/en/About/Recruitment
+URL:https://www.imf.org/en/About/Recruitment
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-99-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Asian Development Bank (ADB) - ADB Internship Program
+DESCRIPTION:Stipend: Paid Daily Stipend + Airfare | Eligibility: Master's / PhD Students (Member Countries incl. India) | Link: https://www.adb.org/work-with-us/careers
+URL:https://www.adb.org/work-with-us/careers
+END:VEVENT
 END:VCALENDAR
