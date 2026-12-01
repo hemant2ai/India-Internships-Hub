@@ -1,678 +1,678 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//India-Internships-Hub//EN
-CALSCALE:GREGORIAN
-X-WR-CALNAME:India Internships & IIT/IIM/Govt Deadlines
-BEGIN:VEVENT
-UID:india-intern-1-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Ministry of Corporate Affairs (Govt of India) - PM Internship Scheme
-DESCRIPTION:Stipend: INR 5000/month + INR 6000 Grant | Eligibility: Age 21-24 | Class 10+/ITI/Diploma/Grad (Not Full-Time Employed) | Link: https://pminternship.mca.gov.in
-URL:https://pminternship.mca.gov.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-3-20260401@hemant2ai
-DTSTART;VALUE=DATE:20260401
-DTEND;VALUE=DATE:20260401
-SUMMARY:[Apply Window] MeitY (Govt of India) - Digital India Internship Scheme
-DESCRIPTION:Stipend: INR 10000/month | Eligibility: B.E./B.Tech/M.E./M.Tech/MCA/LLB (Min 60%) | Link: https://intern.meity.gov.in
-URL:https://intern.meity.gov.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-5-20261001@hemant2ai
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261001
-SUMMARY:[Apply Window] Reserve Bank of India (RBI) - RBI Summer Placement & Research Internship
-DESCRIPTION:Stipend: INR 20000 - 45000/month | Eligibility: PG / Integrated Masters / Finance & Econ Students | Link: https://opportunities.rbi.org.in
-URL:https://opportunities.rbi.org.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-6-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] ISRO (Department of Space) - ISRO Student Internship & Project Trainee Scheme
-DESCRIPTION:Stipend: Unpaid / Stipend varies by Center | Eligibility: B.E./B.Tech (6th Sem+) / M.E./M.Tech / M.Sc (CGPA 60%+) | Link: https://www.isro.gov.in
-URL:https://www.isro.gov.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-7-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] DRDO (Defence R&D) - DRDO Summer Research Internship
-DESCRIPTION:Stipend: Varies by Lab (Up to INR 5000/mo) | Eligibility: B.Tech/B.E./M.Sc Pre-Final & Final Year (Lab-wise) | Link: https://www.drdo.gov.in
-URL:https://www.drdo.gov.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-8-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] BARC (Bhabha Atomic Research Centre) - BARC Practical Training & Student Project
-DESCRIPTION:Stipend: Unpaid | Eligibility: B.E./B.Tech/M.Sc Final Year Students | Link: https://www.barc.gov.in
-URL:https://www.barc.gov.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-9-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] CSIR India - CSIR Summer Research Training Program (SRTP)
-DESCRIPTION:Stipend: Stipend / Certificate Varies | Eligibility: B.Sc/M.Sc/B.Tech/M.Tech Students | Link: https://www.csir.res.in
-URL:https://www.csir.res.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-13-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] National Informatics Centre (NIC) - NIC Summer Internship
-DESCRIPTION:Stipend: INR 10000/month | Eligibility: B.E./B.Tech/MCA/M.Sc CS Students | Link: https://www.nic.in
-URL:https://www.nic.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-14-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] CERT-In & CDAC - Cyber Security & Supercomputing Student Training
-DESCRIPTION:Stipend: Varies by Lab / Certificate | Eligibility: B.E./B.Tech/MCA/M.Tech Students | Link: https://www.cdac.in
-URL:https://www.cdac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-16-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] Bureau of Indian Standards (BIS) - BIS Standardization & Testing Internship
-DESCRIPTION:Stipend: Certificate + Lab Stipend Varies | Eligibility: B.Tech/B.E. 3rd/4th Year Students | Link: https://www.bis.gov.in
-URL:https://www.bis.gov.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-17-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Delhi - Summer Research Fellowship Programme (SRFP)
-DESCRIPTION:Stipend: INR 500/week + Free Hostel + AC Travel | Eligibility: Non-IIT B.Tech/B.E. (2+ yrs done) in Top 10 Rank | Link: https://srfp.iitd.ac.in/srf/login.php
-URL:https://srfp.iitd.ac.in/srf/login.php
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-18-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Madras - Summer Fellowship Programme (SFP)
-DESCRIPTION:Stipend: INR 6000/month (Typical) | Eligibility: 3rd Year B.E./B.Tech/B.Sc or 1st Year M.E./M.Tech/M.Sc/MBA | Link: https://sfp.iitm.ac.in/
-URL:https://sfp.iitm.ac.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-19-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] IIT Kanpur - SURGE (Students-Undergraduate Research Grant)
-DESCRIPTION:Stipend: INR 12500 - 15000 Total + Award | Eligibility: Non-IIT & IIT UG Students (Strong CPI) | Link: https://surge.iitk.ac.in
-URL:https://surge.iitk.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-20-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Roorkee - SPARK Summer Internship Programme
-DESCRIPTION:Stipend: INR 2500/week | Eligibility: Pre-Final Year UG (Min CGPA Cutoff Applies) | Link: https://spark.iitr.ac.in
-URL:https://spark.iitr.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-21-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] IIT Bombay - IIT Bombay Summer Research & E-Yantra (eYSI)
-DESCRIPTION:Stipend: Stipend / Competition Award Varies | Eligibility: B.Tech/B.E./M.Tech Students via Dept / e-Yantra | Link: https://portal.e-yantra.org/
-URL:https://portal.e-yantra.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-22-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Kharagpur - GRISHMA & Departmental Summer Internships
-DESCRIPTION:Stipend: Lab/Faculty Funded Varies | Eligibility: External & Internal UG/PG Students | Link: http://www.iitkgp.ac.in
-URL:http://www.iitkgp.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-23-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Guwahati - IITG Summer Research Internship
-DESCRIPTION:Stipend: Hostel + Lab Access (Dept Stipend Varies) | Eligibility: 3rd Year B.Tech/M.Sc Students | Link: https://www.iitg.ac.in
-URL:https://www.iitg.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-24-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Hyderabad - SURE (Summer Undergraduate Research Exposure)
-DESCRIPTION:Stipend: INR 15000 Total Fellowship | Eligibility: Non-IITH UG/M.Sc in Top 20% Class Rank | Link: https://iith.ac.in/research/SURE/
-URL:https://iith.ac.in/research/SURE/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-25-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Gandhinagar - SRIP (Summer Research Internship Program)
-DESCRIPTION:Stipend: INR 2000/week | Eligibility: UG/PG Students Across India | Link: https://srip.iitgn.ac.in/info/
-URL:https://srip.iitgn.ac.in/info/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-26-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT (BHU) Varanasi - IIT BHU Summer Research Internship
-DESCRIPTION:Stipend: Varies by Funded Project | Eligibility: UG/PG Students (Departmental Portals) | Link: https://www.iitbhu.ac.in
-URL:https://www.iitbhu.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-27-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] IIT Indore - IIT Indore Summer Internship Programme
-DESCRIPTION:Stipend: Varies by Faculty Grant | Eligibility: UG/PG Students Nationwide | Link: https://www.iiti.ac.in
-URL:https://www.iiti.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-28-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] IIT Ropar & IIT Mandi - Summer Research Internships (Joint/Dept)
-DESCRIPTION:Stipend: Hostel / Stipend Varies | Eligibility: Pre-Final Year Engineering & Science | Link: https://www.iitrpr.ac.in
-URL:https://www.iitrpr.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-29-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] IIT Patna & IIT Jodhpur - Summer Research & AI Lab Internships
-DESCRIPTION:Stipend: Hostel + Project Grant Varies | Eligibility: UG/PG Students Across India | Link: https://www.iitp.ac.in
-URL:https://www.iitp.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-30-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT (ISM) Dhanbad & IIT Tirupati - Summer Research Internship Scheme
-DESCRIPTION:Stipend: Hostel / Lab Access (Stipend Varies) | Eligibility: Pre-Final Year UG/PG Students | Link: https://www.iitism.ac.in
-URL:https://www.iitism.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-31-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] IIT Bhilai & IIT Palakkad - Summer Undergraduate Research Fellowship
-DESCRIPTION:Stipend: INR 5000/month (Typical) | Eligibility: 2nd/3rd Year B.Tech & M.Sc Students | Link: https://iitpkd.ac.in
-URL:https://iitpkd.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-32-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IISc Bangalore - IISc Summer Fellowship & CeNSE / CSA Internships
-DESCRIPTION:Stipend: INR 5000/month + Hostel & Travel | Eligibility: Top UG/PG Students in Science & Engineering | Link: https://www.csa.iisc.ac.in/event/narendra-summer-internship/
-URL:https://www.csa.iisc.ac.in/event/narendra-summer-internship/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-33-20261001@hemant2ai
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261001
-SUMMARY:[Apply Window] IAS-INSA-NASI - Science Academies Summer Research Fellowship
-DESCRIPTION:Stipend: Travel + Fellowship Support | Eligibility: UG (2nd yr+) / PG Students & Teachers | Link: https://webjapps.ias.ac.in/fellowship2026
-URL:https://webjapps.ias.ac.in/fellowship2026
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-34-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IISER Pune & IISER Kolkata - Summer Student Research Programme (SSRP)
-DESCRIPTION:Stipend: INR 5000/month (Typical) + Hostel | Eligibility: B.Sc / M.Sc / Integrated MS / B.Tech Students | Link: https://www.iiserpune.ac.in
-URL:https://www.iiserpune.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-35-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IISER Bhopal & IISER Mohali - Summer Research Internship Program
-DESCRIPTION:Stipend: Hostel + Project Stipend Varies | Eligibility: UG / PG Science & Engineering Students | Link: https://www.iiserb.ac.in
-URL:https://www.iiserb.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-36-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIIT Hyderabad - SRFP & R&D Summer Internship (CVIT/LTRC)
-DESCRIPTION:Stipend: INR 10000 - 20000/month (Lab Varies) | Eligibility: B.Tech/M.Tech Students | Link: https://www.iiit.ac.in/people/faculty
-URL:https://www.iiit.ac.in/people/faculty
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-37-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIIT Delhi & IIIT Bangalore - Summer Research Internship (SRIP)
-DESCRIPTION:Stipend: INR 5000 - 15000/month (Lab Varies) | Eligibility: External B.Tech/M.Tech/M.Sc Students | Link: https://www.iiitd.ac.in
-URL:https://www.iiitd.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-38-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] ISI Kolkata & CMI Chennai - Summer Internship in Stats / Math / CS
-DESCRIPTION:Stipend: Travel + Hostel / Fellowship Varies | Eligibility: B.Sc/M.Sc/B.Stat/B.Math/B.Tech Students | Link: https://www.isical.ac.in
-URL:https://www.isical.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-39-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] NIT Trichy & NIT Surathkal - NIT Summer Research Internships
-DESCRIPTION:Stipend: Certificate / Project Stipend Varies | Eligibility: External Engineering UG Students | Link: https://www.nitt.edu
-URL:https://www.nitt.edu
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-40-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] TIFR (Tata Institute of Fundamental Research) - VSRP (Visiting Students Research Programme)
-DESCRIPTION:Stipend: INR 7000/month + Return Train Fare + Hostel | Eligibility: Final Year B.Sc/M.Sc/B.Tech Students | Link: https://vsrp.ncra.tifr.res.in/
-URL:https://vsrp.ncra.tifr.res.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-44-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIM Kozhikode & IIM Lucknow - IIMK / IIML Research & Summer Internships
-DESCRIPTION:Stipend: Varies by Project Grant | Eligibility: UG/PG Students & Research Scholars | Link: https://www.iimk.ac.in
-URL:https://www.iimk.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-46-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] IIM Shillong & IIM Ranchi / Trichy - IIM Research Associate & Management Internships
-DESCRIPTION:Stipend: INR 15000 - 25000/month | Eligibility: UG/PG Graduates & Management Aspirants | Link: https://www.iimshillong.ac.in
-URL:https://www.iimshillong.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-48-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] ISB Hyderabad - ISB Research Fellowship & Pre-Doctoral RA
-DESCRIPTION:Stipend: INR 40000 - 65000/month | Eligibility: Final Year UG / Masters Graduates | Link: https://www.isb.edu
-URL:https://www.isb.edu
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-51-20260401@hemant2ai
-DTSTART;VALUE=DATE:20260401
-DTEND;VALUE=DATE:20260401
-SUMMARY:[Apply Window] National Human Rights Commission (NHRC) - NHRC Summer & Winter Internship Programme
-DESCRIPTION:Stipend: INR 2000/month + Certificate | Eligibility: 3rd Year+ LLB / MA / MSW / Humanities Students | Link: https://nhrc.nic.in
-URL:https://nhrc.nic.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-52-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] PRS Legislative Research - LAMP Fellowship (Legislative Assistant to MP)
-DESCRIPTION:Stipend: INR 25000/month | Eligibility: Indian Graduates Under Age 25 (Any Stream) | Link: https://prsindia.org/lamp
-URL:https://prsindia.org/lamp
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-53-20260501@hemant2ai
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260501
-SUMMARY:[Apply Window] Law Commission of India - Law Commission Internship Programme
-DESCRIPTION:Stipend: Unpaid | Eligibility: Law Students (3-Yr & 5-Yr LLB Programs) | Link: https://lawcommissionofindia.nic.in
-URL:https://lawcommissionofindia.nic.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-54-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IDC IIT Bombay - IDC Summer Design Internship & Portfolio Track
-DESCRIPTION:Stipend: Stipend Varies by Studio/Project | Eligibility: B.Des / M.Des / Visual Design Students | Link: https://www.idc.iitb.ac.in
-URL:https://www.idc.iitb.ac.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-55-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] NID Ahmedabad & IISc CPDM - Design Research & Product Design Internships
-DESCRIPTION:Stipend: Varies by Faculty Lab | Eligibility: Design & Engineering Students | Link: https://www.nid.edu
-URL:https://www.nid.edu
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-56-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Flipkart & Razorpay APM Programs - Associate Product Manager (APM) Internships
-DESCRIPTION:Stipend: INR 75000 - 100000/month | Eligibility: Pre-Final / Final Year Any Stream (Strong Product Sense) | Link: https://www.flipkartcareers.com/#!/joblist
-URL:https://www.flipkartcareers.com/#!/joblist
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-57-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] Google - Google Summer of Code (GSoC)
-DESCRIPTION:Stipend: USD 1500 - 3000 (India PPP Adjusted) | Eligibility: Students & Open-Source Beginners (18+) | Link: https://summerofcode.withgoogle.com
-URL:https://summerofcode.withgoogle.com
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-58-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] Linux Foundation - LFX Mentorship Program
-DESCRIPTION:Stipend: USD 3000 (India Stipend Tier) | Eligibility: All Students & Aspiring Kernel/Cloud Devs | Link: https://lfx.linuxfoundation.org/tools/mentorship
-URL:https://lfx.linuxfoundation.org/tools/mentorship
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-59-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] Software Freedom Conservancy - Outreachy Internship
-DESCRIPTION:Stipend: USD 7000 Total (3 Months) | Eligibility: Underrepresented Groups in Tech Globally | Link: https://www.outreachy.org
-URL:https://www.outreachy.org
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-60-20260401@hemant2ai
-DTSTART;VALUE=DATE:20260401
-DTEND;VALUE=DATE:20260401
-SUMMARY:[Apply Window] C4GT (Code for GovTech) - Code for GovTech Dedicated Mentoring Program
-DESCRIPTION:Stipend: INR 100000 Total Stipend (~2 months) | Eligibility: College Students & Fresh Graduates (Coding) | Link: https://www.codeforgovtech.in
-URL:https://www.codeforgovtech.in
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-61-20260601@hemant2ai
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260601
-SUMMARY:[Apply Window] Amazon India - Amazon ML Summer School
-DESCRIPTION:Stipend: Free Bootcamp + PPO/Intern Test Pathway | Eligibility: B.E./B.Tech/M.Tech/PhD (Pre-Final & Final Yr India) | Link: https://amazonmlsummerschoolindia.splashthat.com
-URL:https://amazonmlsummerschoolindia.splashthat.com
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-62-20260701@hemant2ai
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260701
-SUMMARY:[Apply Window] Flipkart - Flipkart GRiD Campus Challenge
-DESCRIPTION:Stipend: INR 100000+/month Internships + Prizes | Eligibility: All Engineering Students Across India | Link: https://unstop.com/o/Flipkart
-URL:https://unstop.com/o/Flipkart
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-63-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] GitHub - GitHub Campus Experts
-DESCRIPTION:Stipend: GitHub Swag + Conference Funding + Network | Eligibility: Students 18+ (At Least 1 Yr Left in Degree) | Link: https://education.github.com/experts
-URL:https://education.github.com/experts
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-65-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Summer of Bitcoin - Summer of Bitcoin Global Internship
-DESCRIPTION:Stipend: USD 3000 (BTC Stipend) | Eligibility: University Students Worldwide | Link: https://www.summerofbitcoin.org
-URL:https://www.summerofbitcoin.org
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-66-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Uber India - Uber HackTag & She++ Campus Program
-DESCRIPTION:Stipend: INR 125000 - 150000/month (Interns) | Eligibility: Engineering Students Nationwide | Link: https://www.uber.com/in/en/careers/teams/university
-URL:https://www.uber.com/in/en/careers/teams/university
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-67-20260701@hemant2ai
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260701
-SUMMARY:[Apply Window] Myntra & Walmart India - HackerRamp & Walmart Sparkplug Challenge
-DESCRIPTION:Stipend: INR 80000 - 120000/month Internships | Eligibility: All Engineering Campuses Across India | Link: https://unstop.com/o/Myntra
-URL:https://unstop.com/o/Myntra
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-68-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Google India - STEP Internship / Software Engineering Intern / Girl Hackathon
-DESCRIPTION:Stipend: INR 100000 - 125000/month + Relocation | Eligibility: 1st/2nd Yr (STEP) & 3rd Yr B.Tech (SWE) | Link: https://www.google.com/about/careers/applications/students
-URL:https://www.google.com/about/careers/applications/students
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-69-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Microsoft India - Microsoft Explore / Software Engineer Intern
-DESCRIPTION:Stipend: INR 100000 - 125000/month | Eligibility: 2nd/3rd Yr B.Tech/M.Tech Students | Link: https://careers.microsoft.com/students
-URL:https://careers.microsoft.com/students
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-70-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Adobe India - Adobe Research Intern & SheCodes
-DESCRIPTION:Stipend: INR 100000/month | Eligibility: B.Tech/M.Tech/PhD Students | Link: https://www.adobe.com/in/careers/university.html
-URL:https://www.adobe.com/in/careers/university.html
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-71-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] NVIDIA India - NVIDIA Hardware & Deep Learning Intern
-DESCRIPTION:Stipend: INR 75000 - 110000/month | Eligibility: 3rd/Final Yr B.Tech/M.Tech ECE & CSE | Link: https://www.nvidia.com/en-us/careers/university-recruiting/
-URL:https://www.nvidia.com/en-us/careers/university-recruiting/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-72-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Qualcomm & Texas Instruments India - Hardware / Embedded / VLSI Summer Intern
-DESCRIPTION:Stipend: INR 45000 - 75000/month | Eligibility: Pre-Final Year ECE/EEE/VLSI M.Tech | Link: https://www.qualcomm.com/company/careers/students/india
-URL:https://www.qualcomm.com/company/careers/students/india
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-73-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Atlassian India - Atlassian Software Engineering Intern
-DESCRIPTION:Stipend: INR 130000/month (Typical) | Eligibility: Pre-Final Year Engineering Students | Link: https://www.atlassian.com/company/careers/students
-URL:https://www.atlassian.com/company/careers/students
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-75-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Sprinklr & Intuit India - Product Engineering Summer Intern
-DESCRIPTION:Stipend: INR 100000 - 180000/month | Eligibility: Pre-Final Year Engineering Students | Link: https://www.intuit.com/careers/students
-URL:https://www.intuit.com/careers/students
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-76-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Goldman Sachs India - Summer Analyst & Engineering Campus Hiring
-DESCRIPTION:Stipend: INR 100000 - 150000/month | Eligibility: Pre-Final Year B.Tech / M.Tech / Finance | Link: https://www.goldmansachs.com/careers/students
-URL:https://www.goldmansachs.com/careers/students
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-77-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] JPMorgan Chase India - Code for Good & Software Engineer Program (SEP)
-DESCRIPTION:Stipend: INR 75000+/month | Eligibility: Pre-Final Year Engineering Students | Link: https://careers.jpmorgan.com/global/en/students/programs
-URL:https://careers.jpmorgan.com/global/en/students/programs
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-78-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] DE Shaw & Tower Research India - Quant / Systems Developer Intern
-DESCRIPTION:Stipend: INR 150000 - 250000/month | Eligibility: Top Algorithmic Coders (CS/Math) | Link: https://www.deshawindia.com/careers
-URL:https://www.deshawindia.com/careers
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-79-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Morgan Stanley & American Express India - Technology & Risk Summer Analyst
-DESCRIPTION:Stipend: INR 80000 - 110000/month | Eligibility: Pre-Final Year Engineering / Quant Students | Link: https://www.morganstanley.com/people-calendar/students-graduates
-URL:https://www.morganstanley.com/people-calendar/students-graduates
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-80-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Tata Steel / L&T / Reliance - Core Engineering Graduate & Summer Trainee
-DESCRIPTION:Stipend: INR 15000 - 35000/month | Eligibility: Pre-Final Year Core Engineering Students | Link: https://www.tatasteel.com/careers/
-URL:https://www.tatasteel.com/careers/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-81-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] BCG / Bain / McKinsey India - Summer Associate / Junior Consulting Intern
-DESCRIPTION:Stipend: INR 120000 - 200000/month | Eligibility: IIM / Top UG Commerce / Engineering Students | Link: https://careers.bcg.com/students
-URL:https://careers.bcg.com/students
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-82-20260901@hemant2ai
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260901
-SUMMARY:[Apply Window] ITC Limited - ITC Interrobang & KITES Summer Internship
-DESCRIPTION:Stipend: INR 40000 - 150000/month | Eligibility: Pre-Final Year Engineering & MBA Students | Link: https://www.itcportal.com/careers
-URL:https://www.itcportal.com/careers
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-87-20260701@hemant2ai
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260701
-SUMMARY:[Apply Window] Mitacs (Canada) - Mitacs Globalink Research Internship (India Eligible)
-DESCRIPTION:Stipend: Fully Funded (Airfare + Housing + Stipend) | Eligibility: Pre-Final Year UG / Integrated Master's (India) | Link: https://www.mitacs.ca/our-programs/globalink-research-internship-students/
-URL:https://www.mitacs.ca/our-programs/globalink-research-internship-students/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-88-20260901@hemant2ai
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260901
-SUMMARY:[Apply Window] DAAD (Germany) - DAAD WISE (Working Internships in Science & Engineering)
-DESCRIPTION:Stipend: EUR 934/month + Travel Subsidy | Eligibility: Indian UG/Dual-Degree (5th-8th Sem, >= 8.5 CGPA) | Link: https://www.daad.de/en/
-URL:https://www.daad.de/en/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-89-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] CERN (Switzerland) - CERN Summer Student Programme
-DESCRIPTION:Stipend: CHF 90/day + Travel Allowance | Eligibility: UG / Master's Students (3+ Years Completed) | Link: https://careers.cern/summer
-URL:https://careers.cern/summer
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-90-20261101@hemant2ai
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261101
-SUMMARY:[Apply Window] ETH Zurich - ETH Zurich Summer Research Fellowship (CS / Math)
-DESCRIPTION:Stipend: CHF 1,750/month + Travel & Housing | Eligibility: UG / Master's Students Worldwide | Link: https://inf.ethz.ch/studies/summer-research-fellowship.html
-URL:https://inf.ethz.ch/studies/summer-research-fellowship.html
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-91-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] EPFL (Switzerland) - EPFL Summer Research Program (Life Sciences)
-DESCRIPTION:Stipend: CHF 3,600 (2 Months) + Housing & Travel | Eligibility: UG Students (Life Sciences / Bio / CS) | Link: https://www.epfl.ch/schools/sv/education/summer-research-program/
-URL:https://www.epfl.ch/schools/sv/education/summer-research-program/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-92-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Campus France / Embassy of France - Charpak Lab Scholarship (Summer Research in France)
-DESCRIPTION:Stipend: EUR 860/month + Visa Fee Waiver | Eligibility: Indian UG / Master's Students | Link: https://www.inde.campusfrance.org/charpak-lab-scholarship
-URL:https://www.inde.campusfrance.org/charpak-lab-scholarship
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-93-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] OIST (Japan) - OIST Research Internship Program
-DESCRIPTION:Stipend: JPY 2,400/day + Airfare & Housing | Eligibility: UG / Master's / Recent Graduates | Link: https://admissions.oist.jp/oist-research-internship-program-description
-URL:https://admissions.oist.jp/oist-research-internship-program-description
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-96-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] World Bank Group - World Bank Group Internship Program
-DESCRIPTION:Stipend: Paid Hourly + Travel Allowance | Eligibility: UG / Master's / PhD Students | Link: https://www.worldbank.org/en/about/careers/programs-and-internships
-URL:https://www.worldbank.org/en/about/careers/programs-and-internships
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-98-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] International Monetary Fund (IMF) - IMF Fund Internship Program (FIP)
-DESCRIPTION:Stipend: Paid Competitive Salary + Airfare & Housing | Eligibility: Master's / PhD Students | Link: https://www.imf.org/en/About/Recruitment
-URL:https://www.imf.org/en/About/Recruitment
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-99-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Asian Development Bank (ADB) - ADB Internship Program
-DESCRIPTION:Stipend: Paid Daily Stipend + Airfare | Eligibility: Master's / PhD Students (Member Countries incl. India) | Link: https://www.adb.org/work-with-us/careers
-URL:https://www.adb.org/work-with-us/careers
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-100-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Bombay - FOSSEE Winter & Summer Open-Source Internship
-DESCRIPTION:Stipend: Paid Fellowship / Certificate | Eligibility: UG / PG Engineering & Science Students | Link: https://fossee.in/
-URL:https://fossee.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-101-20260901@hemant2ai
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260901
-SUMMARY:[Apply Window] IIT Kanpur - IITK-RISE (Winter / Virtual Research Internship)
-DESCRIPTION:Stipend: Varies / Mentored Research | Eligibility: UG / PG Students (CGPA >= 7.5) | Link: https://iitk.ac.in/oir/iitk-rise
-URL:https://iitk.ac.in/oir/iitk-rise
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-102-20261001@hemant2ai
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261001
-SUMMARY:[Apply Window] IIT Roorkee - E&ICT Academy Winter Training & Internship
-DESCRIPTION:Stipend: Project-Based / Training | Eligibility: B.Tech / M.Tech / BCA / MCA Students | Link: https://eict.iitr.ac.in/
-URL:https://eict.iitr.ac.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-103-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] IIT Delhi - GIPEDI Winter & Summer Research Internship
-DESCRIPTION:Stipend: Varies / Mentored Project | Eligibility: UG / PG Engineering & Design Students | Link: https://gipedi.iitd.ac.in/
-URL:https://gipedi.iitd.ac.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-104-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Ropar - iHub-AWaDH & sAIDE Winter / Summer Research Internship
-DESCRIPTION:Stipend: Paid Fellowship / Varies | Eligibility: B.Tech / M.Tech / PhD Students | Link: https://www.ihub-awadh.in/
-URL:https://www.ihub-awadh.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-105-20261001@hemant2ai
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261001
-SUMMARY:[Apply Window] IIT Mandi - CCE Winter Technical & Research Internship
-DESCRIPTION:Stipend: Project-Based / Certificate | Eligibility: UG / PG Students | Link: https://cce.iitmandi.ac.in/
-URL:https://cce.iitmandi.ac.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:india-intern-106-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] IIT Guwahati - IITG Winter & Summer Departmental Research Internship
-DESCRIPTION:Stipend: Varies by Department / Project | Eligibility: UG / PG Students | Link: https://oes.iitg.ac.in/inp/
-URL:https://oes.iitg.ac.in/inp/
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//India-Internships-Hub//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:India Internships & IIT/IIM/Govt Deadlines
+BEGIN:VEVENT
+UID:india-intern-1-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Ministry of Corporate Affairs (Govt of India) - PM Internship Scheme
+DESCRIPTION:Stipend: INR 5000/month + INR 6000 Grant | Eligibility: Age 21-24 | Class 10+/ITI/Diploma/Grad (Not Full-Time Employed) | Link: https://pminternship.mca.gov.in
+URL:https://pminternship.mca.gov.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-3-20260401@hemant2ai
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260401
+SUMMARY:[Apply Window] MeitY (Govt of India) - Digital India Internship Scheme
+DESCRIPTION:Stipend: INR 10000/month | Eligibility: B.E./B.Tech/M.E./M.Tech/MCA/LLB (Min 60%) | Link: https://intern.meity.gov.in
+URL:https://intern.meity.gov.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-5-20261001@hemant2ai
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261001
+SUMMARY:[Apply Window] Reserve Bank of India (RBI) - RBI Summer Placement & Research Internship
+DESCRIPTION:Stipend: INR 20000 - 45000/month | Eligibility: PG / Integrated Masters / Finance & Econ Students | Link: https://opportunities.rbi.org.in
+URL:https://opportunities.rbi.org.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-6-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] ISRO (Department of Space) - ISRO Student Internship & Project Trainee Scheme
+DESCRIPTION:Stipend: Unpaid / Stipend varies by Center | Eligibility: B.E./B.Tech (6th Sem+) / M.E./M.Tech / M.Sc (CGPA 60%+) | Link: https://www.isro.gov.in
+URL:https://www.isro.gov.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-7-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] DRDO (Defence R&D) - DRDO Summer Research Internship
+DESCRIPTION:Stipend: Varies by Lab (Up to INR 5000/mo) | Eligibility: B.Tech/B.E./M.Sc Pre-Final & Final Year (Lab-wise) | Link: https://www.drdo.gov.in
+URL:https://www.drdo.gov.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-8-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] BARC (Bhabha Atomic Research Centre) - BARC Practical Training & Student Project
+DESCRIPTION:Stipend: Unpaid | Eligibility: B.E./B.Tech/M.Sc Final Year Students | Link: https://www.barc.gov.in
+URL:https://www.barc.gov.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-9-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] CSIR India - CSIR Summer Research Training Program (SRTP)
+DESCRIPTION:Stipend: Stipend / Certificate Varies | Eligibility: B.Sc/M.Sc/B.Tech/M.Tech Students | Link: https://www.csir.res.in
+URL:https://www.csir.res.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-13-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] National Informatics Centre (NIC) - NIC Summer Internship
+DESCRIPTION:Stipend: INR 10000/month | Eligibility: B.E./B.Tech/MCA/M.Sc CS Students | Link: https://www.nic.in
+URL:https://www.nic.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-14-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] CERT-In & CDAC - Cyber Security & Supercomputing Student Training
+DESCRIPTION:Stipend: Varies by Lab / Certificate | Eligibility: B.E./B.Tech/MCA/M.Tech Students | Link: https://www.cdac.in
+URL:https://www.cdac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-16-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] Bureau of Indian Standards (BIS) - BIS Standardization & Testing Internship
+DESCRIPTION:Stipend: Certificate + Lab Stipend Varies | Eligibility: B.Tech/B.E. 3rd/4th Year Students | Link: https://www.bis.gov.in
+URL:https://www.bis.gov.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-17-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Delhi - Summer Research Fellowship Programme (SRFP)
+DESCRIPTION:Stipend: INR 500/week + Free Hostel + AC Travel | Eligibility: Non-IIT B.Tech/B.E. (2+ yrs done) in Top 10 Rank | Link: https://srfp.iitd.ac.in/srf/login.php
+URL:https://srfp.iitd.ac.in/srf/login.php
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-18-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Madras - Summer Fellowship Programme (SFP)
+DESCRIPTION:Stipend: INR 6000/month (Typical) | Eligibility: 3rd Year B.E./B.Tech/B.Sc or 1st Year M.E./M.Tech/M.Sc/MBA | Link: https://sfp.iitm.ac.in/
+URL:https://sfp.iitm.ac.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-19-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] IIT Kanpur - SURGE (Students-Undergraduate Research Grant)
+DESCRIPTION:Stipend: INR 12500 - 15000 Total + Award | Eligibility: Non-IIT & IIT UG Students (Strong CPI) | Link: https://surge.iitk.ac.in
+URL:https://surge.iitk.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-20-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Roorkee - SPARK Summer Internship Programme
+DESCRIPTION:Stipend: INR 2500/week | Eligibility: Pre-Final Year UG (Min CGPA Cutoff Applies) | Link: https://spark.iitr.ac.in
+URL:https://spark.iitr.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-21-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] IIT Bombay - IIT Bombay Summer Research & E-Yantra (eYSI)
+DESCRIPTION:Stipend: Stipend / Competition Award Varies | Eligibility: B.Tech/B.E./M.Tech Students via Dept / e-Yantra | Link: https://portal.e-yantra.org/
+URL:https://portal.e-yantra.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-22-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Kharagpur - GRISHMA & Departmental Summer Internships
+DESCRIPTION:Stipend: Lab/Faculty Funded Varies | Eligibility: External & Internal UG/PG Students | Link: http://www.iitkgp.ac.in
+URL:http://www.iitkgp.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-23-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Guwahati - IITG Summer Research Internship
+DESCRIPTION:Stipend: Hostel + Lab Access (Dept Stipend Varies) | Eligibility: 3rd Year B.Tech/M.Sc Students | Link: https://www.iitg.ac.in
+URL:https://www.iitg.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-24-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Hyderabad - SURE (Summer Undergraduate Research Exposure)
+DESCRIPTION:Stipend: INR 15000 Total Fellowship | Eligibility: Non-IITH UG/M.Sc in Top 20% Class Rank | Link: https://iith.ac.in/research/SURE/
+URL:https://iith.ac.in/research/SURE/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-25-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Gandhinagar - SRIP (Summer Research Internship Program)
+DESCRIPTION:Stipend: INR 2000/week | Eligibility: UG/PG Students Across India | Link: https://srip.iitgn.ac.in/info/
+URL:https://srip.iitgn.ac.in/info/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-26-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT (BHU) Varanasi - IIT BHU Summer Research Internship
+DESCRIPTION:Stipend: Varies by Funded Project | Eligibility: UG/PG Students (Departmental Portals) | Link: https://www.iitbhu.ac.in
+URL:https://www.iitbhu.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-27-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] IIT Indore - IIT Indore Summer Internship Programme
+DESCRIPTION:Stipend: Varies by Faculty Grant | Eligibility: UG/PG Students Nationwide | Link: https://www.iiti.ac.in
+URL:https://www.iiti.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-28-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] IIT Ropar & IIT Mandi - Summer Research Internships (Joint/Dept)
+DESCRIPTION:Stipend: Hostel / Stipend Varies | Eligibility: Pre-Final Year Engineering & Science | Link: https://www.iitrpr.ac.in
+URL:https://www.iitrpr.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-29-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] IIT Patna & IIT Jodhpur - Summer Research & AI Lab Internships
+DESCRIPTION:Stipend: Hostel + Project Grant Varies | Eligibility: UG/PG Students Across India | Link: https://www.iitp.ac.in
+URL:https://www.iitp.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-30-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT (ISM) Dhanbad & IIT Tirupati - Summer Research Internship Scheme
+DESCRIPTION:Stipend: Hostel / Lab Access (Stipend Varies) | Eligibility: Pre-Final Year UG/PG Students | Link: https://www.iitism.ac.in
+URL:https://www.iitism.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-31-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] IIT Bhilai & IIT Palakkad - Summer Undergraduate Research Fellowship
+DESCRIPTION:Stipend: INR 5000/month (Typical) | Eligibility: 2nd/3rd Year B.Tech & M.Sc Students | Link: https://iitpkd.ac.in
+URL:https://iitpkd.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-32-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IISc Bangalore - IISc Summer Fellowship & CeNSE / CSA Internships
+DESCRIPTION:Stipend: INR 5000/month + Hostel & Travel | Eligibility: Top UG/PG Students in Science & Engineering | Link: https://www.csa.iisc.ac.in/event/narendra-summer-internship/
+URL:https://www.csa.iisc.ac.in/event/narendra-summer-internship/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-33-20261001@hemant2ai
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261001
+SUMMARY:[Apply Window] IAS-INSA-NASI - Science Academies Summer Research Fellowship
+DESCRIPTION:Stipend: Travel + Fellowship Support | Eligibility: UG (2nd yr+) / PG Students & Teachers | Link: https://webjapps.ias.ac.in/fellowship2026
+URL:https://webjapps.ias.ac.in/fellowship2026
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-34-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IISER Pune & IISER Kolkata - Summer Student Research Programme (SSRP)
+DESCRIPTION:Stipend: INR 5000/month (Typical) + Hostel | Eligibility: B.Sc / M.Sc / Integrated MS / B.Tech Students | Link: https://www.iiserpune.ac.in
+URL:https://www.iiserpune.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-35-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IISER Bhopal & IISER Mohali - Summer Research Internship Program
+DESCRIPTION:Stipend: Hostel + Project Stipend Varies | Eligibility: UG / PG Science & Engineering Students | Link: https://www.iiserb.ac.in
+URL:https://www.iiserb.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-36-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIIT Hyderabad - SRFP & R&D Summer Internship (CVIT/LTRC)
+DESCRIPTION:Stipend: INR 10000 - 20000/month (Lab Varies) | Eligibility: B.Tech/M.Tech Students | Link: https://www.iiit.ac.in/people/faculty
+URL:https://www.iiit.ac.in/people/faculty
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-37-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIIT Delhi & IIIT Bangalore - Summer Research Internship (SRIP)
+DESCRIPTION:Stipend: INR 5000 - 15000/month (Lab Varies) | Eligibility: External B.Tech/M.Tech/M.Sc Students | Link: https://www.iiitd.ac.in
+URL:https://www.iiitd.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-38-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] ISI Kolkata & CMI Chennai - Summer Internship in Stats / Math / CS
+DESCRIPTION:Stipend: Travel + Hostel / Fellowship Varies | Eligibility: B.Sc/M.Sc/B.Stat/B.Math/B.Tech Students | Link: https://www.isical.ac.in
+URL:https://www.isical.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-39-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] NIT Trichy & NIT Surathkal - NIT Summer Research Internships
+DESCRIPTION:Stipend: Certificate / Project Stipend Varies | Eligibility: External Engineering UG Students | Link: https://www.nitt.edu
+URL:https://www.nitt.edu
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-40-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] TIFR (Tata Institute of Fundamental Research) - VSRP (Visiting Students Research Programme)
+DESCRIPTION:Stipend: INR 7000/month + Return Train Fare + Hostel | Eligibility: Final Year B.Sc/M.Sc/B.Tech Students | Link: https://vsrp.ncra.tifr.res.in/
+URL:https://vsrp.ncra.tifr.res.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-44-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIM Kozhikode & IIM Lucknow - IIMK / IIML Research & Summer Internships
+DESCRIPTION:Stipend: Varies by Project Grant | Eligibility: UG/PG Students & Research Scholars | Link: https://www.iimk.ac.in
+URL:https://www.iimk.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-46-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] IIM Shillong & IIM Ranchi / Trichy - IIM Research Associate & Management Internships
+DESCRIPTION:Stipend: INR 15000 - 25000/month | Eligibility: UG/PG Graduates & Management Aspirants | Link: https://www.iimshillong.ac.in
+URL:https://www.iimshillong.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-48-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] ISB Hyderabad - ISB Research Fellowship & Pre-Doctoral RA
+DESCRIPTION:Stipend: INR 40000 - 65000/month | Eligibility: Final Year UG / Masters Graduates | Link: https://www.isb.edu
+URL:https://www.isb.edu
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-51-20260401@hemant2ai
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260401
+SUMMARY:[Apply Window] National Human Rights Commission (NHRC) - NHRC Summer & Winter Internship Programme
+DESCRIPTION:Stipend: INR 2000/month + Certificate | Eligibility: 3rd Year+ LLB / MA / MSW / Humanities Students | Link: https://nhrc.nic.in
+URL:https://nhrc.nic.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-52-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] PRS Legislative Research - LAMP Fellowship (Legislative Assistant to MP)
+DESCRIPTION:Stipend: INR 25000/month | Eligibility: Indian Graduates Under Age 25 (Any Stream) | Link: https://prsindia.org/lamp
+URL:https://prsindia.org/lamp
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-53-20260501@hemant2ai
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260501
+SUMMARY:[Apply Window] Law Commission of India - Law Commission Internship Programme
+DESCRIPTION:Stipend: Unpaid | Eligibility: Law Students (3-Yr & 5-Yr LLB Programs) | Link: https://lawcommissionofindia.nic.in
+URL:https://lawcommissionofindia.nic.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-54-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IDC IIT Bombay - IDC Summer Design Internship & Portfolio Track
+DESCRIPTION:Stipend: Stipend Varies by Studio/Project | Eligibility: B.Des / M.Des / Visual Design Students | Link: https://www.idc.iitb.ac.in
+URL:https://www.idc.iitb.ac.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-55-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] NID Ahmedabad & IISc CPDM - Design Research & Product Design Internships
+DESCRIPTION:Stipend: Varies by Faculty Lab | Eligibility: Design & Engineering Students | Link: https://www.nid.edu
+URL:https://www.nid.edu
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-56-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Flipkart & Razorpay APM Programs - Associate Product Manager (APM) Internships
+DESCRIPTION:Stipend: INR 75000 - 100000/month | Eligibility: Pre-Final / Final Year Any Stream (Strong Product Sense) | Link: https://www.flipkartcareers.com/#!/joblist
+URL:https://www.flipkartcareers.com/#!/joblist
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-57-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] Google - Google Summer of Code (GSoC)
+DESCRIPTION:Stipend: USD 1500 - 3000 (India PPP Adjusted) | Eligibility: Students & Open-Source Beginners (18+) | Link: https://summerofcode.withgoogle.com
+URL:https://summerofcode.withgoogle.com
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-58-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] Linux Foundation - LFX Mentorship Program
+DESCRIPTION:Stipend: USD 3000 (India Stipend Tier) | Eligibility: All Students & Aspiring Kernel/Cloud Devs | Link: https://lfx.linuxfoundation.org/tools/mentorship
+URL:https://lfx.linuxfoundation.org/tools/mentorship
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-59-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] Software Freedom Conservancy - Outreachy Internship
+DESCRIPTION:Stipend: USD 7000 Total (3 Months) | Eligibility: Underrepresented Groups in Tech Globally | Link: https://www.outreachy.org
+URL:https://www.outreachy.org
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-60-20260401@hemant2ai
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260401
+SUMMARY:[Apply Window] C4GT (Code for GovTech) - Code for GovTech Dedicated Mentoring Program
+DESCRIPTION:Stipend: INR 100000 Total Stipend (~2 months) | Eligibility: College Students & Fresh Graduates (Coding) | Link: https://www.codeforgovtech.in
+URL:https://www.codeforgovtech.in
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-61-20260601@hemant2ai
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260601
+SUMMARY:[Apply Window] Amazon India - Amazon ML Summer School
+DESCRIPTION:Stipend: Free Bootcamp + PPO/Intern Test Pathway | Eligibility: B.E./B.Tech/M.Tech/PhD (Pre-Final & Final Yr India) | Link: https://amazonmlsummerschoolindia.splashthat.com
+URL:https://amazonmlsummerschoolindia.splashthat.com
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-62-20260701@hemant2ai
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260701
+SUMMARY:[Apply Window] Flipkart - Flipkart GRiD Campus Challenge
+DESCRIPTION:Stipend: INR 100000+/month Internships + Prizes | Eligibility: All Engineering Students Across India | Link: https://unstop.com/o/Flipkart
+URL:https://unstop.com/o/Flipkart
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-63-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] GitHub - GitHub Campus Experts
+DESCRIPTION:Stipend: GitHub Swag + Conference Funding + Network | Eligibility: Students 18+ (At Least 1 Yr Left in Degree) | Link: https://education.github.com/experts
+URL:https://education.github.com/experts
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-65-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Summer of Bitcoin - Summer of Bitcoin Global Internship
+DESCRIPTION:Stipend: USD 3000 (BTC Stipend) | Eligibility: University Students Worldwide | Link: https://www.summerofbitcoin.org
+URL:https://www.summerofbitcoin.org
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-66-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Uber India - Uber HackTag & She++ Campus Program
+DESCRIPTION:Stipend: INR 125000 - 150000/month (Interns) | Eligibility: Engineering Students Nationwide | Link: https://www.uber.com/in/en/careers/teams/university
+URL:https://www.uber.com/in/en/careers/teams/university
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-67-20260701@hemant2ai
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260701
+SUMMARY:[Apply Window] Myntra & Walmart India - HackerRamp & Walmart Sparkplug Challenge
+DESCRIPTION:Stipend: INR 80000 - 120000/month Internships | Eligibility: All Engineering Campuses Across India | Link: https://unstop.com/o/Myntra
+URL:https://unstop.com/o/Myntra
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-68-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Google India - STEP Internship / Software Engineering Intern / Girl Hackathon
+DESCRIPTION:Stipend: INR 100000 - 125000/month + Relocation | Eligibility: 1st/2nd Yr (STEP) & 3rd Yr B.Tech (SWE) | Link: https://www.google.com/about/careers/applications/students
+URL:https://www.google.com/about/careers/applications/students
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-69-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Microsoft India - Microsoft Explore / Software Engineer Intern
+DESCRIPTION:Stipend: INR 100000 - 125000/month | Eligibility: 2nd/3rd Yr B.Tech/M.Tech Students | Link: https://careers.microsoft.com/students
+URL:https://careers.microsoft.com/students
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-70-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Adobe India - Adobe Research Intern & SheCodes
+DESCRIPTION:Stipend: INR 100000/month | Eligibility: B.Tech/M.Tech/PhD Students | Link: https://www.adobe.com/in/careers/university.html
+URL:https://www.adobe.com/in/careers/university.html
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-71-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] NVIDIA India - NVIDIA Hardware & Deep Learning Intern
+DESCRIPTION:Stipend: INR 75000 - 110000/month | Eligibility: 3rd/Final Yr B.Tech/M.Tech ECE & CSE | Link: https://www.nvidia.com/en-us/careers/university-recruiting/
+URL:https://www.nvidia.com/en-us/careers/university-recruiting/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-72-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Qualcomm & Texas Instruments India - Hardware / Embedded / VLSI Summer Intern
+DESCRIPTION:Stipend: INR 45000 - 75000/month | Eligibility: Pre-Final Year ECE/EEE/VLSI M.Tech | Link: https://www.qualcomm.com/company/careers/students/india
+URL:https://www.qualcomm.com/company/careers/students/india
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-73-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Atlassian India - Atlassian Software Engineering Intern
+DESCRIPTION:Stipend: INR 130000/month (Typical) | Eligibility: Pre-Final Year Engineering Students | Link: https://www.atlassian.com/company/careers/students
+URL:https://www.atlassian.com/company/careers/students
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-75-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Sprinklr & Intuit India - Product Engineering Summer Intern
+DESCRIPTION:Stipend: INR 100000 - 180000/month | Eligibility: Pre-Final Year Engineering Students | Link: https://www.intuit.com/careers/students
+URL:https://www.intuit.com/careers/students
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-76-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Goldman Sachs India - Summer Analyst & Engineering Campus Hiring
+DESCRIPTION:Stipend: INR 100000 - 150000/month | Eligibility: Pre-Final Year B.Tech / M.Tech / Finance | Link: https://www.goldmansachs.com/careers/students
+URL:https://www.goldmansachs.com/careers/students
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-77-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] JPMorgan Chase India - Code for Good & Software Engineer Program (SEP)
+DESCRIPTION:Stipend: INR 75000+/month | Eligibility: Pre-Final Year Engineering Students | Link: https://careers.jpmorgan.com/global/en/students/programs
+URL:https://careers.jpmorgan.com/global/en/students/programs
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-78-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] DE Shaw & Tower Research India - Quant / Systems Developer Intern
+DESCRIPTION:Stipend: INR 150000 - 250000/month | Eligibility: Top Algorithmic Coders (CS/Math) | Link: https://www.deshawindia.com/careers
+URL:https://www.deshawindia.com/careers
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-79-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Morgan Stanley & American Express India - Technology & Risk Summer Analyst
+DESCRIPTION:Stipend: INR 80000 - 110000/month | Eligibility: Pre-Final Year Engineering / Quant Students | Link: https://www.morganstanley.com/people-calendar/students-graduates
+URL:https://www.morganstanley.com/people-calendar/students-graduates
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-80-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Tata Steel / L&T / Reliance - Core Engineering Graduate & Summer Trainee
+DESCRIPTION:Stipend: INR 15000 - 35000/month | Eligibility: Pre-Final Year Core Engineering Students | Link: https://www.tatasteel.com/careers/
+URL:https://www.tatasteel.com/careers/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-81-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] BCG / Bain / McKinsey India - Summer Associate / Junior Consulting Intern
+DESCRIPTION:Stipend: INR 120000 - 200000/month | Eligibility: IIM / Top UG Commerce / Engineering Students | Link: https://careers.bcg.com/students
+URL:https://careers.bcg.com/students
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-82-20260901@hemant2ai
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260901
+SUMMARY:[Apply Window] ITC Limited - ITC Interrobang & KITES Summer Internship
+DESCRIPTION:Stipend: INR 40000 - 150000/month | Eligibility: Pre-Final Year Engineering & MBA Students | Link: https://www.itcportal.com/careers
+URL:https://www.itcportal.com/careers
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-87-20260701@hemant2ai
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260701
+SUMMARY:[Apply Window] Mitacs (Canada) - Mitacs Globalink Research Internship (India Eligible)
+DESCRIPTION:Stipend: Fully Funded (Airfare + Housing + Stipend) | Eligibility: Pre-Final Year UG / Integrated Master's (India) | Link: https://www.mitacs.ca/our-programs/globalink-research-internship-students/
+URL:https://www.mitacs.ca/our-programs/globalink-research-internship-students/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-88-20260901@hemant2ai
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260901
+SUMMARY:[Apply Window] DAAD (Germany) - DAAD WISE (Working Internships in Science & Engineering)
+DESCRIPTION:Stipend: EUR 934/month + Travel Subsidy | Eligibility: Indian UG/Dual-Degree (5th-8th Sem, >= 8.5 CGPA) | Link: https://www.daad.de/en/
+URL:https://www.daad.de/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-89-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] CERN (Switzerland) - CERN Summer Student Programme
+DESCRIPTION:Stipend: CHF 90/day + Travel Allowance | Eligibility: UG / Master's Students (3+ Years Completed) | Link: https://careers.cern/summer
+URL:https://careers.cern/summer
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-90-20261101@hemant2ai
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261101
+SUMMARY:[Apply Window] ETH Zurich - ETH Zurich Summer Research Fellowship (CS / Math)
+DESCRIPTION:Stipend: CHF 1,750/month + Travel & Housing | Eligibility: UG / Master's Students Worldwide | Link: https://inf.ethz.ch/studies/summer-research-fellowship.html
+URL:https://inf.ethz.ch/studies/summer-research-fellowship.html
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-91-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] EPFL (Switzerland) - EPFL Summer Research Program (Life Sciences)
+DESCRIPTION:Stipend: CHF 3,600 (2 Months) + Housing & Travel | Eligibility: UG Students (Life Sciences / Bio / CS) | Link: https://www.epfl.ch/schools/sv/education/summer-research-program/
+URL:https://www.epfl.ch/schools/sv/education/summer-research-program/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-92-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Campus France / Embassy of France - Charpak Lab Scholarship (Summer Research in France)
+DESCRIPTION:Stipend: EUR 860/month + Visa Fee Waiver | Eligibility: Indian UG / Master's Students | Link: https://www.inde.campusfrance.org/charpak-lab-scholarship
+URL:https://www.inde.campusfrance.org/charpak-lab-scholarship
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-93-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] OIST (Japan) - OIST Research Internship Program
+DESCRIPTION:Stipend: JPY 2,400/day + Airfare & Housing | Eligibility: UG / Master's / Recent Graduates | Link: https://admissions.oist.jp/oist-research-internship-program-description
+URL:https://admissions.oist.jp/oist-research-internship-program-description
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-96-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] World Bank Group - World Bank Group Internship Program
+DESCRIPTION:Stipend: Paid Hourly + Travel Allowance | Eligibility: UG / Master's / PhD Students | Link: https://www.worldbank.org/en/about/careers/programs-and-internships
+URL:https://www.worldbank.org/en/about/careers/programs-and-internships
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-98-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] International Monetary Fund (IMF) - IMF Fund Internship Program (FIP)
+DESCRIPTION:Stipend: Paid Competitive Salary + Airfare & Housing | Eligibility: Master's / PhD Students | Link: https://www.imf.org/en/About/Recruitment
+URL:https://www.imf.org/en/About/Recruitment
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-99-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Asian Development Bank (ADB) - ADB Internship Program
+DESCRIPTION:Stipend: Paid Daily Stipend + Airfare | Eligibility: Master's / PhD Students (Member Countries incl. India) | Link: https://www.adb.org/work-with-us/careers
+URL:https://www.adb.org/work-with-us/careers
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-100-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Bombay - FOSSEE Winter & Summer Open-Source Internship
+DESCRIPTION:Stipend: Paid Fellowship / Certificate | Eligibility: UG / PG Engineering & Science Students | Link: https://fossee.in/
+URL:https://fossee.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-101-20260901@hemant2ai
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260901
+SUMMARY:[Apply Window] IIT Kanpur - IITK-RISE (Winter / Virtual Research Internship)
+DESCRIPTION:Stipend: Varies / Mentored Research | Eligibility: UG / PG Students (CGPA >= 7.5) | Link: https://iitk.ac.in/oir/iitk-rise
+URL:https://iitk.ac.in/oir/iitk-rise
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-102-20261001@hemant2ai
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261001
+SUMMARY:[Apply Window] IIT Roorkee - E&ICT Academy Winter Training & Internship
+DESCRIPTION:Stipend: Project-Based / Training | Eligibility: B.Tech / M.Tech / BCA / MCA Students | Link: https://eict.iitr.ac.in/
+URL:https://eict.iitr.ac.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-103-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] IIT Delhi - GIPEDI Winter & Summer Research Internship
+DESCRIPTION:Stipend: Varies / Mentored Project | Eligibility: UG / PG Engineering & Design Students | Link: https://gipedi.iitd.ac.in/
+URL:https://gipedi.iitd.ac.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-104-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Ropar - iHub-AWaDH & sAIDE Winter / Summer Research Internship
+DESCRIPTION:Stipend: Paid Fellowship / Varies | Eligibility: B.Tech / M.Tech / PhD Students | Link: https://www.ihub-awadh.in/
+URL:https://www.ihub-awadh.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-105-20261001@hemant2ai
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261001
+SUMMARY:[Apply Window] IIT Mandi - CCE Winter Technical & Research Internship
+DESCRIPTION:Stipend: Project-Based / Certificate | Eligibility: UG / PG Students | Link: https://cce.iitmandi.ac.in/
+URL:https://cce.iitmandi.ac.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-intern-106-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] IIT Guwahati - IITG Winter & Summer Departmental Research Internship
+DESCRIPTION:Stipend: Varies by Department / Project | Eligibility: UG / PG Students | Link: https://oes.iitg.ac.in/inp/
+URL:https://oes.iitg.ac.in/inp/
+END:VEVENT
+END:VCALENDAR
