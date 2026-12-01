@@ -439,17 +439,20 @@ function catBadge(cat) {
   if (cat.includes("Finance")) return "p-fin";
   return "p-priv";
 }
-function statusBadge(st) { return st === "Open Now" ? "p-open" : (st === "Rolling" ? "p-roll" : "p-seas"); }
+function statusBadge(st, o) {
+  if (o && o.Source === "Curated" && o.Status === "Open Now" && !/^\d{4}-\d{2}-\d{2}$/.test(o.Deadline || "")) return "p-seas";
+  return st === "Open Now" ? "p-open" : (st === "Rolling" ? "p-roll" : "p-seas");
+}
 function displayStatus(o) {
-  if (o.Source === "Curated" && o.Status === "Open Now") return "Est. Window (Verify)";
+  if (o.Source === "Curated" && o.Status === "Open Now" && !/^\d{4}-\d{2}-\d{2}$/.test(o.Deadline || "")) return "Seasonal (Check Portal)";
   return o.Status;
 }
 
 function matchesChip(o) {
   const c = o.Category || "";
   if (activeChip === "all") return true;
-  if (activeChip === "direct") return ["Greenhouse","Lever","Ashby","SmartRecruiters","SimplifyJobs","Workable","Recruitee","Remotive"].includes(o.Source);
-  if (activeChip === "open") return o.Status === "Open Now" || o.Status === "Rolling";
+  if (activeChip === "direct") return DIRECT_SOURCES.includes(o.Source);
+  if (activeChip === "open") return DIRECT_SOURCES.includes(o.Source) || o.Status === "Rolling" || (o.Status === "Open Now" && /^\d{4}-\d{2}-\d{2}$/.test(o.Deadline || ""));
   if (activeChip === "india_only") {
     const loc = (o.Location || "").toLowerCase();
     return !/(canada|germany|switzerland|france|japan|saudi arabia|washington dc|manila)/i.test(loc);
@@ -586,7 +589,7 @@ function renderPortal() {
         <td><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span></td>
         <td>${esc(o.Location)}<span class="small-sub">${esc(o.Mode)}</span></td>
         <td><strong>${esc(o["Open Window"])}</strong><span class="small-sub">${esc(o.Stipend)}</span></td>
-        <td><span class="pill ${statusBadge(o.Status)}">${esc(displayStatus(o))}</span><span class="small-sub">${isDirect ? "Live ATS Role" : `Link Checked ${esc(o["Last Verified"] || "N/A")}`}</span></td>
+        <td><span class="pill ${statusBadge(o.Status, o)}">${esc(displayStatus(o))}</span><span class="small-sub">${isDirect ? "Live ATS Role" : `Link Checked ${esc(o["Last Verified"] || "N/A")}`}</span></td>
         <td style="white-space:nowrap">
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
           <button class="btn btn-sm ${isApplied ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Applied')">${isApplied ? "Applied ✓" : "Applied"}</button>
@@ -608,7 +611,7 @@ function renderPortal() {
     const isDirect = DIRECT_SOURCES.includes(o.Source);
     return `
       <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="pill ${statusBadge(o.Status)}">${esc(displayStatus(o))}</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="pill ${statusBadge(o.Status, o)}">${esc(displayStatus(o))}</span></div>
         <h3 style="margin:8px 0 4px;font-size:1rem">${esc(o.Organization)} — ${esc(o["Program/Role"])}</h3>
         <span class="small-sub">${esc(o.Location)} (${esc(o.Mode)}) • Window: ${esc(o["Open Window"])}</span>
         <span class="small-sub" style="color:var(--green);margin-top:4px">${esc(o.Stipend)}</span>
@@ -685,6 +688,9 @@ const MONTH_PLAYBOOK = {
 
 function seasonalityLabel(o) {
   if (o.Status === "Rolling") return "Rolling (Year-Round)";
+  if (o.Source === "Curated" && o.Status === "Open Now" && !/^\d{4}-\d{2}-\d{2}$/.test(o.Deadline || "")) {
+    return `Est. Window (${o["Open Window"]})`;
+  }
   if (o.Status === "Open Now") return `Open Now (${o["Open Window"]})`;
   const firstM = (o.open_months && o.open_months.length) ? MONTHS[o.open_months[0] - 1] : "";
   return firstM ? `Opens ${firstM} (${o["Open Window"]})` : o.Status;
@@ -736,7 +742,7 @@ function renderCalendar() {
       <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px">
         <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap">
           <span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span>
-          <span class="pill ${statusBadge(o.Status)}">${esc(seasonalityLabel(o))}</span>
+          <span class="pill ${statusBadge(o.Status, o)}">${esc(seasonalityLabel(o))}</span>
         </div>
         <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}</div>
         <span class="small-sub">Window: ${esc(o["Open Window"])} | Loc: ${esc(o.Location)} | Stipend: ${esc(o.Stipend)} | Verified: ${esc(o["Last Verified"] || "N/A")}</span>
@@ -821,7 +827,9 @@ fetch("data/india_internships.json")
     const c = d.category_counts || {}, st = d.status_counts || {};
     document.getElementById("kpi-total").textContent = d.total || allOpps.length;
     document.getElementById("kpi-paid").textContent = d.paid_count || 0;
-    document.getElementById("kpi-open").textContent = (st["Open Now"] || 0) + (st["Rolling"] || 0);
+    const liveCount = allOpps.filter(o => DIRECT_SOURCES.includes(o.Source)).length;
+    const rollingCount = allOpps.filter(o => !DIRECT_SOURCES.includes(o.Source) && o.Status === "Rolling").length;
+    document.getElementById("kpi-open").textContent = `${liveCount} Live + ${rollingCount} Rolling`;
     document.getElementById("kpi-govt-acad").textContent = (c["Government & PSU"] || 0) + (c["IIT / IISc / NIT Research"] || 0) + (c["IIM & Management"] || 0);
     document.getElementById("last-updated").textContent = `Updated ${(d.generated_at || "").slice(0, 10)}`;
 
