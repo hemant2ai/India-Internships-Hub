@@ -5,7 +5,7 @@
 A centralized, **auto-updating open-source hub** covering **Government & PSU Schemes, IIT/IISc/NIT Research Fellowships, IIM & Management Assistantships, Global Student Programs (India-Eligible), Private Tech Startups/MNCs, Finance & Core Engineering** — built with zero pip dependencies.
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-11-30T06:34:42Z` • **102 Opportunities Tracked** • **95 Paid / Funded** • **48 Open / Rolling Right Now**_
+_Last auto-sync: `2026-12-01T01:14:44Z` • **100 Opportunities Tracked** • **93 Paid / Funded** • **37 Open / Rolling Right Now**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -21,7 +21,7 @@ _Last auto-sync: `2026-11-30T06:34:42Z` • **102 Opportunities Tracked** • **
 | **Law & Public Policy** | 5 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
 | **Design & Product** | 3 | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |
 | **Student Programs & Fellowships** | 11 | GSoC, LFX, Outreachy, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |
-| **Private Tech** | 28 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
+| **Private Tech** | 26 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
 | **Finance & Consulting** | 7 | Goldman Sachs, JPMorgan CFG, D.E. Shaw, Morgan Stanley, BCG/Bain/McKinsey, Tata Steel / L&T / ITC |
 <!-- CATEGORY_BREAKDOWN:END -->
 
@@ -100,7 +100,7 @@ python -m unittest discover -s tests -v
 | `IIT / IISc / NIT Research` | **IIT (ISM) Dhanbad & IIT Tirupati** | Summer Research Internship Scheme | Feb - Apr | Hostel / Lab Access (Stipend Varies) | `Seasonal Window` | [Program Portal](https://www.iitism.ac.in) |
 | `IIT / IISc / NIT Research` | **IIT Bhilai & IIT Palakkad** | Summer Undergraduate Research Fellowship | Mar - Apr | INR 5000/month (Typical) | `Seasonal Window` | [Program Portal](https://iitpkd.ac.in) |
 | `IIT / IISc / NIT Research` | **IISc Bangalore** | IISc Summer Fellowship & CeNSE / CSA Internships | Feb - Mar | INR 5000/month + Hostel & Travel | `Seasonal Window` | [Program Portal](https://www.csa.iisc.ac.in/event/narendra-summer-internship/) |
-| `IIT / IISc / NIT Research` | **IAS-INSA-NASI** | Science Academies Summer Research Fellowship | Oct - Nov | Travel + Fellowship Support | `Open Now` | [Program Portal](https://webjapps.ias.ac.in/fellowship2026) |
+| `IIT / IISc / NIT Research` | **IAS-INSA-NASI** | Science Academies Summer Research Fellowship | Oct - Nov | Travel + Fellowship Support | `Seasonal Window` | [Program Portal](https://webjapps.ias.ac.in/fellowship2026) |
 | `IIT / IISc / NIT Research` | **IISER Pune & IISER Kolkata** | Summer Student Research Programme (SSRP) | Feb - Mar | INR 5000/month (Typical) + Hostel | `Seasonal Window` | [Program Portal](https://www.iiserpune.ac.in) |
 | `IIT / IISc / NIT Research` | **IISER Bhopal & IISER Mohali** | Summer Research Internship Program | Feb - Mar | Hostel + Project Stipend Varies | `Seasonal Window` | [Program Portal](https://www.iiserb.ac.in) |
 | `IIT / IISc / NIT Research` | **IIIT Hyderabad** | SRFP & R&D Summer Internship (CVIT/LTRC) | Feb - Apr | INR 10000 - 20000/month (Lab Varies) | `Seasonal Window` | [Program Portal](https://www.iiit.ac.in/people/faculty) |
@@ -115,7 +115,7 @@ python -m unittest discover -s tests -v
 | `IIM & Management` | **IIM Indore & IIM Udaipur** | Research Assistantship & IPM Summer Programs | Rolling | INR 15000 - 30000/month | `Rolling` | [Program Portal](https://www.iimidr.ac.in) |
 | `IIM & Management` | **IIM Shillong & IIM Ranchi / Trichy** | IIM Research Associate & Management Internships | Jan - Apr | INR 15000 - 25000/month | `Seasonal Window` | [Program Portal](https://www.iimshillong.ac.in) |
 | `IIM & Management` | **XLRI & MDI Gurgaon** | Research Assistantship & Policy Lab Internships | Rolling | INR 15000 - 30000/month | `Rolling` | [Program Portal](https://xlri.ac.in) |
-| `IIM & Management` | **ISB Hyderabad** | ISB Research Fellowship & Pre-Doctoral RA | Dec - Mar | INR 40000 - 65000/month | `Seasonal Window` | [Program Portal](https://www.isb.edu) |
+| `IIM & Management` | **ISB Hyderabad** | ISB Research Fellowship & Pre-Doctoral RA | Dec - Mar | INR 40000 - 65000/month | `Open Now` | [Program Portal](https://www.isb.edu) |
 | `Law & Public Policy` | **Supreme Court of India** | Law Clerk-cum-Research Associate & Summer Intern | Year-Round / Spring | INR 20000 - 80000/month (Clerk Role) | `Seasonal Window` | [Program Portal](https://main.sci.gov.in) |
 | `Law & Public Policy` | **Competition Commission of India (CCI)** | CCI Internship Programme | Monthly Terms | Unpaid / Honorarium Varies | `Rolling` | [Program Portal](https://www.cci.gov.in) |
 | `Law & Public Policy` | **National Human Rights Commission (NHRC)** | NHRC Summer & Winter Internship Programme | Apr - Jun & Nov - Dec | INR 2000/month + Certificate | `Open Now` | [Program Portal](https://nhrc.nic.in) |
@@ -123,7 +123,7 @@ python -m unittest discover -s tests -v
 | `Law & Public Policy` | **Law Commission of India** | Law Commission Internship Programme | Summer (May-Jun) & Winter | Unpaid | `Seasonal Window` | [Program Portal](https://lawcommissionofindia.nic.in) |
 | `Design & Product` | **IDC IIT Bombay** | IDC Summer Design Internship & Portfolio Track | Feb - Apr | Stipend Varies by Studio/Project | `Seasonal Window` | [Program Portal](https://www.idc.iitb.ac.in) |
 | `Design & Product` | **NID Ahmedabad & IISc CPDM** | Design Research & Product Design Internships | Feb - Apr | Varies by Faculty Lab | `Seasonal Window` | [Program Portal](https://www.nid.edu) |
-| `Design & Product` | **Flipkart & Razorpay APM Programs** | Associate Product Manager (APM) Internships | Aug - Nov | INR 75000 - 100000/month | `Open Now` | [Program Portal](https://www.flipkartcareers.com) |
+| `Design & Product` | **Flipkart & Razorpay APM Programs** | Associate Product Manager (APM) Internships | Aug - Nov | INR 75000 - 100000/month | `Seasonal Window` | [Program Portal](https://www.flipkartcareers.com) |
 | `Student Programs & Fellowships` | **Google** | Google Summer of Code (GSoC) | Mar - Apr | USD 1500 - 3000 (India PPP Adjusted) | `Seasonal Window` | [Program Portal](https://summerofcode.withgoogle.com) |
 | `Student Programs & Fellowships` | **Linux Foundation** | LFX Mentorship Program | 3 Cohorts/Yr (Feb/Jun/Sep) | USD 3000 (India Stipend Tier) | `Seasonal Window` | [Program Portal](https://lfx.linuxfoundation.org/tools/mentorship) |
 | `Student Programs & Fellowships` | **Software Freedom Conservancy** | Outreachy Internship | Feb & Aug Cohorts | USD 7000 Total (3 Months) | `Seasonal Window` | [Program Portal](https://www.outreachy.org) |
@@ -135,21 +135,21 @@ python -m unittest discover -s tests -v
 | `Student Programs & Fellowships` | **Summer of Bitcoin** | Summer of Bitcoin Global Internship | Jan - Mar | USD 3000 (BTC Stipend) | `Seasonal Window` | [Program Portal](https://www.summerofbitcoin.org) |
 | `Student Programs & Fellowships` | **Uber India** | Uber HackTag & She++ Campus Program | Jan - Mar | INR 125000 - 150000/month (Interns) | `Seasonal Window` | [Program Portal](https://www.uber.com/in/en/careers/teams/university) |
 | `Student Programs & Fellowships` | **Myntra & Walmart India** | HackerRamp & Walmart Sparkplug Challenge | Jul - Sep | INR 80000 - 120000/month Internships | `Seasonal Window` | [Program Portal](https://unstop.com/o/Myntra) |
-| `Private Tech` | **Google India** | STEP Internship / Software Engineering Intern / Girl Hackathon | Aug - Nov & Jan | INR 100000 - 125000/month + Relocation | `Open Now` | [Program Portal](https://www.google.com/about/careers/applications/students) |
-| `Private Tech` | **Microsoft India** | Microsoft Explore / Software Engineer Intern | Aug - Nov | INR 100000 - 125000/month | `Open Now` | [Program Portal](https://careers.microsoft.com/students) |
+| `Private Tech` | **Google India** | STEP Internship / Software Engineering Intern / Girl Hackathon | Aug - Nov & Jan | INR 100000 - 125000/month + Relocation | `Seasonal Window` | [Program Portal](https://www.google.com/about/careers/applications/students) |
+| `Private Tech` | **Microsoft India** | Microsoft Explore / Software Engineer Intern | Aug - Nov | INR 100000 - 125000/month | `Seasonal Window` | [Program Portal](https://careers.microsoft.com/students) |
 | `Private Tech` | **Adobe India** | Adobe Research Intern & SheCodes | Sep - Jan | INR 100000/month | `Open Now` | [Program Portal](https://www.adobe.com/in/careers/university.html) |
 | `Private Tech` | **NVIDIA India** | NVIDIA Hardware & Deep Learning Intern | Aug - Feb | INR 75000 - 110000/month | `Open Now` | [Program Portal](https://www.nvidia.com/en-in/about-nvidia/careers/university-recruiting) |
 | `Private Tech` | **Qualcomm & Texas Instruments India** | Hardware / Embedded / VLSI Summer Intern | Aug - Jan | INR 45000 - 75000/month | `Open Now` | [Program Portal](https://www.qualcomm.com/company/careers/students) |
 | `Private Tech` | **Atlassian India** | Atlassian Software Engineering Intern | Aug - Oct | INR 130000/month (Typical) | `Seasonal Window` | [Program Portal](https://www.atlassian.com/company/careers/students) |
 | `Private Tech` | **Zerodha & Razorpay India** | Zerodha Tech / Razorpay FTX Internship | Year-Round | INR 40000 - 75000/month | `Rolling` | [Program Portal](https://razorpay.com/careers/) |
-| `Private Tech` | **Sprinklr & Intuit India** | Product Engineering Summer Intern | Aug - Nov | INR 100000 - 180000/month | `Open Now` | [Program Portal](https://www.intuit.com/careers/students) |
-| `Finance & Consulting` | **Goldman Sachs India** | Summer Analyst & Engineering Campus Hiring | Aug - Nov | INR 100000 - 150000/month | `Open Now` | [Program Portal](https://www.goldmansachs.com/careers/students) |
+| `Private Tech` | **Sprinklr & Intuit India** | Product Engineering Summer Intern | Aug - Nov | INR 100000 - 180000/month | `Seasonal Window` | [Program Portal](https://www.intuit.com/careers/students) |
+| `Finance & Consulting` | **Goldman Sachs India** | Summer Analyst & Engineering Campus Hiring | Aug - Nov | INR 100000 - 150000/month | `Seasonal Window` | [Program Portal](https://www.goldmansachs.com/careers/students) |
 | `Finance & Consulting` | **JPMorgan Chase India** | Code for Good & Software Engineer Program (SEP) | Jan - Mar (CFG) | INR 75000+/month | `Seasonal Window` | [Program Portal](https://careers.jpmorgan.com/global/en/students/programs) |
-| `Finance & Consulting` | **DE Shaw & Tower Research India** | Quant / Systems Developer Intern | Aug - Nov | INR 150000 - 250000/month | `Open Now` | [Program Portal](https://www.deshawindia.com/careers) |
-| `Finance & Consulting` | **Morgan Stanley & American Express India** | Technology & Risk Summer Analyst | Aug - Nov | INR 80000 - 110000/month | `Open Now` | [Program Portal](https://www.morganstanley.com/people-opportunities/students-and-graduates) |
+| `Finance & Consulting` | **DE Shaw & Tower Research India** | Quant / Systems Developer Intern | Aug - Nov | INR 150000 - 250000/month | `Seasonal Window` | [Program Portal](https://www.deshawindia.com/careers) |
+| `Finance & Consulting` | **Morgan Stanley & American Express India** | Technology & Risk Summer Analyst | Aug - Nov | INR 80000 - 110000/month | `Seasonal Window` | [Program Portal](https://www.morganstanley.com/people-opportunities/students-and-graduates) |
 | `Finance & Consulting` | **Tata Steel / L&T / Reliance** | Core Engineering Graduate & Summer Trainee | Jan - Apr | INR 15000 - 35000/month | `Seasonal Window` | [Program Portal](https://www.tatasteel.com/careers) |
-| `Finance & Consulting` | **BCG / Bain / McKinsey India** | Summer Associate / Junior Consulting Intern | Aug - Nov | INR 120000 - 200000/month | `Open Now` | [Program Portal](https://careers.bcg.com/students) |
-| `Finance & Consulting` | **ITC Limited** | ITC Interrobang & KITES Summer Internship | Sep - Nov | INR 40000 - 150000/month | `Open Now` | [Program Portal](https://www.itcportal.com/careers) |
+| `Finance & Consulting` | **BCG / Bain / McKinsey India** | Summer Associate / Junior Consulting Intern | Aug - Nov | INR 120000 - 200000/month | `Seasonal Window` | [Program Portal](https://careers.bcg.com/students) |
+| `Finance & Consulting` | **ITC Limited** | ITC Interrobang & KITES Summer Internship | Sep - Nov | INR 40000 - 150000/month | `Seasonal Window` | [Program Portal](https://www.itcportal.com/careers) |
 | `Private Tech` | **Groww** | Content - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://job-boards.eu.greenhouse.io/groww/jobs/5049076101) |
 | `Private Tech` | **Rubrik** | ENG Project/ Program - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514) |
 | `Private Tech` | **Rubrik** | Product Management Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
@@ -158,14 +158,12 @@ python -m unittest discover -s tests -v
 | `Private Tech` | **TrueFoundry** | Frontend Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008) |
 | `Private Tech` | **Paytm** | Intern - Talent Acquisition | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805) |
 | `Private Tech` | **Paytm** | Intern- HR Onboarding | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/0ecd9d93-e4f3-4dd0-a22e-852fec9b6e02) |
-| `Private Tech` | **Paytm** | Intern-Talent Acquisition | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/9d497980-2032-440c-8bac-63fb53938acc) |
 | `Private Tech` | **Paytm** | Learning Experience Design Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80) |
 | `Private Tech` | **Paytm** | Talent  Acquisition Internship | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e) |
 | `Private Tech` | **Paytm** | Talent Acquisition Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c) |
 | `Private Tech` | **Paytm** | Talent Acquisition Intern - Bangalore | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af) |
 | `Private Tech` | **Paytm** | Talent Acquisition Intern - IT Recruitment | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7) |
 | `Private Tech` | **Paytm** | Talent Acquisition Intern- Product  hiring | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1) |
-| `Private Tech` | **FamPay** | Backend Engineering Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc) |
 | `Private Tech` | **FamPay** | People Operations Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5) |
 | `Private Tech` | **FamPay** | Security Engineer Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24) |
 | `Private Tech` | **Sarvam AI** | Marketing internship (brand & communication) | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.ashbyhq.com/sarvam/bba82f34-1544-421e-a393-3edd8a5f4cb2) |

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T06:34:42Z",
-  "as_of_date": "2026-11-30",
-  "total": 102,
-  "paid_count": 95,
+  "generated_at": "2026-12-01T01:14:44Z",
+  "as_of_date": "2026-12-01",
+  "total": 100,
+  "paid_count": 93,
   "status_counts": {
-    "Rolling": 33,
-    "Seasonal Window": 54,
-    "Open Now": 15
+    "Rolling": 31,
+    "Seasonal Window": 63,
+    "Open Now": 6
   },
   "category_counts": {
     "Government & PSU": 16,
@@ -15,22 +15,22 @@
     "Law & Public Policy": 5,
     "Design & Product": 3,
     "Student Programs & Fellowships": 11,
-    "Private Tech": 28,
+    "Private Tech": 26,
     "Finance & Consulting": 7
   },
   "month_counts": {
-    "1": 50,
-    "2": 71,
-    "3": 77,
-    "4": 62,
-    "5": 44,
-    "6": 42,
-    "7": 38,
-    "8": 51,
-    "9": 51,
-    "10": 52,
-    "11": 51,
-    "12": 42
+    "1": 48,
+    "2": 69,
+    "3": 75,
+    "4": 60,
+    "5": 42,
+    "6": 40,
+    "7": 36,
+    "8": 49,
+    "9": 49,
+    "10": 50,
+    "11": 49,
+    "12": 40
   },
   "faculty_portals": [
     {
@@ -909,7 +909,7 @@
       "Stipend": "Travel + Fellowship Support",
       "Perks": "Matches You to 1 of 2000+ Top Scientists",
       "Application Link": "https://webjapps.ias.ac.in/fellowship2026",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         10,
@@ -1280,7 +1280,7 @@
       "Stipend": "INR 40000 - 65000/month",
       "Perks": "Gateway to Top Global PhDs & Strategy Roles",
       "Application Link": "https://www.isb.edu",
-      "Status": "Seasonal Window",
+      "Status": "Open Now",
       "Source": "Curated",
       "open_months": [
         1,
@@ -1475,7 +1475,7 @@
       "Stipend": "INR 75000 - 100000/month",
       "Perks": "Top Product Management Launchpad in India",
       "Application Link": "https://www.flipkartcareers.com",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         8,
@@ -1749,7 +1749,7 @@
       "Stipend": "INR 100000 - 125000/month + Relocation",
       "Perks": "Top Pre-Placement Offer (PPO) Pipeline",
       "Application Link": "https://www.google.com/about/careers/applications/students",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         1,
@@ -1773,7 +1773,7 @@
       "Stipend": "INR 100000 - 125000/month",
       "Perks": "Includes Mentorship + High PPO Rate",
       "Application Link": "https://careers.microsoft.com/students",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         8,
@@ -1924,7 +1924,7 @@
       "Stipend": "INR 100000 - 180000/month",
       "Perks": "Very High Intern-to-Full-Time Conversion",
       "Application Link": "https://www.intuit.com/careers/students",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         8,
@@ -1947,7 +1947,7 @@
       "Stipend": "INR 100000 - 150000/month",
       "Perks": "Gold-Standard Fintech Internship & PPO",
       "Application Link": "https://www.goldmansachs.com/careers/students",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         8,
@@ -1992,7 +1992,7 @@
       "Stipend": "INR 150000 - 250000/month",
       "Perks": "Highest Stipend Tier in India",
       "Application Link": "https://www.deshawindia.com/careers",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         8,
@@ -2015,7 +2015,7 @@
       "Stipend": "INR 80000 - 110000/month",
       "Perks": "Global Finance Mentorship & PPO",
       "Application Link": "https://www.morganstanley.com/people-opportunities/students-and-graduates",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         8,
@@ -2061,7 +2061,7 @@
       "Stipend": "INR 120000 - 200000/month",
       "Perks": "Top Strategy Consulting Career Launchpad",
       "Application Link": "https://careers.bcg.com/students",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         8,
@@ -2084,7 +2084,7 @@
       "Stipend": "INR 40000 - 150000/month",
       "Perks": "Top Legacy FMCG Pre-Placement Track",
       "Application Link": "https://www.itcportal.com/careers",
-      "Status": "Open Now",
+      "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
         9,
@@ -2343,37 +2343,6 @@
     },
     {
       "Organization": "Paytm",
-      "Program/Role": "Intern-Talent Acquisition",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Bangalore, Karnataka",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-05-01)",
-      "Application Link": "https://jobs.lever.co/paytm/9d497980-2032-440c-8bac-63fb53938acc",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
       "Program/Role": "Learning Experience Design Intern",
       "Category": "Private Tech",
       "Domain": "Fintech",
@@ -2540,37 +2509,6 @@
       "Stipend": "Paid (Company Standard)",
       "Perks": "Live ATS Opening (Posted 2026-11-25)",
       "Application Link": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "FamPay",
-      "Program/Role": "Backend Engineering Intern",
-      "Category": "Private Tech",
-      "Domain": "Fintech / Youth Banking",
-      "Location": "Bengaluru",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-11-26)",
-      "Application Link": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
       "Status": "Rolling",
       "Source": "Lever",
       "open_months": [
