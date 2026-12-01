@@ -5,7 +5,7 @@
 A centralized, **auto-updating open-source hub** covering **Government & PSU Schemes, IIT/IISc/NIT Research Fellowships, IIM & Management Assistantships, Global Student Programs (India-Eligible), Private Tech Startups/MNCs, Finance & Core Engineering** — built with zero pip dependencies.
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-01T17:21:34Z` • **132 Opportunities Tracked** • **112 Paid / Funded** • **59 Open / Rolling Right Now**_
+_Last auto-sync: `2026-12-01T17:32:37Z` • **133 Opportunities Tracked** • **113 Paid / Funded** • **59 Open / Rolling Right Now**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -16,7 +16,7 @@ _Last auto-sync: `2026-12-01T17:21:34Z` • **132 Opportunities Tracked** • **
 | Category | Programs Tracked | Highlights |
 |---|---:|---|
 | **Government & PSU** | 19 | PM Internship, AICTE/TULIP, MeitY, NITI Aayog, RBI, ISRO, DRDO, BARC, SEBI, MEA, NIC |
-| **IIT / IISc / NIT Research** | 35 | All Major IITs (SRFP/SFP/SURGE/SPARK/SURE/SRIP), IISc, IISERs, IIITs, IAS-INSA-NASI, TIFR, ISI/CMI |
+| **IIT / IISc / NIT Research** | 36 | All Major IITs (SRFP/SFP/SURGE/SPARK/SURE/SRIP), IISc, IISERs, IIITs, IAS-INSA-NASI, TIFR, ISI/CMI |
 | **IIM & Management** | 8 | IIM A/B/C/K/L/I/Shillong/Ranchi/Trichy RAs & NSRCEL, XLRI, MDI, ISB Hyderabad |
 | **Law & Public Policy** | 8 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
 | **Design & Product** | 3 | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |
@@ -163,7 +163,7 @@ python -m unittest discover -s tests -v
 | `Law & Public Policy` | **UNESCO** | UNESCO Internship Programme (HQ & New Delhi) | Year-Round | Unpaid (Academic Credit / Certificate) | `Rolling` | [Program Portal](https://careers.unesco.org/) |
 | `Finance & Consulting` | **International Monetary Fund (IMF)** | IMF Fund Internship Program (FIP) | Dec - Jan | Paid Competitive Salary + Airfare & Housing | `Open Now` | [Program Portal](https://www.imf.org/en/About/Recruitment) |
 | `Finance & Consulting` | **Asian Development Bank (ADB)** | ADB Internship Program | Jan - Feb & Jul - Aug | Paid Daily Stipend + Airfare | `Seasonal Window` | [Program Portal](https://www.adb.org/work-with-us/careers) |
-| `IIT / IISc / NIT Research` | **IIT Bombay** | FOSSEE Winter & Summer Open-Source Internship | Oct - Dec & Feb - Mar | Paid Fellowship / Certificate | `Open Now` | [Program Portal](https://fossee.in/) |
+| `IIT / IISc / NIT Research` | **IIT Bombay (FOSSEE)** | FOSSEE Winter & Summer Open-Source Internship | Oct - Dec & Feb - Mar | Paid Fellowship / Certificate | `Open Now` | [Program Portal](https://fossee.in/) |
 | `IIT / IISc / NIT Research` | **IIT Kanpur** | IITK-RISE (Winter / Virtual Research Internship) | Sep - Nov | Varies / Mentored Research | `Seasonal Window` | [Program Portal](https://www.iitk.ac.in/oir/iitk-rise) |
 | `IIT / IISc / NIT Research` | **IIT Roorkee** | E&ICT Academy Winter Training & Internship | Oct - Dec | Project-Based / Training | `Open Now` | [Program Portal](https://eict.iitr.ac.in/) |
 | `IIT / IISc / NIT Research` | **IIT Delhi** | GIPEDI Winter & Summer Research Internship | Oct - Dec & Mar - Apr | Varies / Mentored Project | `Open Now` | [Program Portal](https://gipedi.iitd.ac.in/) |
@@ -179,6 +179,7 @@ python -m unittest discover -s tests -v
 | `IIT / IISc / NIT Research` | **IIT Jodhpur** | SURAJ (Summer Undergraduate Research at IIT Jodhpur) | Jan - Feb | Paid Fellowship / Varies | `Seasonal Window` | [Program Portal](https://iitj.ac.in/suraj/en/apply) |
 | `IIT / IISc / NIT Research` | **IIT Bhubaneswar** | Winter & Summer Research Internship Portal | Oct - Nov & Mar - Apr | Varies / Hostel Support | `Seasonal Window` | [Program Portal](https://webapps.iitbbs.ac.in/internship-application/index.php) |
 | `IIT / IISc / NIT Research` | **IIT Kharagpur** | CSE External Summer Internship (othinterns) | Feb - Apr | Varies / Mentored Research | `Seasonal Window` | [Program Portal](https://cse.iitkgp.ac.in/othinterns) |
+| `IIT / IISc / NIT Research` | **IIT Bombay** | Research Internship Awards (IRCC — 4-6 Months) | Aug - Sep | INR 15,000/month | `Seasonal Window` | [Program Portal](https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/) |
 | `Private Tech` | **Groww** | Content - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://job-boards.eu.greenhouse.io/groww/jobs/5049076101) |
 | `Private Tech` | **Rubrik** | Product Management Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
 | `Private Tech` | **Rubrik** | Software Engineer (UI) - Winter Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |

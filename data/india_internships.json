@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T17:21:34Z",
+  "generated_at": "2026-12-01T17:32:37Z",
   "as_of_date": "2026-12-01",
-  "total": 132,
-  "paid_count": 112,
+  "total": 133,
+  "paid_count": 113,
   "status_counts": {
     "Rolling": 39,
-    "Seasonal Window": 73,
+    "Seasonal Window": 74,
     "Open Now": 20
   },
   "category_counts": {
     "Government & PSU": 19,
-    "IIT / IISc / NIT Research": 35,
+    "IIT / IISc / NIT Research": 36,
     "IIM & Management": 8,
     "Law & Public Policy": 8,
     "Design & Product": 3,
@@ -26,8 +26,8 @@
     "5": 51,
     "6": 48,
     "7": 46,
-    "8": 59,
-    "9": 62,
+    "8": 60,
+    "9": 63,
     "10": 73,
     "11": 72,
     "12": 62
@@ -2458,7 +2458,7 @@
       "is_paid": true
     },
     {
-      "Organization": "IIT Bombay",
+      "Organization": "IIT Bombay (FOSSEE)",
       "Program/Role": "FOSSEE Winter & Summer Open-Source Internship",
       "Category": "IIT / IISc / NIT Research",
       "Domain": "Open-Source Software, Python & Simulation",
@@ -2843,6 +2843,27 @@
         2,
         3,
         4
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Bombay",
+      "Program/Role": "Research Internship Awards (IRCC — 4-6 Months)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "CSE, AI, Engineering, Design & Basic Sciences",
+      "Location": "Mumbai",
+      "Mode": "Onsite",
+      "Eligibility": "External UG / PG Students (Top Academic Record)",
+      "Open Window": "Aug - Sep",
+      "Deadline": "Seasonal",
+      "Stipend": "INR 15,000/month",
+      "Perks": "4-6 Month Research Starting Dec/Jan at IIT Bombay",
+      "Application Link": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        8,
+        9
       ],
       "is_paid": true
     },

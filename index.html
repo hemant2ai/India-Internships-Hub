@@ -486,6 +486,11 @@ function applyFilters() {
   renderPortal();
 }
 
+function googleSearchUrl(o) {
+  return `https://www.google.com/search?q=${encodeURIComponent(`${o.Organization} ${o["Program/Role"]} official internship portal`)}`;
+}
+const DIRECT_SOURCES = ["Greenhouse","Lever","Ashby","SmartRecruiters","SimplifyJobs","Workable","Recruitee","Remotive"];
+
 window.openDetailModal = (idx) => {
   const o = filteredOpps[idx];
   if (!o) return;
@@ -499,7 +504,7 @@ window.openDetailModal = (idx) => {
     <div><strong>Eligibility:</strong> ${esc(o.Eligibility)}</div>
     <div><strong>Perks / Highlights:</strong> ${esc(o.Perks)}</div>`;
   document.getElementById("dm-note").value = st.note || "";
-  const isDirect = ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
+  const isDirect = DIRECT_SOURCES.includes(o.Source);
   const dmLink = document.getElementById("dm-link");
   dmLink.href = o["Application Link"];
   dmLink.textContent = isDirect ? "Apply Direct (Exact Role) ->" : "Open Program Portal ->";
@@ -529,10 +534,11 @@ function renderPortal() {
     const key = oppKey(o);
     const st = trMap[key] || {};
     const isApplied = ["Applied","Interviewing","Offer"].includes(st.stage);
-    const isDirect = ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
+    const isDirect = DIRECT_SOURCES.includes(o.Source);
     const applyBtn = isDirect
       ? `<a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply (Exact) ↗</a>`
       : `<a class="btn btn-sm" href="${esc(o["Application Link"])}" target="_blank">Program Portal ↗</a>`;
+    const gBtn = `<a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank" title="Fallback Google Search for latest official link">Google ↗</a>`;
     return `
       <tr>
         <td><strong>${esc(o.Organization)}</strong><span class="small-sub">${esc(o.Source)}${isDirect ? ` • Direct Role` : ""}</span></td>
@@ -546,7 +552,7 @@ function renderPortal() {
           <button class="btn btn-sm ${isApplied ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Applied')">${isApplied ? "Applied ✓" : "Applied"}</button>
           <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">${st.note ? "Note ✓" : "Details"}</button>
         </td>
-        <td>${applyBtn}</td>
+        <td style="white-space:nowrap">${applyBtn} ${gBtn}</td>
       </tr>`;
   }).join("") || `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:26px">No opportunities match your filters. Click Reset Filters.</td></tr>`;
 
@@ -559,7 +565,7 @@ function renderPortal() {
     const absIdx = start + i;
     const key = oppKey(o);
     const st = trMap[key] || {};
-    const isDirect = ["Greenhouse","Lever","Ashby","Remotive"].includes(o.Source);
+    const isDirect = DIRECT_SOURCES.includes(o.Source);
     return `
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span></div>
@@ -568,6 +574,7 @@ function renderPortal() {
         <span class="small-sub" style="color:var(--green);margin-top:4px">${esc(o.Stipend)}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
           <a class="btn ${isDirect ? "btn-primary" : ""} btn-sm" href="${esc(o["Application Link"])}" target="_blank">${isDirect ? "Apply (Exact) ↗" : "Program Portal ↗"}</a>
+          <a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank">Google ↗</a>
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
           <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">Details</button>
         </div>
@@ -662,7 +669,10 @@ function renderCalendar() {
         </div>
         <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}</div>
         <span class="small-sub">Window: ${esc(o["Open Window"])} | Loc: ${esc(o.Location)} | Stipend: ${esc(o.Stipend)}</span>
-        <a class="btn btn-sm" style="margin-top:8px" href="${esc(o["Application Link"])}" target="_blank">Open Program Portal &rarr;</a>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
+          <a class="btn btn-sm" href="${esc(o["Application Link"])}" target="_blank">Open Program Portal &rarr;</a>
+          <a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank">Google &rarr;</a>
+        </div>
       </div>`).join("") || '<p class="small-sub">No seasonal programs matched this month &amp; filter.</p>'}</div>`;
 }
 window.pickCalMonth = (m) => { selectedCalMonth = m; renderCalendar(); };
