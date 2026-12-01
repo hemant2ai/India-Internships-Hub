@@ -269,7 +269,23 @@
         </div>
       </div>
       <div class="months-grid" id="months-grid"></div>
+      <div id="month-playbook" style="background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.28);border-radius:10px;padding:12px 14px;margin-bottom:14px;font-size:0.82rem"></div>
       <div id="month-results"></div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h2 style="margin-top:0">Category Eligibility &amp; Prep Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Category</th><th>Typical Eligibility</th><th>Key Application Assets</th><th>Peak Windows</th></tr></thead>
+          <tbody>
+            <tr><td><strong>IIT / IISc / NIT Research</strong></td><td>UG/PG (1+ sem to pre-final yr); CGPA 7.0–8.5+ or Top-10 dept rank</td><td>400-word SOP, Transcripts, HOD NOC, 1–2 Faculty LORs</td><td>Summer: Jan–Apr | Winter: Sep–Nov</td></tr>
+            <tr><td><strong>IIM &amp; Management</strong></td><td>UG/PG in Econ, Stats, Mgmt, CS; R/Python/Econometrics helpful</td><td>CV, Writing/Data Sample, Short SOP, Faculty Outreach</td><td>Year-Round &amp; Jan–Mar</td></tr>
+            <tr><td><strong>Government &amp; PSU</strong></td><td>Indian students; typically 60–75% aggregate + college letter</td><td>College Recommendation / NOC, Bonafide Certificate, ID</td><td>Rolling (Monthly) &amp; Feb–Apr</td></tr>
+            <tr><td><strong>Global Fellowships (GSoC / Mitacs / DAAD)</strong></td><td>GSoC/C4GT/LFX: Open (no CGPA cutoff); Mitacs/DAAD: Pre-final UG, 8.5+ CGPA</td><td>Merged GitHub PRs + Proposal (OSS) or Prof Invite + LOR (Research)</td><td>Mitacs/DAAD: Jul–Nov | GSoC: Feb–Apr</td></tr>
+            <tr><td><strong>Private Tech &amp; Finance</strong></td><td>B.Tech/M.Tech/MBA; DSA, System Design, or Domain Projects</td><td>1-Page ATS Resume, GitHub/Portfolio, OA Practice</td><td>Peak Campus: Jul–Nov | Live ATS: Rolling</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
@@ -645,6 +661,28 @@ window.toggleDoc = (idx, checked) => {
   s[idx] = checked; localStorage.setItem(DOCS_KEY, JSON.stringify(s)); renderChecklist();
 };
 
+const MONTH_PLAYBOOK = {
+  1: { sem: "Even Semester Begins (Jan)", skill: "Finalize 2 documented GitHub projects & start DSA/ML prep.", assets: "Request HOD NOC & transcripts early; shortlist IIT SURGE/SURAJ/SRFP & GSoC orgs." },
+  2: { sem: "Even Semester Mid-Prep (Feb)", skill: "Submit 2–3 PRs to GSoC/LFX orgs; polish 400-word research SOP.", assets: "Peak Summer IIT portals open (SFP, SRFP, SPARK, SURAJ); confirm 2 LORs." },
+  3: { sem: "Mid-Sem Exams (Mar)", skill: "Complete GSoC/C4GT architecture proposal drafts & lab outreach.", assets: "Watch hard deadlines for IIT SRFP, SPARK, ISRO/DRDO/NIC & GSoC submission." },
+  4: { sem: "End-Sem Prep (Apr)", skill: "Prepare for technical interviews & summer hackathon rounds.", assets: "Track late IIT dept calls (IITG DSAI, KGP CSE), MeitY & SBI Youth for India." },
+  5: { sem: "Summer Break Begins (May)", skill: "Start summer internship / research; document weekly deliverables.", assets: "Keep Bonafide & NOC copies handy for onboarding; watch Amazon ML Summer School." },
+  6: { sem: "Summer Term (Jun)", skill: "Ship core summer project & build measurable metrics for resume.", assets: "Request mid-term mentor feedback; prepare GitHub/case-study writeup." },
+  7: { sem: "Odd Semester Begins (Jul)", skill: "Intensive DSA + System Design prep for campus & off-campus hiring.", assets: "Mitacs Globalink opens; update 1-page ATS resume with summer impact." },
+  8: { sem: "Odd Semester Peak (Aug)", skill: "Target Flipkart GRiD, JPMorgan CFG & Amazon/Google early assessments.", assets: "IIT Bombay IRCC Research Awards & Outreachy windows open (Aug–Sep)." },
+  9: { sem: "Mid-Sem & Fall Hiring (Sep)", skill: "Practice timed OAs & email German/Canadian profs for DAAD/Mitacs.", assets: "DAAD WISE, IITK-RISE & Fall LFX windows; secure prof invitation letters." },
+  10: { sem: "Winter Prep Window (Oct)", skill: "Target winter research labs (IITB FOSSEE, IITBBS, IIRS, IDRBT).", assets: "Peak Winter internship window (Oct–Nov); prepare winter NOC & SOP." },
+  11: { sem: "End-Sem & Winter Deadlines (Nov)", skill: "Wrap up fall projects & cold-email IISc/IIT faculty for Dec/Jan.", assets: "Closing window for IITBBS Winter, ETH/EPFL/CERN prep & RBI Summer Placement." },
+  12: { sem: "Winter Break / Even-Sem Prep (Dec)", skill: "Execute winter research or build 2 portfolio projects before Jan rush.", assets: "Line up LORs, transcripts & NOC now so you apply Day-1 in Jan–Feb." }
+};
+
+function seasonalityLabel(o) {
+  if (o.Status === "Rolling") return "Rolling (Year-Round)";
+  if (o.Status === "Open Now") return `Open Now (${o["Open Window"]})`;
+  const firstM = (o.open_months && o.open_months.length) ? MONTHS[o.open_months[0] - 1] : "";
+  return firstM ? `Opens ${firstM} (${o["Open Window"]})` : o.Status;
+}
+
 function renderCalendar() {
   const calCatEl = document.getElementById("cal-category");
   if (calCatEl && calCatEl.options.length <= 1) {
@@ -673,6 +711,14 @@ function renderCalendar() {
     const cnt = seasonal.filter(o => o.open_months.includes(mo)).length;
     return `<div class="m-box ${mo===selectedCalMonth?"active":""}" onclick="pickCalMonth(${mo})"><strong>${m}</strong><span style="font-size:0.74rem;color:var(--accent)">${cnt} seasonal</span></div>`;
   }).join("");
+  const pb = MONTH_PLAYBOOK[selectedCalMonth] || MONTH_PLAYBOOK[1];
+  document.getElementById("month-playbook").innerHTML = `
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:4px">
+      <strong style="color:var(--accent)">${MONTHS[selectedCalMonth - 1]} Academic &amp; Prep Milestone — ${pb.sem}</strong>
+    </div>
+    <div><strong>Skill / Project Focus:</strong> ${pb.skill}</div>
+    <div><strong>Application Assets:</strong> ${pb.assets}</div>
+  `;
   const list = seasonal.filter(o => o.open_months.includes(selectedCalMonth));
   document.getElementById("month-results").innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
@@ -683,7 +729,7 @@ function renderCalendar() {
       <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px">
         <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap">
           <span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span>
-          <span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span>
+          <span class="pill ${statusBadge(o.Status)}">${esc(seasonalityLabel(o))}</span>
         </div>
         <div style="margin-top:6px"><strong>${esc(o.Organization)}</strong> — ${esc(o["Program/Role"])}</div>
         <span class="small-sub">Window: ${esc(o["Open Window"])} | Loc: ${esc(o.Location)} | Stipend: ${esc(o.Stipend)} | Verified: ${esc(o["Last Verified"] || "N/A")}</span>
