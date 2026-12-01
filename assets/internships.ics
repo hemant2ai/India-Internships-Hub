@@ -96,8 +96,8 @@ UID:india-intern-18-20260201@hemant2ai
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260201
 SUMMARY:[Apply Window] IIT Madras - Summer Fellowship Programme (SFP)
-DESCRIPTION:Stipend: INR 6000/month (Typical) | Eligibility: 3rd Year B.E./B.Tech/B.Sc or 1st Year M.E./M.Tech/M.Sc/MBA | Link: https://ssp.iitm.ac.in
-URL:https://ssp.iitm.ac.in
+DESCRIPTION:Stipend: INR 6000/month (Typical) | Eligibility: 3rd Year B.E./B.Tech/B.Sc or 1st Year M.E./M.Tech/M.Sc/MBA | Link: https://sfp.iitm.ac.in/
+URL:https://sfp.iitm.ac.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-19-20260101@hemant2ai
@@ -144,16 +144,16 @@ UID:india-intern-24-20260201@hemant2ai
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260201
 SUMMARY:[Apply Window] IIT Hyderabad - SURE (Summer Undergraduate Research Exposure)
-DESCRIPTION:Stipend: INR 15000 Total Fellowship | Eligibility: Non-IITH UG/M.Sc in Top 20% Class Rank | Link: https://www.iith.ac.in
-URL:https://www.iith.ac.in
+DESCRIPTION:Stipend: INR 15000 Total Fellowship | Eligibility: Non-IITH UG/M.Sc in Top 20% Class Rank | Link: https://iith.ac.in/research/SURE/
+URL:https://iith.ac.in/research/SURE/
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-25-20260201@hemant2ai
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260201
 SUMMARY:[Apply Window] IIT Gandhinagar - SRIP (Summer Research Internship Program)
-DESCRIPTION:Stipend: INR 2000/week | Eligibility: UG/PG Students Across India | Link: https://sites.iitgn.ac.in/srip
-URL:https://sites.iitgn.ac.in/srip
+DESCRIPTION:Stipend: INR 2000/week | Eligibility: UG/PG Students Across India | Link: https://srip.iitgn.ac.in/info/
+URL:https://srip.iitgn.ac.in/info/
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-26-20260201@hemant2ai
@@ -344,8 +344,8 @@ UID:india-intern-56-20260801@hemant2ai
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260801
 SUMMARY:[Apply Window] Flipkart & Razorpay APM Programs - Associate Product Manager (APM) Internships
-DESCRIPTION:Stipend: INR 75000 - 100000/month | Eligibility: Pre-Final / Final Year Any Stream (Strong Product Sense) | Link: https://www.flipkartcareers.com
-URL:https://www.flipkartcareers.com
+DESCRIPTION:Stipend: INR 75000 - 100000/month | Eligibility: Pre-Final / Final Year Any Stream (Strong Product Sense) | Link: https://www.flipkartcareers.com/#!/joblist
+URL:https://www.flipkartcareers.com/#!/joblist
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-57-20260301@hemant2ai
@@ -456,16 +456,16 @@ UID:india-intern-71-20260101@hemant2ai
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260101
 SUMMARY:[Apply Window] NVIDIA India - NVIDIA Hardware & Deep Learning Intern
-DESCRIPTION:Stipend: INR 75000 - 110000/month | Eligibility: 3rd/Final Yr B.Tech/M.Tech ECE & CSE | Link: https://www.nvidia.com/en-in/about-nvidia/careers/university-recruiting
-URL:https://www.nvidia.com/en-in/about-nvidia/careers/university-recruiting
+DESCRIPTION:Stipend: INR 75000 - 110000/month | Eligibility: 3rd/Final Yr B.Tech/M.Tech ECE & CSE | Link: https://www.nvidia.com/en-us/careers/university-recruiting/
+URL:https://www.nvidia.com/en-us/careers/university-recruiting/
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-72-20260101@hemant2ai
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260101
 SUMMARY:[Apply Window] Qualcomm & Texas Instruments India - Hardware / Embedded / VLSI Summer Intern
-DESCRIPTION:Stipend: INR 45000 - 75000/month | Eligibility: Pre-Final Year ECE/EEE/VLSI M.Tech | Link: https://www.qualcomm.com/company/careers/students
-URL:https://www.qualcomm.com/company/careers/students
+DESCRIPTION:Stipend: INR 45000 - 75000/month | Eligibility: Pre-Final Year ECE/EEE/VLSI M.Tech | Link: https://www.qualcomm.com/company/careers/students/india
+URL:https://www.qualcomm.com/company/careers/students/india
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-73-20260801@hemant2ai
@@ -512,16 +512,16 @@ UID:india-intern-79-20260801@hemant2ai
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260801
 SUMMARY:[Apply Window] Morgan Stanley & American Express India - Technology & Risk Summer Analyst
-DESCRIPTION:Stipend: INR 80000 - 110000/month | Eligibility: Pre-Final Year Engineering / Quant Students | Link: https://www.morganstanley.com/people-opportunities/students-and-graduates
-URL:https://www.morganstanley.com/people-opportunities/students-and-graduates
+DESCRIPTION:Stipend: INR 80000 - 110000/month | Eligibility: Pre-Final Year Engineering / Quant Students | Link: https://www.morganstanley.com/people-calendar/students-graduates
+URL:https://www.morganstanley.com/people-calendar/students-graduates
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-80-20260101@hemant2ai
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260101
 SUMMARY:[Apply Window] Tata Steel / L&T / Reliance - Core Engineering Graduate & Summer Trainee
-DESCRIPTION:Stipend: INR 15000 - 35000/month | Eligibility: Pre-Final Year Core Engineering Students | Link: https://www.tatasteel.com/careers
-URL:https://www.tatasteel.com/careers
+DESCRIPTION:Stipend: INR 15000 - 35000/month | Eligibility: Pre-Final Year Core Engineering Students | Link: https://www.tatasteel.com/careers/
+URL:https://www.tatasteel.com/careers/
 END:VEVENT
 BEGIN:VEVENT
 UID:india-intern-81-20260801@hemant2ai
