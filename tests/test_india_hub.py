@@ -227,6 +227,10 @@ class TestIndiaInternshipsHub(unittest.TestCase):
         self.assertEqual(len(rc_rows), 1)
         self.assertEqual(rc_rows[0]["Source"], "Recruitee")
 
+    def test_jsonschema_validation_passes(self) -> None:
+        import validate_hub
+        validate_hub.validate_all(updater.REPO_ROOT)
+
 
 if __name__ == "__main__":
     unittest.main()

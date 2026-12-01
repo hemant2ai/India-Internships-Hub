@@ -1,0 +1,42 @@
+name: Report Error / Broken Link / Correction
+description: Report an outdated link, wrong stipend, closed program, or non-India listing
+title: "[CORRECTION] "
+labels: ["correction", "community-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help improve accuracy! Tell us which listing needs fixing and share the official `.ac.in`, `.gov.in`, or company career URL if available.
+  - type: input
+    id: organization
+    attributes:
+      label: Organization / Institute Name
+      placeholder: "e.g., IIT Madras, Groww, DRDO"
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: What is wrong?
+      options:
+        - Broken / 404 Application Link
+        - Link goes to generic homepage instead of program page
+        - Wrong Stipend or CGPA / Eligibility
+        - Program Closed / Wrong Deadline or Window
+        - Not located in India / Not an internship
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: Correct Official Portal URL (if known)
+      placeholder: "https://..."
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / Evidence
+      placeholder: "Share what you observed on the official page..."
+    validations:
+      required: true

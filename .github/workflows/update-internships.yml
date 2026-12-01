@@ -29,9 +29,13 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
       - name: Sync Live India ATS Boards & Rebuild Artifacts
         run: |
           python updater.py
+          python validate_hub.py
           python -m unittest discover -s tests -v
 
       - name: Commit Updated Dataset, JSON, ICS & README
