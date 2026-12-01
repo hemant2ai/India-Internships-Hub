@@ -234,6 +234,9 @@
         <button class="btn btn-sm" id="btn-reset">Reset Filters</button>
       </div>
     </div>
+    <div style="font-size:0.76rem;color:var(--muted);margin:-4px 0 10px">
+      <strong>How to read status:</strong> <span class="pill p-open">Rolling / Live ATS</span> = real-time job link auto-synced from company ATS &bull; <span class="pill p-seas">Est. Window / Seasonal</span> = historical application months (confirm exact dates &amp; stipends on the official portal).
+    </div>
 
     <div id="table-container" class="table-wrap">
       <table>
@@ -583,7 +586,7 @@ function renderPortal() {
         <td><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span></td>
         <td>${esc(o.Location)}<span class="small-sub">${esc(o.Mode)}</span></td>
         <td><strong>${esc(o["Open Window"])}</strong><span class="small-sub">${esc(o.Stipend)}</span></td>
-        <td><span class="pill ${statusBadge(o.Status)}">${esc(displayStatus(o))}</span><span class="small-sub">Verified ${esc(o["Last Verified"] || "N/A")}</span></td>
+        <td><span class="pill ${statusBadge(o.Status)}">${esc(displayStatus(o))}</span><span class="small-sub">${isDirect ? "Live ATS Role" : `Link Checked ${esc(o["Last Verified"] || "N/A")}`}</span></td>
         <td style="white-space:nowrap">
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
           <button class="btn btn-sm ${isApplied ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Applied')">${isApplied ? "Applied ✓" : "Applied"}</button>
@@ -609,7 +612,7 @@ function renderPortal() {
         <h3 style="margin:8px 0 4px;font-size:1rem">${esc(o.Organization)} — ${esc(o["Program/Role"])}</h3>
         <span class="small-sub">${esc(o.Location)} (${esc(o.Mode)}) • Window: ${esc(o["Open Window"])}</span>
         <span class="small-sub" style="color:var(--green);margin-top:4px">${esc(o.Stipend)}</span>
-        <span class="small-sub" style="margin-top:2px">${isDirect ? "Live ATS" : "Official Portal"} • Verified ${esc(o["Last Verified"] || "N/A")}</span>
+        <span class="small-sub" style="margin-top:2px">${isDirect ? "Live ATS Role (Auto-Synced)" : `Official Portal • Link Checked ${esc(o["Last Verified"] || "N/A")}`}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
           <a class="btn ${isDirect ? "btn-primary" : ""} btn-sm" href="${esc(o["Application Link"])}" target="_blank">${isDirect ? "Apply (Exact) ↗" : "Program Portal ↗"}</a>
           <a class="btn btn-sm" href="${googleSearchUrl(o)}" target="_blank">Google ↗</a>
