@@ -1,38 +1,80 @@
 [
   {
     "institute": "IIT Bombay",
-    "focus": "CSE, AI/ML, IDC Design, Robotics (e-Yantra)",
-    "best_email_window": "Nov 15 - Jan 20",
+    "focus": "IRCC Research Awards (4–6 mos, Dec/Jan), CSE, AI/ML, IDC Design, e-Yantra",
+    "best_email_window": "Aug 23 - Sep 23 (Awards) & Nov - Jan (Direct)",
     "directory_url": "https://www.cse.iitb.ac.in/#/people/faculty",
-    "tip": "Reference an exact KReSIT / CMInDS paper or IDC lab project when emailing."
+    "tip": "IRCC Research Awards run ~Aug-Sep (stipend ~INR 15k/mo). For direct faculty outreach, cite a specific KReSIT / CMInDS / IDC paper."
   },
   {
     "institute": "IIT Delhi",
-    "focus": "CSE, Yardi School of AI, Bharti Telecom, Mechanical",
-    "best_email_window": "Jan 15 - Mar 10 (alongside SRFP)",
+    "focus": "SRFP (non-IITD), GIPEDI, CSE, Yardi School of AI, Bharti Telecom",
+    "best_email_window": "Jan 15 - Apr 03 (Summer) & Oct - Nov (Winter)",
     "directory_url": "https://www.cse.iitd.ac.in/index.php/2011-12-29-23-14-30/faculty",
-    "tip": "Non-IIT applicants can apply both via SRFP portal and direct faculty outreach."
+    "tip": "SRFP is strictly for non-IITD students (closed early Apr). Direct faculty emails also work for winter projects."
   },
   {
     "institute": "IIT Madras",
-    "focus": "RBCDSAI (Data Science & AI), Systems, Aerospace, Management",
-    "best_email_window": "Jan 10 - Mar 05",
+    "focus": "SFP (non-IIT students), RBCDSAI (AI/Data), Systems, Aerospace",
+    "best_email_window": "Feb 02 - Mar 02 (SFP) & Dec - Feb (Direct)",
     "directory_url": "https://www.cse.iitm.ac.in/listpeople.php?arg=MSQw",
-    "tip": "Check RBCDSAI & Robert Bosch Centre labs separately for AI/ML summer projects."
+    "tip": "SFP moved to ssp.iitm.ac.in/summer-fellowship-registration (IIT students ineligible; INR 100 fee). Check RBCDSAI separately."
   },
   {
     "institute": "IIT Kanpur",
-    "focus": "CSE, Cybersecurity (C3iHub), Design, Electrical",
-    "best_email_window": "Dec 15 - Feb 15 (SURGE window)",
+    "focus": "SURGE (Summer), IITK-RISE (Virtual Winter/Summer Intl), CSE, C3iHub",
+    "best_email_window": "Sep - Oct (RISE Winter) & Jan - Feb (SURGE)",
     "directory_url": "https://www.cse.iitk.ac.in/pages/Faculty.html",
     "tip": "Contact faculty BEFORE SURGE closes for higher selection odds on external quota."
+  },
+  {
+    "institute": "IIT Roorkee",
+    "focus": "SPARK (Summer), E&ICT Academy (Winter), CSE, Data Science, Civil/Mech",
+    "best_email_window": "Jan - Mar 08 (SPARK) & Oct - Nov (Winter)",
+    "directory_url": "https://www.iitr.ac.in/Departments/Computer%20Science%20and%20Engineering%20Department/People/Faculty.html",
+    "tip": "SPARK enforces CGPA cutoffs: 7.5 (IIT/IISc), 8.0 (NIT/IISER), 8.5 (other institutes)."
+  },
+  {
+    "institute": "IIT Kharagpur",
+    "focus": "GRISHMA (8-wk Summer), CSE External Interns (othinterns), HSS",
+    "best_email_window": "Feb - Apr (GRISHMA & CSE) & Oct - Nov (Winter)",
+    "directory_url": "https://cse.iitkgp.ac.in/othinterns",
+    "tip": "GRISHMA & CSE othinterns are for external students. Note: HSS program may charge a fee upon selection — verify on official page."
+  },
+  {
+    "institute": "IIT Guwahati",
+    "focus": "Department-led Summer Internships (Mech, DSAI, EEE, CSE)",
+    "best_email_window": "Feb - Apr 15 (Dept Deadlines Vary)",
+    "directory_url": "https://iitg.ac.in/dsai",
+    "tip": "No central portal — check each department's news/announcements page (Mech ~Mar 31, EEE ~Mar 27, DSAI ~Apr 15)."
+  },
+  {
+    "institute": "IIT Jodhpur",
+    "focus": "SURAJ (Summer Research via erponline.iitj.ac.in), AI & Data",
+    "best_email_window": "Jan 15 - Feb 28 (SURAJ)",
+    "directory_url": "https://iitj.ac.in/suraj/en/apply",
+    "tip": "Apply early on erponline.iitj.ac.in during the Jan-Feb SURAJ window."
+  },
+  {
+    "institute": "IIT Bhubaneswar",
+    "focus": "Central Winter & Summer Internship Application Portal",
+    "best_email_window": "Oct - Nov 05 (Winter) & Mar - Apr 15 (Summer)",
+    "directory_url": "https://webapps.iitbbs.ac.in/internship-application/index.php",
+    "tip": "One of the few IITs with a dedicated online portal for both Winter and Summer internships."
+  },
+  {
+    "institute": "IIT Hyderabad & IIT Gandhinagar",
+    "focus": "SURE (IITH), SRIP (IITGN), AI, Semiconductors, Design",
+    "best_email_window": "Jan - Mar (Summer) & Oct - Nov (Direct Winter)",
+    "directory_url": "https://srip.iitgn.ac.in/info/",
+    "tip": "Check official institute research/SURE/SRIP pages in January and email faculty directly for winter slots."
   },
   {
     "institute": "IISc Bangalore",
     "focus": "CSA (Computer Science), CDS (Computational Data Science), CeNSE",
     "best_email_window": "Dec 01 - Feb 20",
     "directory_url": "https://www.csa.iisc.ac.in/people/people-faculty",
-    "tip": "Email CDS & CSA faculty with strong GitHub/paper implementations attached."
+    "tip": "Email CDS, CSA & CeNSE faculty with strong GitHub/paper implementations attached."
   },
   {
     "institute": "IIIT Hyderabad",
@@ -45,7 +87,7 @@
     "institute": "IIM Ahmedabad & IIM Bangalore",
     "focus": "Economics, Public Policy, Finance, NSRCEL Entrepreneurship, Strategy",
     "best_email_window": "Year-Round & Jan - Mar",
-    "directory_url": "https://www.iima.ac.in/faculty-research",
+    "directory_url": "https://www.iimb.ac.in/job-opportunities",
     "tip": "Include R/Python empirical data skills or Econometrics coursework for RA roles."
   }
 ]

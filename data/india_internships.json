@@ -10,7 +10,7 @@
   },
   "category_counts": {
     "Government & PSU": 19,
-    "IIT / IISc / NIT Research": 32,
+    "IIT / IISc / NIT Research": 35,
     "IIM & Management": 8,
     "Law & Public Policy": 8,
     "Design & Product": 3,
@@ -35,38 +35,80 @@
   "faculty_portals": [
     {
       "institute": "IIT Bombay",
-      "focus": "CSE, AI/ML, IDC Design, Robotics (e-Yantra)",
-      "best_email_window": "Nov 15 - Jan 20",
+      "focus": "IRCC Research Awards (4–6 mos, Dec/Jan), CSE, AI/ML, IDC Design, e-Yantra",
+      "best_email_window": "Aug 23 - Sep 23 (Awards) & Nov - Jan (Direct)",
       "directory_url": "https://www.cse.iitb.ac.in/#/people/faculty",
-      "tip": "Reference an exact KReSIT / CMInDS paper or IDC lab project when emailing."
+      "tip": "IRCC Research Awards run ~Aug-Sep (stipend ~INR 15k/mo). For direct faculty outreach, cite a specific KReSIT / CMInDS / IDC paper."
     },
     {
       "institute": "IIT Delhi",
-      "focus": "CSE, Yardi School of AI, Bharti Telecom, Mechanical",
-      "best_email_window": "Jan 15 - Mar 10 (alongside SRFP)",
+      "focus": "SRFP (non-IITD), GIPEDI, CSE, Yardi School of AI, Bharti Telecom",
+      "best_email_window": "Jan 15 - Apr 03 (Summer) & Oct - Nov (Winter)",
       "directory_url": "https://www.cse.iitd.ac.in/index.php/2011-12-29-23-14-30/faculty",
-      "tip": "Non-IIT applicants can apply both via SRFP portal and direct faculty outreach."
+      "tip": "SRFP is strictly for non-IITD students (closed early Apr). Direct faculty emails also work for winter projects."
     },
     {
       "institute": "IIT Madras",
-      "focus": "RBCDSAI (Data Science & AI), Systems, Aerospace, Management",
-      "best_email_window": "Jan 10 - Mar 05",
+      "focus": "SFP (non-IIT students), RBCDSAI (AI/Data), Systems, Aerospace",
+      "best_email_window": "Feb 02 - Mar 02 (SFP) & Dec - Feb (Direct)",
       "directory_url": "https://www.cse.iitm.ac.in/listpeople.php?arg=MSQw",
-      "tip": "Check RBCDSAI & Robert Bosch Centre labs separately for AI/ML summer projects."
+      "tip": "SFP moved to ssp.iitm.ac.in/summer-fellowship-registration (IIT students ineligible; INR 100 fee). Check RBCDSAI separately."
     },
     {
       "institute": "IIT Kanpur",
-      "focus": "CSE, Cybersecurity (C3iHub), Design, Electrical",
-      "best_email_window": "Dec 15 - Feb 15 (SURGE window)",
+      "focus": "SURGE (Summer), IITK-RISE (Virtual Winter/Summer Intl), CSE, C3iHub",
+      "best_email_window": "Sep - Oct (RISE Winter) & Jan - Feb (SURGE)",
       "directory_url": "https://www.cse.iitk.ac.in/pages/Faculty.html",
       "tip": "Contact faculty BEFORE SURGE closes for higher selection odds on external quota."
+    },
+    {
+      "institute": "IIT Roorkee",
+      "focus": "SPARK (Summer), E&ICT Academy (Winter), CSE, Data Science, Civil/Mech",
+      "best_email_window": "Jan - Mar 08 (SPARK) & Oct - Nov (Winter)",
+      "directory_url": "https://www.iitr.ac.in/Departments/Computer%20Science%20and%20Engineering%20Department/People/Faculty.html",
+      "tip": "SPARK enforces CGPA cutoffs: 7.5 (IIT/IISc), 8.0 (NIT/IISER), 8.5 (other institutes)."
+    },
+    {
+      "institute": "IIT Kharagpur",
+      "focus": "GRISHMA (8-wk Summer), CSE External Interns (othinterns), HSS",
+      "best_email_window": "Feb - Apr (GRISHMA & CSE) & Oct - Nov (Winter)",
+      "directory_url": "https://cse.iitkgp.ac.in/othinterns",
+      "tip": "GRISHMA & CSE othinterns are for external students. Note: HSS program may charge a fee upon selection — verify on official page."
+    },
+    {
+      "institute": "IIT Guwahati",
+      "focus": "Department-led Summer Internships (Mech, DSAI, EEE, CSE)",
+      "best_email_window": "Feb - Apr 15 (Dept Deadlines Vary)",
+      "directory_url": "https://iitg.ac.in/dsai",
+      "tip": "No central portal — check each department's news/announcements page (Mech ~Mar 31, EEE ~Mar 27, DSAI ~Apr 15)."
+    },
+    {
+      "institute": "IIT Jodhpur",
+      "focus": "SURAJ (Summer Research via erponline.iitj.ac.in), AI & Data",
+      "best_email_window": "Jan 15 - Feb 28 (SURAJ)",
+      "directory_url": "https://iitj.ac.in/suraj/en/apply",
+      "tip": "Apply early on erponline.iitj.ac.in during the Jan-Feb SURAJ window."
+    },
+    {
+      "institute": "IIT Bhubaneswar",
+      "focus": "Central Winter & Summer Internship Application Portal",
+      "best_email_window": "Oct - Nov 05 (Winter) & Mar - Apr 15 (Summer)",
+      "directory_url": "https://webapps.iitbbs.ac.in/internship-application/index.php",
+      "tip": "One of the few IITs with a dedicated online portal for both Winter and Summer internships."
+    },
+    {
+      "institute": "IIT Hyderabad & IIT Gandhinagar",
+      "focus": "SURE (IITH), SRIP (IITGN), AI, Semiconductors, Design",
+      "best_email_window": "Jan - Mar (Summer) & Oct - Nov (Direct Winter)",
+      "directory_url": "https://srip.iitgn.ac.in/info/",
+      "tip": "Check official institute research/SURE/SRIP pages in January and email faculty directly for winter slots."
     },
     {
       "institute": "IISc Bangalore",
       "focus": "CSA (Computer Science), CDS (Computational Data Science), CeNSE",
       "best_email_window": "Dec 01 - Feb 20",
       "directory_url": "https://www.csa.iisc.ac.in/people/people-faculty",
-      "tip": "Email CDS & CSA faculty with strong GitHub/paper implementations attached."
+      "tip": "Email CDS, CSA & CeNSE faculty with strong GitHub/paper implementations attached."
     },
     {
       "institute": "IIIT Hyderabad",
@@ -79,16 +121,22 @@
       "institute": "IIM Ahmedabad & IIM Bangalore",
       "focus": "Economics, Public Policy, Finance, NSRCEL Entrepreneurship, Strategy",
       "best_email_window": "Year-Round & Jan - Mar",
-      "directory_url": "https://www.iima.ac.in/faculty-research",
+      "directory_url": "https://www.iimb.ac.in/job-opportunities",
       "tip": "Include R/Python empirical data skills or Econometrics coursework for RA roles."
     }
   ],
   "selection_prep": [
     {
-      "program": "IIT Delhi SRFP / IITR SPARK / IITM SFP",
-      "cgpa_reality": "Top 10-15% rank or 8.5+ CGPA recommended (SRFP requires Top-10 dept rank proof)",
-      "selection_rounds": "SOP (400-500 words) + College Transcripts + College NOC + Recommendation",
-      "prep_focus": "Build 2 strong domain projects on GitHub & align SOP with specific host faculty papers."
+      "program": "IIT Delhi SRFP / IITR SPARK / IITM SFP / IITKGP GRISHMA",
+      "cgpa_reality": "SPARK cutoffs: 7.5 (IIT/IISc), 8.0 (NIT/IISER), 8.5 (others); SRFP needs Top-10 dept rank; IITM SFP excludes IIT students",
+      "selection_rounds": "SOP (400-500 words) + College Transcripts + College NOC + Recommendation (Some charge small fees, e.g. IITM INR 100)",
+      "prep_focus": "Summer windows run mid-Jan to April (SRFP/SPARK/SURAJ/SFP close Feb-Apr). Verify official .ac.in page before paying any fee."
+    },
+    {
+      "program": "IIT Winter Internships (IITB IRCC, IITBBS, IITK RISE, Direct)",
+      "cgpa_reality": "Typically 7.5 - 8.5+ CGPA; IITB Research Awards run Aug-Sep (~INR 15k/mo for 4-6 mos); IITBBS Winter closes early Nov",
+      "selection_rounds": "Portal Application (IITBBS/IITB/IITK RISE) or Direct Faculty Cold Email + CV + SOP",
+      "prep_focus": "Winter application windows open Sep-Nov. Most other IITs (IITD, IITG, IITH) rely on department notices or direct faculty emails."
     },
     {
       "program": "Google Summer of Code (GSoC) / C4GT / LFX",
@@ -118,7 +166,7 @@
       "program": "ISRO / DRDO / MeitY / NITI Aayog / RBI",
       "cgpa_reality": "Minimum 60% - 75% aggregate + Mandatory College Recommendation / NOC",
       "selection_rounds": "Merit Shortlisting + SOP / Statement of Area + Lab/Ministry Review",
-      "prep_focus": "Apply early (Feb-Mar for summer) and prepare HOD-signed NOC before portal closes."
+      "prep_focus": "Apply early (Feb-Mar for summer) and prepare HOD-signed NOC before portal closes. Verify directly on .gov.in/.nic.in."
     }
   ],
   "templates": [
@@ -583,12 +631,12 @@
       "Domain": "All Engineering / Science / Management / HSS",
       "Location": "Chennai",
       "Mode": "Onsite",
-      "Eligibility": "3rd Year B.E./B.Tech/B.Sc or 1st Year M.E./M.Tech/M.Sc/MBA",
+      "Eligibility": "Non-IIT Pre-Final Year UG / M.Sc / M.A Students (IIT students ineligible)",
       "Open Window": "Feb - Mar",
       "Deadline": "Seasonal",
       "Stipend": "INR 6000/month (Typical)",
-      "Perks": "8-Week Mentored Project + Hostel Access",
-      "Application Link": "https://sfp.iitm.ac.in/",
+      "Perks": "2 Months + Stipend (INR 100 application fee; verify on ssp.iitm.ac.in)",
+      "Application Link": "https://ssp.iitm.ac.in/summer-fellowship-registration",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -625,8 +673,8 @@
       "Domain": "All Engineering / Architecture / Basic Sciences",
       "Location": "Roorkee",
       "Mode": "Onsite",
-      "Eligibility": "Pre-Final Year UG (Min CGPA Cutoff Applies)",
-      "Open Window": "Feb - Mar",
+      "Eligibility": "CGPA >= 7.5 (IIT/IISc), 8.0 (NIT/IISER), 8.5 (Others)",
+      "Open Window": "Jan - Mar",
       "Deadline": "Seasonal",
       "Stipend": "INR 2500/week",
       "Perks": "Dedicated Research Stipend + Hostel",
@@ -634,6 +682,7 @@
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
+        1,
         2,
         3
       ],
@@ -651,7 +700,7 @@
       "Deadline": "Seasonal",
       "Stipend": "Stipend / Competition Award Varies",
       "Perks": "Includes e-Yantra Summer Internship & Dept Programs",
-      "Application Link": "https://portal.e-yantra.org/",
+      "Application Link": "https://eysip.e-yantra.org",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -673,8 +722,8 @@
       "Open Window": "Feb - Apr",
       "Deadline": "Seasonal",
       "Stipend": "Lab/Faculty Funded Varies",
-      "Perks": "Direct Professor & Department Portals",
-      "Application Link": "http://www.iitkgp.ac.in",
+      "Perks": "8-Week External Student Summer Research (May - Jul)",
+      "Application Link": "https://kriti.iitkgp.ac.in/programs/GRISHMA",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -2444,7 +2493,7 @@
       "Deadline": "Seasonal",
       "Stipend": "Varies / Mentored Research",
       "Perks": "Winter Research Track under IITK Faculty",
-      "Application Link": "https://iitk.ac.in/oir/iitk-rise",
+      "Application Link": "https://www.iitk.ac.in/oir/iitk-rise",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -2732,6 +2781,72 @@
       "is_paid": true
     },
     {
+      "Organization": "IIT Jodhpur",
+      "Program/Role": "SURAJ (Summer Undergraduate Research at IIT Jodhpur)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "AI, Data Science, Engineering & Sciences",
+      "Location": "Jodhpur, Rajasthan",
+      "Mode": "Onsite",
+      "Eligibility": "External UG / PG Students",
+      "Open Window": "Jan - Feb",
+      "Deadline": "Seasonal",
+      "Stipend": "Paid Fellowship / Varies",
+      "Perks": "Apply via erponline.iitj.ac.in (Jan 15 - Feb 28 cycle)",
+      "Application Link": "https://iitj.ac.in/suraj/en/apply",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Bhubaneswar",
+      "Program/Role": "Winter & Summer Research Internship Portal",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "CSE, ECE, Mech, Civil, Earth & Basic Sciences",
+      "Location": "Bhubaneswar, Odisha",
+      "Mode": "Onsite",
+      "Eligibility": "External UG / PG Engineering & Science Students",
+      "Open Window": "Oct - Nov & Mar - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies / Hostel Support",
+      "Perks": "Dedicated Central Portal for Both Winter & Summer Cycles",
+      "Application Link": "https://webapps.iitbbs.ac.in/internship-application/index.php",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "is_paid": true
+    },
+    {
+      "Organization": "IIT Kharagpur",
+      "Program/Role": "CSE External Summer Internship (othinterns)",
+      "Category": "IIT / IISc / NIT Research",
+      "Domain": "Computer Science, AI, Systems & Security",
+      "Location": "Kharagpur, West Bengal",
+      "Mode": "Onsite",
+      "Eligibility": "External B.Tech / M.Tech / M.Sc CS Students",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Stipend": "Varies / Mentored Research",
+      "Perks": "Department of CSE External Internship Track",
+      "Application Link": "https://cse.iitkgp.ac.in/othinterns",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true
+    },
+    {
       "Organization": "Groww",
       "Program/Role": "Content - Intern",
       "Category": "Private Tech",
@@ -2856,254 +2971,6 @@
       "is_paid": true
     },
     {
-      "Organization": "Paytm",
-      "Program/Role": "Intern - Talent Acquisition",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Gurugram, Haryana",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-10-07)",
-      "Application Link": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Learning Experience Design Intern",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-11-24)",
-      "Application Link": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent  Acquisition Internship",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Gurugram, Haryana",
-      "Mode": "Hybrid",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-11-26)",
-      "Application Link": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-10-19)",
-      "Application Link": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern - Bangalore",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Bangalore, Karnataka",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-09-08)",
-      "Application Link": "https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern - IT Recruitment",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-10-20)",
-      "Application Link": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern - Noida",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-09-09)",
-      "Application Link": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Paytm",
-      "Program/Role": "Talent Acquisition Intern- Product  hiring",
-      "Category": "Private Tech",
-      "Domain": "Fintech",
-      "Location": "Noida, Uttar Pradesh",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-11-25)",
-      "Application Link": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
       "Organization": "FamPay",
       "Program/Role": "People Operations Intern",
       "Category": "Private Tech",
@@ -3147,37 +3014,6 @@
       "Stipend": "Paid (Company Standard)",
       "Perks": "Live ATS Opening (Posted 2026-09-23)",
       "Application Link": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-      "Status": "Rolling",
-      "Source": "Lever",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true
-    },
-    {
-      "Organization": "Zeta",
-      "Program/Role": "Intern - People Partner",
-      "Category": "Private Tech",
-      "Domain": "Banking Tech",
-      "Location": "Bangalore - DD",
-      "Mode": "Onsite",
-      "Eligibility": "UG / PG Students & Recent Graduates",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Stipend": "Paid (Company Standard)",
-      "Perks": "Live ATS Opening (Posted 2026-11-26)",
-      "Application Link": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2",
       "Status": "Rolling",
       "Source": "Lever",
       "open_months": [

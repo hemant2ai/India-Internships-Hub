@@ -1,9 +1,15 @@
 [
   {
-    "program": "IIT Delhi SRFP / IITR SPARK / IITM SFP",
-    "cgpa_reality": "Top 10-15% rank or 8.5+ CGPA recommended (SRFP requires Top-10 dept rank proof)",
-    "selection_rounds": "SOP (400-500 words) + College Transcripts + College NOC + Recommendation",
-    "prep_focus": "Build 2 strong domain projects on GitHub & align SOP with specific host faculty papers."
+    "program": "IIT Delhi SRFP / IITR SPARK / IITM SFP / IITKGP GRISHMA",
+    "cgpa_reality": "SPARK cutoffs: 7.5 (IIT/IISc), 8.0 (NIT/IISER), 8.5 (others); SRFP needs Top-10 dept rank; IITM SFP excludes IIT students",
+    "selection_rounds": "SOP (400-500 words) + College Transcripts + College NOC + Recommendation (Some charge small fees, e.g. IITM INR 100)",
+    "prep_focus": "Summer windows run mid-Jan to April (SRFP/SPARK/SURAJ/SFP close Feb-Apr). Verify official .ac.in page before paying any fee."
+  },
+  {
+    "program": "IIT Winter Internships (IITB IRCC, IITBBS, IITK RISE, Direct)",
+    "cgpa_reality": "Typically 7.5 - 8.5+ CGPA; IITB Research Awards run Aug-Sep (~INR 15k/mo for 4-6 mos); IITBBS Winter closes early Nov",
+    "selection_rounds": "Portal Application (IITBBS/IITB/IITK RISE) or Direct Faculty Cold Email + CV + SOP",
+    "prep_focus": "Winter application windows open Sep-Nov. Most other IITs (IITD, IITG, IITH) rely on department notices or direct faculty emails."
   },
   {
     "program": "Google Summer of Code (GSoC) / C4GT / LFX",
@@ -33,6 +39,6 @@
     "program": "ISRO / DRDO / MeitY / NITI Aayog / RBI",
     "cgpa_reality": "Minimum 60% - 75% aggregate + Mandatory College Recommendation / NOC",
     "selection_rounds": "Merit Shortlisting + SOP / Statement of Area + Lab/Ministry Review",
-    "prep_focus": "Apply early (Feb-Mar for summer) and prepare HOD-signed NOC before portal closes."
+    "prep_focus": "Apply early (Feb-Mar for summer) and prepare HOD-signed NOC before portal closes. Verify directly on .gov.in/.nic.in."
   }
 ]
