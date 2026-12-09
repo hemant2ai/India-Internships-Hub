@@ -5,7 +5,7 @@
 A centralized, **auto-updating open-source hub** covering **Government & PSU Schemes, IIT/IISc/NIT Research Fellowships, IIM & Management Assistantships, Global Student Programs (India-Eligible), Private Tech Startups/MNCs, Finance & Core Engineering** — built with zero pip dependencies.
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-08T17:45:15Z` • **153 Opportunities Tracked** • **134 Paid / Funded** • **54 Open / Rolling Right Now**_
+_Last auto-sync: `2026-12-09T03:20:25Z` • **153 Opportunities Tracked** • **134 Paid / Funded** • **54 Open / Rolling Right Now**_
 <!-- LIVE_STATS:END -->
 
 ---
