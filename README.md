@@ -5,7 +5,7 @@
 A centralized, **auto-updating open-source hub** covering **Government & PSU Schemes, IIT/IISc/NIT Research Fellowships, IIM & Management Assistantships, Global Student Programs (India-Eligible), Private Tech Startups/MNCs, Finance & Core Engineering** — built with zero pip dependencies.
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-15T00:45:54Z` • **155 Opportunities Tracked** • **136 Paid / Funded** • **56 Open / Rolling Right Now**_
+_Last auto-sync: `2026-12-16T01:57:52Z` • **154 Opportunities Tracked** • **135 Paid / Funded** • **55 Open / Rolling Right Now**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -21,7 +21,7 @@ _Last auto-sync: `2026-12-15T00:45:54Z` • **155 Opportunities Tracked** • **
 | **Law & Public Policy** | 8 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
 | **Design & Product** | 5 | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |
 | **Student Programs & Fellowships** | 21 | GSoC, LFX, Outreachy, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |
-| **Private Tech** | 27 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
+| **Private Tech** | 26 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
 | **Finance & Consulting** | 16 | Goldman Sachs, JPMorgan CFG, D.E. Shaw, Morgan Stanley, BCG/Bain/McKinsey, Tata Steel / L&T / ITC |
 <!-- CATEGORY_BREAKDOWN:END -->
 
@@ -210,7 +210,6 @@ python -m unittest discover -s tests -v
 | `IIT / IISc / NIT Research` | **IIT Bombay** | Research Internship Awards (IRCC — 4-6 Months) | Aug - Sep | INR 15,000/month | `Seasonal Window` | [Program Portal](https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/) |
 | `IIT / IISc / NIT Research` | **IIT Goa** | SURF (Summer Undergraduate Research Fellowship) | Feb - Mar | Paid Fellowship / Varies | `Seasonal Window` | [Program Portal](https://iitgoa.ac.in/) |
 | `IIT / IISc / NIT Research` | **IIT Jammu** | Summer & Winter Departmental Research Internships | Oct - Nov & Feb - Apr | Varies by Project | `Seasonal Window` | [Program Portal](https://www.iitjammu.ac.in/) |
-| `Private Tech` | **Groww** | Content - Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://job-boards.eu.greenhouse.io/groww/jobs/5049076101) |
 | `Private Tech` | **Rubrik** | Product Management Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
 | `Private Tech` | **Rubrik** | Software Engineer (UI) - Winter Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | `Private Tech` | **TrueFoundry** | Frontend Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008) |
