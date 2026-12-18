@@ -5,7 +5,7 @@
 A centralized, **auto-updating open-source hub** covering **Government & PSU Schemes, IIT/IISc/NIT Research Fellowships, IIM & Management Assistantships, Global Student Programs (India-Eligible), Private Tech Startups/MNCs, Finance & Core Engineering** — built with zero pip dependencies.
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-18T12:05:14Z` • **152 Opportunities Tracked** • **133 Paid / Funded** • **53 Open / Rolling Right Now**_
+_Last auto-sync: `2026-12-18T21:39:19Z` • **153 Opportunities Tracked** • **134 Paid / Funded** • **54 Open / Rolling Right Now**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -21,7 +21,7 @@ _Last auto-sync: `2026-12-18T12:05:14Z` • **152 Opportunities Tracked** • **
 | **Law & Public Policy** | 8 | Supreme Court, CCI, NHRC, Law Commission, PRS LAMP Fellowship |
 | **Design & Product** | 5 | IDC IIT Bombay, NID Ahmedabad, Flipkart/Razorpay APM Programs |
 | **Student Programs & Fellowships** | 21 | GSoC, LFX, Outreachy, C4GT, Amazon ML School, Flipkart GRiD, Campus Experts, Uber HackTag |
-| **Private Tech** | 24 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
+| **Private Tech** | 25 | Google India, Microsoft, NVIDIA, Adobe, Atlassian, Zerodha, Razorpay + Live ATS Feeds |
 | **Finance & Consulting** | 16 | Goldman Sachs, JPMorgan CFG, D.E. Shaw, Morgan Stanley, BCG/Bain/McKinsey, Tata Steel / L&T / ITC |
 <!-- CATEGORY_BREAKDOWN:END -->
 
@@ -211,6 +211,7 @@ python -m unittest discover -s tests -v
 | `IIT / IISc / NIT Research` | **IIT Goa** | SURF (Summer Undergraduate Research Fellowship) | Feb - Mar | Paid Fellowship / Varies | `Seasonal Window` | [Program Portal](https://iitgoa.ac.in/) |
 | `IIT / IISc / NIT Research` | **IIT Jammu** | Summer & Winter Departmental Research Internships | Oct - Nov & Feb - Apr | Varies by Project | `Seasonal Window` | [Program Portal](https://www.iitjammu.ac.in/) |
 | `Private Tech` | **Rubrik** | Product Management Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
+| `Private Tech` | **Rubrik** | Software Engineer (CPD) - Winter Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) |
 | `Private Tech` | **TrueFoundry** | Frontend Intern | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_jid=5127144008) |
 | `Private Tech` | **Paytm** | Intern - Business Growth(Broking) - Paytm Money | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) |
 | `Private Tech` | **Paytm** | Product Design Intern - Growth & Communication | Live Opening | Paid (Company Standard) | `Rolling` | [Apply Direct](https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7) |
